@@ -2,7 +2,6 @@
   "permissions": {
     "defaultMode": "acceptEdits",
     "deny": [
-      "Bash(git push:*)",
       "Bash(rm:*)"
     ],
     "allow": [

@@ -34,7 +34,7 @@ import (
 	"time"
 )
 
-const version = "0.6.0"
+const version = "0.7.0"
 
 // config holds resolved server settings.
 type config struct {
