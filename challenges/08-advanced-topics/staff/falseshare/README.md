@@ -1,7 +1,7 @@
 # Counters That Fight Over A Cache Line
 
 **Level:** staff
-**Topic:** 10-advanced-topics / 01-memory-management-in-depth
+**Topic:** 08-advanced-topics / 01-memory-management-in-depth
 
 ## Context
 

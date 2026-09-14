@@ -5,111 +5,104 @@ Practice repo mirroring the Go roadmap as broken-code-fix **puzzles**.
 ## Structure
 
 ```
-challenges/<level>/<NN-topic>/<NN-subtopic>/<puzzle>/
-                                              ├── go.mod
-                                              ├── Makefile
-                                              ├── <pkg>.go        # from-scratch stub, or one planted bug (§5e)
-                                              ├── <pkg>_test.go   # red until fixed
-                                              └── README.md       # story + task + topics to master
+challenges/<NN-topic>/[<MM-subtopic>/]<level>/<puzzle>/
+                                                ├── go.mod
+                                                ├── Makefile
+                                                ├── <pkg>.go        # from-scratch stub, or one planted bug (§5e)
+                                                ├── <pkg>_test.go   # red until fixed
+                                                └── README.md       # story + task + topics to master
 ```
 
-- **level** ∈ `junior middle senior staff` — the TOP dimension.
-- Each subtopic is assigned to a level by **competency**, not by quartile — the
-  level whose profile (see [GENERATION.md](GENERATION.md) §5-profiles) the
-  concept belongs to. So a topic spans **only** the levels its subtopics
-  actually need: foundational topics (language-basics) collapse into junior,
-  deep topics (runtime-internals, advanced) sit at senior/staff. The grid is
-  **ragged** — levels do NOT all have 17 topics.
-- A subtopic lives under exactly one level; the puzzle(s) live inside it.
-- **Topics are renumbered from 01 within each level**, contiguous (no gaps),
-  in global learning-path order. So the same topic can carry a different NN per
-  level (error-handling = 03 junior, 02 middle, 01 staff). Subtopics likewise
-  **renumber from 01 within each (level, topic)**, roadmap order preserved.
-- Learning-path total order is `level → topic (global order) → subtopic MM`.
-  Level dominates, and per-level topic numbering follows the global order, so
-  the order stays sound; the table below is the canonical global sequence.
-- Empty subtopics hold a `.keep`; authoring a puzzle removes it.
-- Regenerate anytime: `bash scripts/reconstruct.sh` (explicit J/M/S/T level map
-  in the script; idempotent, preserves existing puzzles).
+Three nesting levels, outermost first:
 
-## Level split (competency-based, ragged)
+- **topic** `NN-name` — the learning-path key. Numbered `01`–`08`, contiguous,
+  no gaps. Topic order *is* dependency order (see below).
+- **subtopic** `MM-name` — **optional**. A topic either splits into subtopics
+  (`01`, `02`, `05`) or drops straight to the level dirs (`03`, `04`, `06`,
+  `07`, `08`). Subtopics renumber from `01` within their topic, in roadmap
+  order.
+- **level** ∈ `junior middle senior staff` — the **innermost** dimension,
+  directly above the puzzle dir. Every topic and every subtopic carries all
+  four.
 
-Assignment by level profile, not quartile. `07-concurrency/00-introduction`
-dropped (not a coding puzzle). Totals below.
+Consequences of level being innermost:
 
-| Level | topics present | subtopics |
-|-------|----------------|-----------|
-| 🟢 junior | 8  | 35 |
-| 🔵 middle | 12 | 70 |
-| 🟠 senior | 17 | 80 |
-| 🔴 staff  | 9  | 37 |
-| **total** |    | **223** |
+- Level is a **difficulty ladder within one concept**, not a scope gate. The
+  junior and staff puzzles under `05-concurrency/02-channels` teach channels;
+  they differ in pressure (§5b) and depth (§5d), not in subject.
+- Scope monotonicity is carried by the **topic/subtopic** axis alone: a puzzle
+  may use concepts from any earlier topic, at any level.
+- The grid is **rectangular**, not ragged — there is no topic that skips a
+  level.
 
-Topics per level:
-
-- 🟢 **junior:** language-basics, methods-and-interfaces, error-handling,
-  code-organization, testing-and-benchmarking, standard-library, go-toolchain,
-  modern-language-features.
-- 🔵 **middle:** + generics, concurrency, web-development, design-patterns,
-  observability (and more subtopics of the junior topics).
-- 🟠 **senior:** + advanced-topics, performance-engineering, runtime-and-internals,
-  go-source-reading, webassembly (nearly every topic reaches senior).
-- 🔴 **staff:** error-handling, generics, testing, concurrency, advanced-topics,
-  performance-engineering, runtime-and-internals, go-source-reading, webassembly
-  — only the topics with genuine internals/memory-model depth.
+Empty slots hold a `.keep`; authoring a puzzle removes it. **0 remain.**
 
 ## Topic order (learning path)
 
-Reordered so dependencies flow: fundamentals → interfaces → errors → stdlib →
-organization → toolchain → testing → modern syntax → generics → concurrency,
-then the deep/internals tail. Topic NN is the learning-path key.
+The `NN` encodes the dependency chain — each topic only needs what precedes it.
 
-| # | Topic | Roadmap source | subs |
-|---|-------|----------------|------|
-| 01 | language-basics | 02-language-basics | 7 |
-| 02 | methods-and-interfaces | 03-methods-and-interfaces | 19 |
-| 03 | error-handling | 05-error-handling | 13 |
-| 04 | standard-library | 08-standard-library | 21 |
-| 05 | code-organization | 06-code-organization | 9 |
-| 06 | go-toolchain | 10-go-toolchain | 11 |
-| 07 | testing-and-benchmarking | 09-testing-and-benchmarking | 17 |
-| 08 | modern-language-features | 18-modern-language-features | 5 |
-| 09 | generics | 04-generics | 17 |
-| 10 | concurrency | 07-concurrency | 28* |
-| 11 | web-development | 19-web-development (added) | 9 |
-| 12 | design-patterns-in-go | 13-design-patterns-in-go | 20 |
-| 13 | observability | 17-observability-and-runtime-introspection | 5 |
-| 14 | performance-engineering | 12-performance-engineering | 7 |
-| 15 | advanced-topics | 11-advanced-topics | 16 |
-| 16 | runtime-and-internals | 14-runtime-and-internals | 6 |
-| 17 | go-source-reading | 15-go-source-reading | 6 |
-| 18 | webassembly | 16-webassembly-and-alternative-targets | 5 |
-
-*concurrency 28 = roadmap 26 − `00-introduction` (dropped) + `select-and-buffering`,
-`worker-pools`, `race-detection` (added from current roadmap.sh).
+| # | Topic | Why here |
+|---|-------|----------|
+| 01 | language-basics | values, types, composites, functions, pointers — everything else assumes them |
+| 02 | methods-and-interfaces | behaviour on top of types; needed before any abstraction |
+| 03 | error-handling | Go's error values are an interface — needs 02, needed by everything after |
+| 04 | generics | type parameters over the types and interfaces of 01–03 |
+| 05 | concurrency | goroutines, channels, sync, context — needs values, interfaces, errors |
+| 06 | design-patterns-in-go | composes interfaces (02) + concurrency (05) into shapes |
+| 07 | performance-engineering | measuring and tuning the code the earlier topics taught you to write |
+| 08 | advanced-topics | `unsafe`, `reflect`, memory layout, escape analysis — deepest, last |
 
 ## Current state
 
-- 4 levels · ragged grid · **223** subtopics total (36/70/80/37)
-- 4 authored puzzles (the `slices` exemplar), inside
-  `junior/01-language-basics/03-composite-types/{dedupe, chunk, leak, collect}`
-- rest are `.keep` slots — to be authored
+2252 puzzles · 8 topics · 12 subtopics · 4 levels · 0 empty slots.
+
+| Topic | Subtopic | junior | middle | senior | staff | total |
+|-------|----------|--------|--------|--------|-------|-------|
+| 01-language-basics | 01-variables-and-constants | 10 | 10 | 10 | 10 | 40 |
+| 01-language-basics | 02-data-types | 20 | 20 | 18 | 12 | 70 |
+| 01-language-basics | 03-composite-types | 28 | 28 | 26 | 18 | 100 |
+| 01-language-basics | 04-functions | 30 | 30 | 30 | 30 | 120 |
+| 01-language-basics | 05-pointers | 30 | 30 | 30 | 30 | 120 |
+| 02-methods-and-interfaces | 01-methods | 30 | 30 | 30 | 30 | 120 |
+| 02-methods-and-interfaces | 02-interfaces | 30 | 30 | 30 | 30 | 120 |
+| 03-error-handling | — | 30 | 30 | 30 | 30 | 120 |
+| 04-generics | — | 50 | 50 | 50 | 50 | 200 |
+| 05-concurrency | 01-goroutines | 30 | 30 | 30 | 30 | 120 |
+| 05-concurrency | 02-channels | 30 | 30 | 30 | 30 | 120 |
+| 05-concurrency | 03-sync-and-atomics | 30 | 32 | 30 | 30 | 122 |
+| 05-concurrency | 04-context-and-cancellation | 30 | 30 | 30 | 30 | 120 |
+| 05-concurrency | 05-patterns-and-pitfalls | 30 | 30 | 30 | 30 | 120 |
+| 06-design-patterns-in-go | — | 50 | 50 | 50 | 50 | 200 |
+| 07-performance-engineering | — | 50 | 50 | 50 | 50 | 200 |
+| 08-advanced-topics | — | 60 | 60 | 60 | 60 | 240 |
+| **total** | | **568** | **570** | **564** | **550** | **2252** |
+
+Puzzles ship **red** on purpose — a failing `make verify` in a fresh checkout is
+the intended state, not a broken repo.
+
+Roadmap topics not yet represented (standard-library, code-organization,
+go-toolchain, testing-and-benchmarking, modern-language-features,
+web-development, observability, runtime-and-internals, go-source-reading,
+webassembly) have no directory. Adding one means inserting it at its
+learning-path position and renumbering the topics after it — see
+[ROADMAP.md](ROADMAP.md) for the full roadmap source list.
 
 ## Authoring a puzzle
 
-1. Pick a `.keep` subtopic. Copy the shape of a `slices` puzzle.
-2. `go mod init github.com/gopher-workplace/challenges/<level>/<topic>/<subtopic>/<name>`
+1. Pick a slot. Copy `_template/`.
+2. `go mod init github.com/gopher-workplace/challenges/<topic>/[<subtopic>/]<level>/<name>`
 3. Intended behaviour in the doc comment; stage the red state per mode
    (GENERATION.md §5e): from-scratch stub (`panic("not implemented")`) for
    junior/concept puzzles, or one planted bug between
    `// CHANGE CODE BELOW/ABOVE THIS LINE` for senior/staff/debugging puzzles.
 4. Drive it from `<pkg>_test.go` (red until fixed).
 5. Reuse the standard `Makefile` (`verify` = fmt-check + vet + test).
-6. Delete the subtopic's `.keep`.
+6. Delete the slot's `.keep` if one is present.
 
 ## Run
 
 ```bash
-make -C challenges/junior/01-language-basics/03-composite-types/chunk verify
+make -C challenges/05-concurrency/02-channels/junior/<name> verify
+make -C challenges/04-generics/staff/<name> verify
 make verify        # every authored puzzle (root Makefile)
 ```

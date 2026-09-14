@@ -1,7 +1,7 @@
 # Appending To A Caller's Slice Rewrites Data It Still Owns
 
 **Level:** senior  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

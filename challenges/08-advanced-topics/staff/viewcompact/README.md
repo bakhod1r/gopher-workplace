@@ -1,7 +1,7 @@
 # Dropped Rows Keep Their Payloads Alive
 
 **Level:** staff  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

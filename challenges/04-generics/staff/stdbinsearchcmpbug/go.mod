@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/staff/stdbinsearchcmpbug
+module github.com/gopher-workplace/challenges/04-generics/staff/stdbinsearchcmpbug
 
 go 1.26

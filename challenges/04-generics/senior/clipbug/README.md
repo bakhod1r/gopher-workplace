@@ -1,7 +1,7 @@
 # A View That Lets Callers Write
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

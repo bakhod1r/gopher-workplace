@@ -1,7 +1,7 @@
 # The Reader That Hands Out Its Own Buffer
 
 **Level:** staff  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

@@ -1,7 +1,7 @@
 # Depth the Caller Chooses
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — composite
+**Topic:** 06-design-patterns-in-go — composite
 
 ## Context
 

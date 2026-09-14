@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/10-advanced-topics/junior/countbyte
+module github.com/gopher-workplace/challenges/08-advanced-topics/junior/countbyte
 
 go 1.26

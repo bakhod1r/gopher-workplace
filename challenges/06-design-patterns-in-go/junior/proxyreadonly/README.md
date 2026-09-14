@@ -1,7 +1,7 @@
 # Read-Only Proxy
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — proxy
+**Topic:** 06-design-patterns-in-go — proxy
 
 ## Context
 

@@ -1,7 +1,7 @@
 # An Append That Cannot Reach The Caller's Tail
 
 **Level:** middle
-**Topic:** 10-advanced-topics / 01-memory-management-in-depth
+**Topic:** 08-advanced-topics / 01-memory-management-in-depth
 
 ## Context
 

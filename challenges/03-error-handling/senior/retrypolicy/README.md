@@ -1,7 +1,7 @@
 # Retry Only What Is Retryable
 
 **Level:** senior
-**Topic:** 04-error-handling
+**Topic:** 03-error-handling
 
 ## Context
 

@@ -1,7 +1,7 @@
 # Making It Fit, Then Adding to It
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — decorator + adapter
+**Topic:** 06-design-patterns-in-go — decorator + adapter
 
 ## Context
 

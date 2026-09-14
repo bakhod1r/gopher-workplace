@@ -1,7 +1,7 @@
 # Pick a Format, Fit a Sink
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — adapter + factory
+**Topic:** 06-design-patterns-in-go — adapter + factory
 
 ## Context
 

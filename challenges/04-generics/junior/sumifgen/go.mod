@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/junior/sumifgen
+module github.com/gopher-workplace/challenges/04-generics/junior/sumifgen
 
 go 1.26

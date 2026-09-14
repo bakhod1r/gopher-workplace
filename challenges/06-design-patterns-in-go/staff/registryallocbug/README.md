@@ -1,7 +1,7 @@
 # A Sorted Copy Per Request
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — registry
+**Topic:** 06-design-patterns-in-go — registry
 
 ## Context
 

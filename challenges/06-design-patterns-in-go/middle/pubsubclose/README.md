@@ -1,7 +1,7 @@
 # Closing the broker
 
 **Level:** middle  
-**Topic:** 12-design-patterns-in-go — pub/sub
+**Topic:** 06-design-patterns-in-go — pub/sub
 
 ## Context
 

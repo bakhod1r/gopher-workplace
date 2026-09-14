@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/staff/stdmapsdeletewalkbug
+module github.com/gopher-workplace/challenges/04-generics/staff/stdmapsdeletewalkbug
 
 go 1.26

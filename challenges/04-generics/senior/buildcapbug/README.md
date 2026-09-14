@@ -1,7 +1,7 @@
 # The Builder That Hands Out Its Buffer
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

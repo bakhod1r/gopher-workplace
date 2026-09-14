@@ -1,7 +1,7 @@
 # Deleting From A Map, And What Reads Back
 
 **Level:** junior  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

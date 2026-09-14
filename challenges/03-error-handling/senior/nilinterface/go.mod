@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/04-error-handling/senior/nilinterface
+module github.com/gopher-workplace/challenges/03-error-handling/senior/nilinterface
 
 go 1.26

@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/middle/slicesdeletefunc
+module github.com/gopher-workplace/challenges/04-generics/middle/slicesdeletefunc
 
 go 1.26

@@ -1,7 +1,7 @@
 # The Entry That Never Expires
 
 **Level:** senior  
-**Topic:** 12-design-patterns-in-go — proxy
+**Topic:** 06-design-patterns-in-go — proxy
 
 ## Context
 

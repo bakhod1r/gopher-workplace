@@ -1,7 +1,7 @@
 # The Table That Forgot Where Its Keys Live
 
 **Level:** staff  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

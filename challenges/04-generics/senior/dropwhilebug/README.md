@@ -1,7 +1,7 @@
 # Prefix Skip Turned Into A Filter
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

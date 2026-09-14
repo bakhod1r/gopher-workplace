@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/10-advanced-topics/senior/scratchreuse
+module github.com/gopher-workplace/challenges/08-advanced-topics/senior/scratchreuse
 
 go 1.26

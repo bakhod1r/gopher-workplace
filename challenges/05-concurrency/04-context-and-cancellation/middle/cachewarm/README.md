@@ -1,7 +1,7 @@
 # Keep the Cache Refresh Alive After the Request Dies
 
 **Level:** middle
-**Topic:** 06-concurrency → 04-context-and-cancellation
+**Topic:** 05-concurrency → 04-context-and-cancellation
 
 ## Context
 

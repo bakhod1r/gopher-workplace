@@ -8,29 +8,37 @@ never meets a concept before it was taught. Read this together with
 
 ## 1. The learning path is a total order
 
-Every subtopic slot has one position in a single ordered sequence. The order is:
+Every slot has one position in a single ordered sequence. The order is:
 
 ```
-level  →  topic (01..17)  →  subtopic (01..NN)
+topic (01..08)  →  subtopic (01..NN, when the topic has them)
 ```
 
-with **level** as the outermost key:
+with **topic** as the outermost key — the `NN` prefix *is* the dependency order:
 
 ```
-junior  <  middle  <  senior  <  staff
+01-language-basics  <  02-methods-and-interfaces  <  03-error-handling  <
+04-generics  <  05-concurrency  <  06-design-patterns-in-go  <
+07-performance-engineering  <  08-advanced-topics
 ```
 
 So the full path is:
 
 ```
-junior/01/01, junior/01/02, … junior/17/NN,
-middle/01/01, …               middle/17/NN,
-senior/01/01, …               senior/17/NN,
-staff/01/01,  …               staff/17/NN
+01/01, 01/02, … 01/05,
+02/01, 02/02,
+03,                      ← flat topic: one position, no subtopics
+04,
+05/01, …        05/05,
+06, 07, 08
 ```
 
-Call a slot's position `P`. The **covered set** at `P` = every subtopic whose
+Call a slot's position `P`. The **covered set** at `P` = every slot whose
 position is `≤ P` (this slot and everything before it).
+
+**Level is not part of this order.** `junior middle senior staff` sit *inside* a
+slot, as the innermost directory. All four share the same position `P` and
+therefore the same covered set.
 
 ## 2. Scope rule (the one law)
 
@@ -43,28 +51,37 @@ position is `≤ P` (this slot and everything before it).
 - Everything after `P` is **forbidden** — if solving the puzzle needs it, the
   puzzle is mis-scoped. Move it later or simplify.
 
-## 3. Level accumulation (a consequence, stated explicitly)
+## 3. What level does and does not change
 
-Because level is the outermost key, a level fully precedes the next. Therefore:
+Level is the **difficulty ladder inside one slot**, not a scope gate. All four
+levels of a slot sit at the same position `P`, so they share one covered set:
 
-| Puzzle level | Covered topics available |
-|--------------|--------------------------|
-| junior       | junior topics up to `P` |
-| middle       | **all junior** + middle up to `P` |
-| senior       | **all junior + middle** + senior up to `P` |
-| staff        | **all junior + middle + senior** + staff up to `P` |
+| Puzzle level | Covered concepts available |
+|--------------|----------------------------|
+| junior       | everything `≤ P` |
+| middle       | everything `≤ P` |
+| senior       | everything `≤ P` |
+| staff        | everything `≤ P` |
 
-Example: a `middle` puzzle may use *every* junior topic (all 17), plus the
-middle topics taught before it. A junior puzzle may **not** reach forward into
-middle.
+What rises with level instead is **pressure** (§5b) and **depth** (§5d): the
+staff puzzle under `05-concurrency/02-channels` is still a channels puzzle, but
+it must be race-free under a CPU ceiling and its bug lives closer to the memory
+model.
+
+Consequence to watch: a **staff** puzzle in an early topic is still scope-bound
+by that topic. `01-language-basics/05-pointers/staff` may not reach for
+`reflect` or `unsafe` — those belong to topic 08. Depth there must come from the
+language itself (alignment, aliasing, escape behaviour reachable with plain
+pointers), not from a later topic's toolkit.
 
 ## 4. Authoring checklist (scope gate)
 
-Before writing a puzzle at `<level>/<NN-topic>/<MM-subtopic>/<name>`:
+Before writing a puzzle at `<NN-topic>/[<MM-subtopic>/]<level>/<name>`:
 
-1. **Locate `P`.** Note its level, topic index, subtopic index.
-2. **List the covered set.** All junior (if middle+), all earlier topics this
-   level, earlier subtopics this topic.
+1. **Locate `P`.** Note its topic index and subtopic index. (Level does not move
+   `P` — it sets pressure and depth, §5b/§5d.)
+2. **List the covered set.** Every earlier topic in full, plus the earlier
+   subtopics of this topic.
 3. **Pick the authoring mode (§5e)** — from-scratch stub for junior/concept
    puzzles, planted-bug for senior/staff/debugging puzzles.
 4. **Scope-audit the solution.** Write the intended solution in your head; every
@@ -105,8 +122,11 @@ Placeholders:
 Module path convention:
 
 ```
-github.com/gopher-workplace/challenges/{{LEVEL}}/{{TOPIC}}/{{SUBTOPIC}}/{{NAME}}
+github.com/gopher-workplace/challenges/{{TOPIC}}/{{SUBTOPIC}}/{{LEVEL}}/{{NAME}}
 ```
+
+`{{SUBTOPIC}}` is empty for a flat topic, collapsing the path to
+`…/challenges/{{TOPIC}}/{{LEVEL}}/{{NAME}}`.
 
 ## 5b. Difficulty dial — constraints per level
 
@@ -158,7 +178,7 @@ Scope (§2) says a puzzle *may* use covered concepts. This says it *should*.
 Get the exact allowed history for a slot with:
 
 ```bash
-scripts/coverage.sh <level>/<NN-topic>/<MM-subtopic>   # full covered list
+scripts/coverage.sh <NN-topic>/[<MM-subtopic>/]<level>   # full covered list
 scripts/scaffold.sh <slot> <name> <Func>               # create slot + inject it
 ```
 

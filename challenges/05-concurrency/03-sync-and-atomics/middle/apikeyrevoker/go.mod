@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/06-concurrency/03-sync-and-atomics/middle/apikeyrevoker
+module github.com/gopher-workplace/challenges/05-concurrency/03-sync-and-atomics/middle/apikeyrevoker
 
 go 1.26

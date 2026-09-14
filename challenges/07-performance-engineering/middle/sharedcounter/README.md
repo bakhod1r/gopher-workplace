@@ -1,7 +1,7 @@
 # Read, Modify, Write — Three Chances To Lose
 
 **Level:** middle  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

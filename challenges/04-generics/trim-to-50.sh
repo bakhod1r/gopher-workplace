@@ -1,5 +1,5 @@
 #!/bin/bash
-# Trim 03-generics junior/middle from 120 to 50 puzzles each.
+# Trim 04-generics junior/middle from 120 to 50 puzzles each.
 set -e
 cd "$(dirname "$0")"
 

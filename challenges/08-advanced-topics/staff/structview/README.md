@@ -1,7 +1,7 @@
 # Read A Field Through Its Offset
 
 **Level:** staff
-**Topic:** 10-advanced-topics / 10-advanced-topics
+**Topic:** 08-advanced-topics / 08-advanced-topics
 
 ## Context
 

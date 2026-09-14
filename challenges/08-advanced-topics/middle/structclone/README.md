@@ -1,7 +1,7 @@
 # Copy A Struct Without Knowing Its Type
 
 **Level:** middle
-**Topic:** 10-advanced-topics / 03-reflection
+**Topic:** 08-advanced-topics / 03-reflection
 
 ## Context
 

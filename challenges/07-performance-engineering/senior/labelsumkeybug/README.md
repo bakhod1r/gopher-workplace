@@ -1,7 +1,7 @@
 # Two Label Combinations Share One Row
 
 **Level:** senior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

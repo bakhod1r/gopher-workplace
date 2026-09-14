@@ -1,7 +1,7 @@
 # The Same Fields, Half The Bytes
 
 **Level:** middle
-**Topic:** 10-advanced-topics / 04-unsafe-package
+**Topic:** 08-advanced-topics / 04-unsafe-package
 
 ## Context
 

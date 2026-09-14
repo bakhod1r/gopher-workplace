@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/10-advanced-topics/middle/cutbytes
+module github.com/gopher-workplace/challenges/08-advanced-topics/middle/cutbytes
 
 go 1.26

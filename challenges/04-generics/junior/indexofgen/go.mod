@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/junior/indexofgen
+module github.com/gopher-workplace/challenges/04-generics/junior/indexofgen
 
 go 1.26

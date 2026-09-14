@@ -1,7 +1,7 @@
 # Heap That Loses Its Order
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

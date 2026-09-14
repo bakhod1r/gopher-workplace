@@ -1,7 +1,7 @@
 # Publish A New Map, Never Edit The Old One
 
 **Level:** staff
-**Topic:** 10-advanced-topics / 10-advanced-topics
+**Topic:** 08-advanced-topics / 08-advanced-topics
 
 ## Context
 

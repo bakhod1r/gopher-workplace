@@ -1,7 +1,7 @@
 # Draining A Reader Into The Caller's Buffer
 
 **Level:** middle  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/staff/tallycopybug
+module github.com/gopher-workplace/challenges/04-generics/staff/tallycopybug
 
 go 1.26

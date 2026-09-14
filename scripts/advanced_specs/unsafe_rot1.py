@@ -1,4 +1,4 @@
-"""10-advanced-topics / 04-unsafe-package — rotation 1: 5 puzzles per level."""
+"""08-advanced-topics / 04-unsafe-package — rotation 1: 5 puzzles per level."""
 
 SUB = "04-unsafe-package"
 

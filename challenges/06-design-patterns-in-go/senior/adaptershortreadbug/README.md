@@ -1,7 +1,7 @@
 # One Read Is Not a Record
 
 **Level:** senior  
-**Topic:** 12-design-patterns-in-go — adapter
+**Topic:** 06-design-patterns-in-go — adapter
 
 ## Context
 

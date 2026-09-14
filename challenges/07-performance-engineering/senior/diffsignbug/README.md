@@ -1,7 +1,7 @@
 # The Diff That Blames The Wrong Function
 
 **Level:** senior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

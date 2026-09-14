@@ -162,8 +162,17 @@ func TestCleanDirNameAndTitle(t *testing.T) {
 	if got := cleanTitle("Plain Title", "junior/01-a/01-b/x"); got != "Plain Title" {
 		t.Errorf("cleanTitle = %q", got)
 	}
-	if got := groupKey("junior/01-language-basics/02-data-types/swap"); got != "Junior · Language Basics" {
+	// Level never appears in the label; the topic and subtopic do.
+	if got := groupKey("01-language-basics/02-data-types/junior/swap"); got != "Language Basics · Data Types" {
 		t.Errorf("groupKey = %q", got)
+	}
+	// Flat topic: no subtopic segment, so no " · " suffix.
+	if got := groupKey("03-error-handling/staff/wraponce"); got != "Error Handling" {
+		t.Errorf("groupKey flat = %q", got)
+	}
+	// Legacy level-first slugs still resolve to topic · subtopic.
+	if got := groupKey("junior/01-language-basics/02-data-types/swap"); got != "Language Basics · Data Types" {
+		t.Errorf("groupKey legacy = %q", got)
 	}
 }
 
@@ -245,7 +254,7 @@ func TestBuildEndToEnd(t *testing.T) {
 	if len(groups) != 2 {
 		t.Fatalf("groups = %d, want 2", len(groups))
 	}
-	if groups[0].Topic != "Junior · Basics" || groups[1].Topic != "Staff · Conc" {
+	if groups[0].Topic != "Basics · Vars" || groups[1].Topic != "Conc · Race" {
 		t.Errorf("group order = %q, %q", groups[0].Topic, groups[1].Topic)
 	}
 	it := groups[0].Items[0]
@@ -322,15 +331,6 @@ func TestHeaderHTMLIncludesEstimatedTime(t *testing.T) {
 func TestCleanTitleFallsBackToDirName(t *testing.T) {
 	if got := cleanTitle("Challenge 07 — ", "junior/01-a/01-b/swap-two"); got != "Swap Two" {
 		t.Errorf("cleanTitle = %q, want Swap Two", got)
-	}
-}
-
-func TestCapitalizeEmpty(t *testing.T) {
-	if got := capitalize(""); got != "" {
-		t.Errorf("capitalize(\"\") = %q", got)
-	}
-	if got := capitalize("jUNIOR"); got != "Junior" {
-		t.Errorf("capitalize = %q", got)
 	}
 }
 

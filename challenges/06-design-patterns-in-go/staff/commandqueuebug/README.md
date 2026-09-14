@@ -1,7 +1,7 @@
 # The Queue That Restarts
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — command
+**Topic:** 06-design-patterns-in-go — command
 
 ## Context
 

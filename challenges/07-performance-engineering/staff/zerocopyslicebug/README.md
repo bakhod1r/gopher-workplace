@@ -1,7 +1,7 @@
 # The Zero-Copy View That Overwrites Its Neighbour
 
 **Level:** staff  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

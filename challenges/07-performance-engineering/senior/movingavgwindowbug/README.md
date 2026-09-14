@@ -1,7 +1,7 @@
 # A Running Sum That Drifts
 
 **Level:** senior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

@@ -1,7 +1,7 @@
 # The Filter That Eats The Profile
 
 **Level:** senior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generate 10-advanced-topics puzzles from compact specs.
+"""Generate 08-advanced-topics puzzles from compact specs.
 
 Layout produced (mirrors HIERARCHY.md):
-    challenges/10-advanced-topics/<subtopic>/<level>/<name>/
+    challenges/08-advanced-topics/<subtopic>/<level>/<name>/
         go.mod Makefile <name>.go <name>_test.go README.md EDUCATION.md
 
 Specs live in scripts/advanced_specs/<subtopic-key>_<level>.py, each exporting
@@ -20,7 +20,7 @@ import textwrap
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CH = ROOT / "challenges"
-TOPIC = "10-advanced-topics"
+TOPIC = "08-advanced-topics"
 SPEC_DIR = ROOT / "scripts" / "advanced_specs"
 
 MAKEFILE = (CH / "_template" / "Makefile").read_text()

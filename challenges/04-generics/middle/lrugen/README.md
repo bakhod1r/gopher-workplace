@@ -1,7 +1,7 @@
 # LRU Cache
 
 **Level:** middle  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

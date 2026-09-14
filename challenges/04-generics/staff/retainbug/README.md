@@ -1,7 +1,7 @@
 # The Small Result That Pins A Huge Array
 
 **Level:** staff  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

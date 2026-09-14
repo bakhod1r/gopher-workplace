@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/06-concurrency/05-patterns-and-pitfalls/staff/resultbuffer
+module github.com/gopher-workplace/challenges/05-concurrency/05-patterns-and-pitfalls/staff/resultbuffer
 
 go 1.26

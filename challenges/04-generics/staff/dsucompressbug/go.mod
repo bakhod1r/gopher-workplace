@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/staff/dsucompressbug
+module github.com/gopher-workplace/challenges/04-generics/staff/dsucompressbug
 
 go 1.26

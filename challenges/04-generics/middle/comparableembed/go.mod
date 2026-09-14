@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/middle/comparableembed
+module github.com/gopher-workplace/challenges/04-generics/middle/comparableembed
 
 go 1.26

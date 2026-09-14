@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/staff/rankvalueonlybug
+module github.com/gopher-workplace/challenges/04-generics/staff/rankvalueonlybug
 
 go 1.26

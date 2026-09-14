@@ -1,7 +1,7 @@
 # The Median That Sits One Slot Too High
 
 **Level:** staff  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

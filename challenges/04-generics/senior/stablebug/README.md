@@ -1,7 +1,7 @@
 # Rows That Jump Between Renders
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

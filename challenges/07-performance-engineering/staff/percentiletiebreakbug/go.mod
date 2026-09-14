@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/11-performance-engineering/staff/percentiletiebreakbug
+module github.com/gopher-workplace/challenges/07-performance-engineering/staff/percentiletiebreakbug
 
 go 1.26

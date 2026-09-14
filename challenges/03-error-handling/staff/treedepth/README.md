@@ -1,7 +1,7 @@
 # Depth Of An Error Tree
 
 **Level:** staff
-**Topic:** 04-error-handling
+**Topic:** 03-error-handling
 
 ## Context
 

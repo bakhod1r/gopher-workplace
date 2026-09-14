@@ -1,7 +1,7 @@
 # Methods Take No Type Parameters
 
 **Level:** middle  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/06-concurrency/03-sync-and-atomics/staff/bufferpool
+module github.com/gopher-workplace/challenges/05-concurrency/03-sync-and-atomics/staff/bufferpool
 
 go 1.26

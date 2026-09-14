@@ -1,7 +1,7 @@
 # Reservation Thrown Away
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

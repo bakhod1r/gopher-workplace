@@ -1,4 +1,4 @@
-"""10-advanced-topics / 03-reflection — rotation 1: 5 puzzles per level."""
+"""08-advanced-topics / 03-reflection — rotation 1: 5 puzzles per level."""
 
 SUB = "03-reflection"
 

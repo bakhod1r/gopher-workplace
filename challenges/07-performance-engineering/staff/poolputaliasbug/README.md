@@ -1,7 +1,7 @@
 # The Buffer That Went Back Too Early
 
 **Level:** staff  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

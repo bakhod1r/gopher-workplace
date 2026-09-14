@@ -371,7 +371,7 @@ func TestBuildOrdersWithinAndAcrossTopics(t *testing.T) {
 	if len(groups) != 2 {
 		t.Fatalf("groups = %d, want 2", len(groups))
 	}
-	if groups[0].Topic != "Junior · First" || groups[1].Topic != "Junior · Second" {
+	if groups[0].Topic != "First · A" || groups[1].Topic != "Second · A" {
 		t.Errorf("topic order = %q, %q", groups[0].Topic, groups[1].Topic)
 	}
 	// No README, so the title falls back to the dir name as-is.

@@ -1,7 +1,7 @@
 # A Byte View Of A Struct, Only When It Is Safe
 
 **Level:** staff
-**Topic:** 10-advanced-topics / 04-unsafe-package
+**Topic:** 08-advanced-topics / 04-unsafe-package
 
 ## Context
 

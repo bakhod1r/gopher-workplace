@@ -1,7 +1,7 @@
 # Cancellable Export Pipeline
 
 **Level:** junior
-**Topic:** 06-concurrency → 04-context-and-cancellation
+**Topic:** 05-concurrency → 04-context-and-cancellation
 
 ## Context
 

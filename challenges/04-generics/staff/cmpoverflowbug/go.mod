@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/staff/cmpoverflowbug
+module github.com/gopher-workplace/challenges/04-generics/staff/cmpoverflowbug
 
 go 1.26

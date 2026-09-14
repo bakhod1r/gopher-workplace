@@ -1,7 +1,7 @@
 # Let The Dropped Elements Be Collected
 
 **Level:** junior
-**Topic:** 10-advanced-topics / 01-memory-management-in-depth
+**Topic:** 08-advanced-topics / 01-memory-management-in-depth
 
 ## Context
 

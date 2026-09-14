@@ -1,7 +1,7 @@
 # Reset Forgets a Field
 
 **Level:** senior  
-**Topic:** 12-design-patterns-in-go — builder
+**Topic:** 06-design-patterns-in-go — builder
 
 ## Context
 

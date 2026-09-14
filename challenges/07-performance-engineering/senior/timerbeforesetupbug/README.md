@@ -1,7 +1,7 @@
 # ns/op That Drifts With `b.N`
 
 **Level:** senior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

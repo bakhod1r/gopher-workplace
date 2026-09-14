@@ -1,7 +1,7 @@
 # The Cache That Never Fills
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

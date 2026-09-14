@@ -1,7 +1,7 @@
 # The Profile Merge That Loses Samples
 
 **Level:** staff  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

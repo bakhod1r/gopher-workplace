@@ -1,7 +1,7 @@
 # Leaking Tags
 
 **Level:** senior  
-**Topic:** 12-design-patterns-in-go — functional options
+**Topic:** 06-design-patterns-in-go — functional options
 
 ## Context
 

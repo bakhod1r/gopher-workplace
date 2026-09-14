@@ -1,7 +1,7 @@
 # Deciding When A Number Is Bad News
 
 **Level:** junior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

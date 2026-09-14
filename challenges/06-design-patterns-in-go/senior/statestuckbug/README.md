@@ -1,7 +1,7 @@
 # The Terminal State That Wasn't
 
 **Level:** senior  
-**Topic:** 12-design-patterns-in-go — state
+**Topic:** 06-design-patterns-in-go — state
 
 ## Context
 

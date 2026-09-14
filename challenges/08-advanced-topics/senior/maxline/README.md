@@ -1,7 +1,7 @@
 # Longest Line, Bounded Working Set
 
 **Level:** senior
-**Topic:** 10-advanced-topics / 01-memory-management-in-depth
+**Topic:** 08-advanced-topics / 01-memory-management-in-depth
 
 ## Context
 

@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/04-error-handling/staff/formatnest
+module github.com/gopher-workplace/challenges/03-error-handling/staff/formatnest
 
 go 1.26

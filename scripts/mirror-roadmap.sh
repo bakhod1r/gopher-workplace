@@ -14,6 +14,25 @@ SRC="${SRC:-/Users/mrb/Desktop/SeniorProject/roadmap/Programming/languages/golan
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="$ROOT/challenges"
 
+# RETIRED by default. This renumbers roadmap topics 01..17 and writes them
+# straight into challenges/, which now holds a curated 01..08 learning-path
+# order. Running it would collide (roadmap "05-error-handling" next to the
+# curated "03-error-handling") and scatter .keep dirs through authored topics.
+# Set MIRROR_FORCE=1 only when deliberately re-deriving the grid from scratch.
+if [[ "${MIRROR_FORCE:-0}" != "1" ]]; then
+  cat >&2 <<'MSG'
+mirror-roadmap.sh is retired — it writes roadmap topic numbers (01..17) into
+challenges/, which uses a curated learning-path order (01..08). It would create
+colliding topic dirs.
+
+  regenerate the listing:  bash scripts/hierarchy-skeleton.sh
+  add one puzzle:          scripts/scaffold.sh <topic>/[<subtopic>/]<level> <name> <Func>
+
+Override with MIRROR_FORCE=1 if you really mean to re-derive the grid.
+MSG
+  exit 1
+fi
+
 [[ -d "$SRC" ]] || { echo "source not found: $SRC" >&2; exit 1; }
 
 python3 - "$SRC" "$OUT" <<'PY'

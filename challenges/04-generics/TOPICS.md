@@ -1,6 +1,6 @@
 # 03 Generics — Topics to Master
 
-Layout: `03-generics/<level>/<puzzle>/`, **50 puzzles per level**
+Layout: `04-generics/<level>/<puzzle>/`, **50 puzzles per level**
 (junior, middle, senior, staff) — 200 in total.
 
 The roadmap's 17 generics subtopics are covered inside each level, in

@@ -1,7 +1,7 @@
 # Drop Oldest
 
 **Level:** staff
-**Topic:** 06-concurrency → 02-channels
+**Topic:** 05-concurrency → 02-channels
 **Mode:** debugging — one planted defect
 
 ## Context

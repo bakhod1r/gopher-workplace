@@ -1,7 +1,7 @@
 # Read A Struct Field When You Only Know Its Name
 
 **Level:** middle
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

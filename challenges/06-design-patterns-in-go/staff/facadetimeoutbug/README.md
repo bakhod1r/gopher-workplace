@@ -1,7 +1,7 @@
 # The Budget Nobody Enforced
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — facade
+**Topic:** 06-design-patterns-in-go — facade
 
 ## Context
 

@@ -1,7 +1,7 @@
 # One Buffer, Every Caller
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — adapter
+**Topic:** 06-design-patterns-in-go — adapter
 
 ## Context
 

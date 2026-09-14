@@ -1,7 +1,7 @@
 # The p50 Is One Sample Too High
 
 **Level:** senior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

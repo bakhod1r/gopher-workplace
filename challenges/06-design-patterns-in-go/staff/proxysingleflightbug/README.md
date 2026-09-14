@@ -1,7 +1,7 @@
 # The Leader Nobody Could Find
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — proxy
+**Topic:** 06-design-patterns-in-go — proxy
 
 ## Context
 

@@ -1,7 +1,7 @@
 # The Sketch With Constant-Width Buckets
 
 **Level:** staff  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

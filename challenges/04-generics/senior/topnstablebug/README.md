@@ -1,7 +1,7 @@
 # Top-N That Sorts The Caller's Slice
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/senior/filterinplacebug
+module github.com/gopher-workplace/challenges/04-generics/senior/filterinplacebug
 
 go 1.26

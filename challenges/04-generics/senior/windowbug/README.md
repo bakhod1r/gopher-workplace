@@ -1,7 +1,7 @@
 # Sliding Window Runs Off The End
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

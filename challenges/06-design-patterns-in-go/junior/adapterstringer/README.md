@@ -1,7 +1,7 @@
 # Adapting to fmt.Stringer
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — adapter
+**Topic:** 06-design-patterns-in-go — adapter
 
 ## Context
 

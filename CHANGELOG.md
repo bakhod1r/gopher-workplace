@@ -5,11 +5,11 @@ All notable changes to this project are documented here. Dates are ISO 8601.
 ## [0.7.0] — 2026-09-09
 
 The catalog grows from 450 puzzles to **1,912**. Six new topics land, and
-`06-concurrency` — the largest of them — is complete at every level.
+`05-concurrency` — the largest of them — is complete at every level.
 
 ### Added
 
-- **`06-concurrency` — 602 puzzles, complete.** Five subtopics, 120 puzzles each
+- **`05-concurrency` — 602 puzzles, complete.** Five subtopics, 120 puzzles each
   (junior 30 / middle 30 / senior 30 / staff 30), plus two extra middle slots in
   `03-sync-and-atomics`:
   - **01-goroutines** — lifecycle, `WaitGroup` discipline, per-goroutine
@@ -25,33 +25,33 @@ The catalog grows from 450 puzzles to **1,912**. Six new topics land, and
     partial-batch outcomes, retry amplification.
 - **`02-methods-and-interfaces` — 240 puzzles** (`01-methods` 120,
   `02-interfaces` 120).
-- **`03-generics` — 200 puzzles** (50 per level).
-- **`04-error-handling` — 120 puzzles** (30 per level).
-- **`10-advanced-topics` — 180 puzzles** (45 per level).
-- **`11-performance-engineering` — 120 puzzles so far** (junior 50, middle 50,
+- **`04-generics` — 200 puzzles** (50 per level).
+- **`03-error-handling` — 120 puzzles** (30 per level).
+- **`08-advanced-topics` — 180 puzzles** (45 per level).
+- **`07-performance-engineering` — 120 puzzles so far** (junior 50, middle 50,
   senior 20). This topic is **still in progress**: senior is partial and staff is
   not started.
 
 ### Fixed
 
-- `06-concurrency/02-channels/staff/rpcreply` shipped with no test file and no
+- `05-concurrency/02-channels/staff/rpcreply` shipped with no test file and no
   README/EDUCATION — authored. Its planted defect (an unbuffered reply channel)
   lets a single caller that gave up stall the whole server.
-- `06-concurrency/01-goroutines/staff/prefetchpipeline` passed with its bug
+- `05-concurrency/01-goroutines/staff/prefetchpipeline` passed with its bug
   intact: the test weighed a page by record *length*, and every record was the
   same length, so a page buffer reused under a consumer still summed correctly.
   The weight is now content-sensitive and the defect fails the suite.
-- `06-concurrency/03-sync-and-atomics/middle/leaderlease` and `routetable` were
+- `05-concurrency/03-sync-and-atomics/middle/leaderlease` and `routetable` were
   scaffolded but empty (`go.mod` + `Makefile` only) — both authored.
 
 ### Notes
 
 - Version bumped to 0.7.0; asset cache-buster to `?v=28`; `problems.js`
   regenerated (1,912 puzzles).
-- Every `06-concurrency` module is `gofmt`-clean and `go vet`-clean, and every
+- Every `05-concurrency` module is `gofmt`-clean and `go vet`-clean, and every
   puzzle was verified red→green with `go test -race`.
 - `.keep` markers removed from all authored slots. The remaining ones under
-  `12-design-patterns-in-go` (20) and `13-runtime-and-internals` (6) mark topics
+  `06-design-patterns-in-go` (20) and `13-runtime-and-internals` (6) mark topics
   that are genuinely empty.
 
 ## [0.6.0] — 2026-07-29

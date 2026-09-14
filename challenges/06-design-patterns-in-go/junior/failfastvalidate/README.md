@@ -1,7 +1,7 @@
 # Validate Before You Start
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — fail fast
+**Topic:** 06-design-patterns-in-go — fail fast
 
 ## Context
 

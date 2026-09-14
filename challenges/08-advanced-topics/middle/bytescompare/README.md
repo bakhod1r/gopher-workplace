@@ -1,7 +1,7 @@
 # Compare Bytes Without Making A String
 
 **Level:** middle
-**Topic:** 10-advanced-topics / 02-escape-analysis
+**Topic:** 08-advanced-topics / 02-escape-analysis
 
 ## Context
 

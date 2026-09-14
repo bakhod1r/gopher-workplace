@@ -1,7 +1,7 @@
 # Read A Wide Value Out Of A Byte Buffer
 
 **Level:** middle
-**Topic:** 10-advanced-topics / 04-unsafe-package
+**Topic:** 08-advanced-topics / 04-unsafe-package
 
 ## Context
 

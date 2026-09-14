@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/06-concurrency/01-goroutines/middle/artifactgc
+module github.com/gopher-workplace/challenges/05-concurrency/01-goroutines/middle/artifactgc
 
 go 1.26

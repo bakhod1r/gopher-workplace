@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/junior/listgen
+module github.com/gopher-workplace/challenges/04-generics/junior/listgen
 
 go 1.26

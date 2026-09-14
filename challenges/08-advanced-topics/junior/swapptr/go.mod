@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/10-advanced-topics/junior/swapptr
+module github.com/gopher-workplace/challenges/08-advanced-topics/junior/swapptr
 
 go 1.26

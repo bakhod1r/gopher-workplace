@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/11-performance-engineering/senior/sinkmissingbug
+module github.com/gopher-workplace/challenges/07-performance-engineering/senior/sinkmissingbug
 
 go 1.26

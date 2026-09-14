@@ -1,7 +1,7 @@
 # Paged Export Fetcher
 
 **Level:** senior
-**Topic:** 06-concurrency → 02-channels
+**Topic:** 05-concurrency → 02-channels
 
 ## Context
 

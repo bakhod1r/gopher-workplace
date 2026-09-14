@@ -1,7 +1,7 @@
 # Sum Of Positives
 
 **Level:** junior
-**Topic:** 04-error-handling
+**Topic:** 03-error-handling
 
 ## Context
 

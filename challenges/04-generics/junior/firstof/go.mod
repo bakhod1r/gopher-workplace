@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/junior/firstof
+module github.com/gopher-workplace/challenges/04-generics/junior/firstof
 
 go 1.26

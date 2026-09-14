@@ -1,936 +1,213 @@
 # Challenges hierarchy
 
-1:1 mirror of the Go roadmap source tree (roadmap `01-introduction-to-go`
-excluded; topics renumbered from 01). Structure follows the roadmap's own
-nesting. The **level** dimension (junior · middle · senior · staff) lives
-*inside* a leaf, added at generation time.
+Generated listing of the real tree under `challenges/`. Topic is outermost and
+its `NN` is the learning-path order; **level** (junior · middle · senior ·
+staff) is the innermost dir, directly above each puzzle.
 
 ```
-challenges/<NN-topic>/…/<leaf>/<level>/<puzzle>/
+challenges/<NN-topic>/[<MM-subtopic>/]<level>/<puzzle>/
 ```
 
-- Leaf dirs hold a `.keep` until authored.
-- Skeleton: `bash scripts/mirror-roadmap.sh`.
+- A topic either splits into `MM-subtopic` dirs or holds the four level dirs
+  directly. Both shapes appear below.
+- Unauthored slots hold a `.keep`.
+- Regenerate with `bash scripts/hierarchy-skeleton.sh` — this file is output,
+  never hand-edited.
+- Structure spec: [PLAN.md](PLAN.md). Authoring law: [GENERATION.md](GENERATION.md).
 
-**Topics:** 17.
+**Topics:** 8.
 
 ---
 
 ## 01-language-basics
-*475 dirs · 450 leaves*
+*450 puzzles · subtopic shape*
 
-- 01-variables-and-constants
-  - junior
-    - byteunits  ·leaf
-    - discard  ·leaf
-    - endpoint  ·leaf
-    - plan-limits  ·leaf
-    - retries  ·leaf
-    - shadow  ·leaf
-    - swap  ·leaf
-    - temperature  ·leaf
-    - typedconst  ·leaf
-    - zerovalues  ·leaf
-  - middle
-    - byte-shift  ·leaf
-    - clamp  ·leaf
-    - frame-budget  ·leaf
-    - int-limits  ·leaf
-    - iota-perms  ·leaf
-    - pi-precision  ·leaf
-    - revoke  ·leaf
-    - score-tiers  ·leaf
-    - temp-scale  ·leaf
-    - weekday-iota  ·leaf
-  - senior
-    - iota-offset  ·leaf
-    - kb-shift  ·leaf
-    - maxint-signbit  ·leaf
-    - percent-order  ·leaf
-    - revoke-xor  ·leaf
-    - rgb-pack  ·leaf
-    - status-zero  ·leaf
-    - sum-shadow  ·leaf
-    - tier-threshold  ·leaf
-    - uint-underflow  ·leaf
-  - staff
-    - abs-minint  ·leaf
-    - fixed-cents  ·leaf
-    - float32-precision  ·leaf
-    - hex-byte  ·leaf
-    - iota-reset  ·leaf
-    - kib-scale  ·leaf
-    - minint-shift  ·leaf
-    - overflow-mul  ·leaf
-    - signbit-mask  ·leaf
-    - untyped-ratio  ·leaf
-- 02-data-types
-  - junior
-    - almostequal  ·leaf
-    - average  ·leaf
-    - bytecat  ·leaf
-    - c2f  ·leaf
-    - checksum  ·leaf
-    - clockmod  ·leaf
-    - complexabs  ·leaf
-    - escapes  ·leaf
-    - evenodd  ·leaf
-    - firstrune  ·leaf
-    - hexdigit  ·leaf
-    - majority  ·leaf
-    - nancheck  ·leaf
-    - narrowing  ·leaf
-    - quote  ·leaf
-    - rawpath  ·leaf
-    - round2  ·leaf
-    - runecount  ·leaf
-    - truncate  ·leaf
-    - vowelcount  ·leaf
-  - middle
-    - atoi  ·leaf
-    - baseconv  ·leaf
-    - caesar  ·leaf
-    - clamp01  ·leaf
-    - csvfield  ·leaf
-    - epsiloneq  ·leaf
-    - gcd  ·leaf
-    - hexencode  ·leaf
-    - itoa  ·leaf
-    - lerp  ·leaf
-    - luhn  ·leaf
-    - moneyparse  ·leaf
-    - parsehex  ·leaf
-    - popcount  ·leaf
-    - reverserunes  ·leaf
-    - rotate  ·leaf
-    - semverparse  ·leaf
-    - slugify  ·leaf
-    - titlecase  ·leaf
-    - utf8truncate  ·leaf
-  - senior
-    - clampbyte  ·leaf
-    - countwords  ·leaf
-    - csvsplit  ·leaf
-    - durationparse  ·leaf
-    - fletcher16  ·leaf
-    - hexdecode  ·leaf
-    - ipv4parse  ·leaf
-    - jsonescape  ·leaf
-    - maskcard  ·leaf
-    - normspaces  ·leaf
-    - ordinal  ·leaf
-    - padleft  ·leaf
-    - parsebool  ·leaf
-    - runeat  ·leaf
-    - runewidth  ·leaf
-    - splitlines  ·leaf
-    - tolowerascii  ·leaf
-    - wordwrap  ·leaf
-  - staff
-    - bankround  ·leaf
-    - base64val  ·leaf
-    - checkedadd  ·leaf
-    - endianswap  ·leaf
-    - floatbits  ·leaf
-    - fnv1a  ·leaf
-    - graycode  ·leaf
-    - parity  ·leaf
-    - rune2decode  ·leaf
-    - utf8count  ·leaf
-    - utf8valid  ·leaf
-    - varint  ·leaf
-- 03-composite-types
-  - junior
-    - arrayval  ·leaf
-    - checkoutgrid  ·leaf
-    - concat  ·leaf
-    - contains  ·leaf
-    - copyslice  ·leaf
-    - counter  ·leaf
-    - dedupe  ·leaf
-    - filterpos  ·leaf
-    - flatten  ·leaf
-    - getdefault  ·leaf
-    - gradebook  ·leaf
-    - invert  ·leaf
-    - keys  ·leaf
-    - lastn  ·leaf
-    - lookup  ·leaf
-    - mapmerge  ·leaf
-    - minmax  ·leaf
-    - point  ·leaf
-    - rectarea  ·leaf
-    - removeindex  ·leaf
-    - reverse  ·leaf
-    - rowsum  ·leaf
-    - structsum  ·leaf
-    - structupdate  ·leaf
-    - subslice  ·leaf
-    - sumints  ·leaf
-    - uniquecount  ·leaf
-    - wordfreq  ·leaf
-  - middle
-    - anagramgroup  ·leaf
-    - chunk  ·leaf
-    - dedupesorted  ·leaf
-    - groupby  ·leaf
-    - groupstructs  ·leaf
-    - histogram  ·leaf
-    - insertat  ·leaf
-    - joinmanual  ·leaf
-    - matmul  ·leaf
-    - mergesorted  ·leaf
-    - mostcommon  ·leaf
-    - movezeros  ·leaf
-    - partition  ·leaf
-    - reverseinplace  ·leaf
-    - rotate  ·leaf
-    - runlength  ·leaf
-    - setdiff  ·leaf
-    - setintersect  ·leaf
-    - setunion  ·leaf
-    - sortstructs  ·leaf
-    - splitmanual  ·leaf
-    - structfilter  ·leaf
-    - takewhile  ·leaf
-    - topk  ·leaf
-    - transpose  ·leaf
-    - twosum  ·leaf
-    - window  ·leaf
-    - zip  ·leaf
-  - senior
-    - appendcapshared  ·leaf
-    - appendnotcaptured  ·leaf
-    - arrayvalue  ·leaf
-    - commaokzero  ·leaf
-    - copyemptydst  ·leaf
-    - deduporder  ·leaf
-    - embeddingshadow  ·leaf
-    - emptystructset  ·leaf
-    - filterreuse  ·leaf
-    - grid2dalias  ·leaf
-    - jsontag  ·leaf
-    - mapstructupdate  ·leaf
-    - mergedirection  ·leaf
-    - nestedmapinit  ·leaf
-    - nilmap  ·leaf
-    - nilvsempty  ·leaf
-    - preallocindex  ·leaf
-    - rangecopymutate  ·leaf
-    - removeorder  ·leaf
-    - shallowclone  ·leaf
-    - sliceequal  ·leaf
-    - sortmutates  ·leaf
-    - stackpop  ·leaf
-    - subsliceclamp  ·leaf
-    - twodshallow  ·leaf
-    - valuereceiver  ·leaf
-  - staff
-    - appendnilreturn  ·leaf
-    - appendtwobranch  ·leaf
-    - bufconcat  ·leaf
-    - clipcap  ·leaf
-    - copyshiftleft  ·leaf
-    - gridcolsum  ·leaf
-    - growthstale  ·leaf
-    - insertshift  ·leaf
-    - keyfromstruct  ·leaf
-    - maparraykey  ·leaf
-    - mapclonesharedslice  ·leaf
-    - mapniljson  ·leaf
-    - ringbuffer  ·leaf
-    - rotate90  ·leaf
-    - sliceleak  ·leaf
-    - slicetoarray  ·leaf
-    - stringimmutable  ·leaf
-    - structpadding  ·leaf
-- 04-functions
-  - junior
-    - absif  ·leaf
-    - averagef  ·leaf
-    - cascade  ·leaf
-    - clampf  ·leaf
-    - clamploop  ·leaf
-    - countdown  ·leaf
-    - countword  ·leaf
-    - dayname  ·leaf
-    - divmod  ·leaf
-    - doublecopy  ·leaf
-    - firstlast  ·leaf
-    - fizzbuzz  ·leaf
-    - gcdloop  ·leaf
-    - grade  ·leaf
-    - gradeif  ·leaf
-    - gridsum  ·leaf
-    - ifinit  ·leaf
-    - joinv  ·leaf
-    - leapyear  ·leaf
-    - max3  ·leaf
-    - minmax  ·leaf
-    - nocopysliceval  ·leaf
-    - reverseloop  ·leaf
-    - signswitch  ·leaf
-    - sumrange  ·leaf
-    - sumv  ·leaf
-    - swap2  ·leaf
-    - tagless  ·leaf
-    - tally  ·leaf
-    - weekday  ·leaf
-  - middle
-    - adder  ·leaf
-    - appendall  ·leaf
-    - bumpptr  ·leaf
-    - compose  ·leaf
-    - counter  ·leaf
-    - curry  ·leaf
-    - deferbump  ·leaf
-    - deferloop  ·leaf
-    - deferorder  ·leaf
-    - defersnapshot  ·leaf
-    - dropwhile  ·leaf
-    - fallthru  ·leaf
-    - filterints  ·leaf
-    - firstpair  ·leaf
-    - flatten  ·leaf
-    - gotoretry  ·leaf
-    - groupby  ·leaf
-    - mapints  ·leaf
-    - maxvar  ·leaf
-    - memoize  ·leaf
-    - namedret  ·leaf
-    - oncefn  ·leaf
-    - perindex  ·leaf
-    - pipeline  ·leaf
-    - reduceints  ·leaf
-    - repeatfn  ·leaf
-    - safecall  ·leaf
-    - takewhile  ·leaf
-    - tracker  ·leaf
-    - zipwith  ·leaf
-  - senior
-    - aliasbug  ·leaf
-    - allpositive  ·leaf
-    - appendclobber  ·leaf
-    - appendignored  ·leaf
-    - bsearchbug  ·leaf
-    - classifybug  ·leaf
-    - cleanupcount  ·leaf
-    - copyshort  ·leaf
-    - counternilmap  ·leaf
-    - deferargbug  ·leaf
-    - deferwipe  ·leaf
-    - deletebug  ·leaf
-    - factbug  ·leaf
-    - handlerbug  ·leaf
-    - insertbug  ·leaf
-    - nestedmap  ·leaf
-    - oddbug  ·leaf
-    - pairbug  ·leaf
-    - prefixbug  ·leaf
-    - rangemutate  ·leaf
-    - recoverdirect  ·leaf
-    - reversebug  ·leaf
-    - runecount  ·leaf
-    - shadowerr  ·leaf
-    - skipbug  ·leaf
-    - spreadmissing  ·leaf
-    - stalecap  ·leaf
-    - thresholdbug  ·leaf
-    - tierbug  ·leaf
-    - windowmax  ·leaf
-  - staff
-    - accreset  ·leaf
-    - appendwhilerange  ·leaf
-    - bareoverwrite  ·leaf
-    - bytesum  ·leaf
-    - capretain  ·leaf
-    - commaok  ·leaf
-    - compactcopy  ·leaf
-    - deferbeforeacq  ·leaf
-    - deferslicearg  ·leaf
-    - elemptr  ·leaf
-    - iifeinit  ·leaf
-    - labeledcont  ·leaf
-    - maskpanic  ·leaf
-    - methodval  ·leaf
-    - nilappend  ·leaf
-    - nilcallback  ·leaf
-    - prealloc  ·leaf
-    - recoverlost  ·leaf
-    - recovertype  ·leaf
-    - repanic  ·leaf
-    - reusedbuffer  ·leaf
-    - rotate3  ·leaf
-    - runeindex  ·leaf
-    - sharedcell  ·leaf
-    - shortcircuit  ·leaf
-    - stackpush  ·leaf
-    - switchinit  ·leaf
-    - tracescope  ·leaf
-    - twoappend  ·leaf
-    - wraperr  ·leaf
-- 05-pointers
-  - junior
-    - addvia  ·leaf
-    - applyptr  ·leaf
-    - bumpfield  ·leaf
-    - clampptr  ·leaf
-    - clearref  ·leaf
-    - copyval  ·leaf
-    - countnil  ·leaf
-    - deposit  ·leaf
-    - doubleidx  ·leaf
-    - fillptr  ·leaf
-    - incptr  ·leaf
-    - isempty  ·leaf
-    - listlen  ·leaf
-    - mapbump  ·leaf
-    - maxptr  ·leaf
-    - negate  ·leaf
-    - newint  ·leaf
-    - orzero  ·leaf
-    - pushslice  ·leaf
-    - reseat  ·leaf
-    - resetnode  ·leaf
-    - samecart  ·leaf
-    - sameptr  ·leaf
-    - scaleall  ·leaf
-    - setzero  ·leaf
-    - sumptrs  ·leaf
-    - swapcounts  ·leaf
-    - swapptr  ·leaf
-    - toggle  ·leaf
-    - valueor  ·leaf
-  - middle
-    - appendtail  ·leaf
-    - boundmethod  ·leaf
-    - bstcontains  ·leaf
-    - bstinsert  ·leaf
-    - bucketadd  ·leaf
-    - concatlist  ·leaf
-    - copylist  ·leaf
-    - counterinc  ·leaf
-    - countif  ·leaf
-    - countleaves  ·leaf
-    - deduplist  ·leaf
-    - dellist  ·leaf
-    - elemptrs  ·leaf
-    - hascycle  ·leaf
-    - listslice  ·leaf
-    - makeuser  ·leaf
-    - mergelists  ·leaf
-    - midnode  ·leaf
-    - mirrortree  ·leaf
-    - nthfromend  ·leaf
-    - ptrstack  ·leaf
-    - pushfront  ·leaf
-    - revlist  ·leaf
-    - rotatelist  ·leaf
-    - setfield  ·leaf
-    - sumlist  ·leaf
-    - sumtree  ·leaf
-    - swappairs  ·leaf
-    - treeheight  ·leaf
-    - vscale  ·leaf
-  - senior
-    - applyinplace  ·leaf
-    - clonesharetail  ·leaf
-    - cyclenoguard  ·leaf
-    - dblappend  ·leaf
-    - delhead  ·leaf
-    - derefearly  ·leaf
-    - elemstale  ·leaf
-    - eqconfuse  ·leaf
-    - hoistedaddr  ·leaf
-    - insertnoreattach  ·leaf
-    - insertoverwrite  ·leaf
-    - lenoffbyone  ·leaf
-    - mapptrupdate  ·leaf
-    - mergelost  ·leaf
-    - methodcopy  ·leaf
-    - minseed  ·leaf
-    - nestptr  ·leaf
-    - nthoff  ·leaf
-    - popnoguard  ·leaf
-    - pushnoassign  ·leaf
-    - removeatlist  ·leaf
-    - reseatlocal  ·leaf
-    - reverselose  ·leaf
-    - revreturnhead  ·leaf
-    - shallowclone  ·leaf
-    - shallowcopy  ·leaf
-    - sumtreebug  ·leaf
-    - swapwrong  ·leaf
-    - tailnoupdate  ·leaf
-    - valuerecv  ·leaf
-  - staff
-    - alignof  ·leaf
-    - arraysharing  ·leaf
-    - arrtoslice  ·leaf
-    - clearptrs  ·leaf
-    - deepptrfield  ·leaf
-    - escapereturn  ·leaf
-    - escapeslice  ·leaf
-    - fieldoffset  ·leaf
-    - floatbits  ·leaf
-    - mapdelnil  ·leaf
-    - mapstructptr  ·leaf
-    - methodexpr  ·leaf
-    - nilslicedata  ·leaf
-    - nilunsafe  ·leaf
-    - offsetpad  ·leaf
-    - poolreset  ·leaf
-    - ptrfieldsize  ·leaf
-    - retainbacking  ·leaf
-    - shrinkretain  ·leaf
-    - sizeofarray  ·leaf
-    - sizeofptr  ·leaf
-    - sizeorder  ·leaf
-    - slicedata  ·leaf
-    - strbytes  ·leaf
-    - stringbyte  ·leaf
-    - structasarray  ·leaf
-    - structconv  ·leaf
-    - unsafeslice  ·leaf
-    - unsafestride  ·leaf
-    - widthmismatch  ·leaf
+### 01-variables-and-constants
+- **junior** (10)
+  `byteunits`, `discard`, `endpoint`, `plan-limits`, `retries`, `shadow`, `swap`, `temperature`, `typedconst`, `zerovalues`
+- **middle** (10)
+  `byte-shift`, `clamp`, `frame-budget`, `int-limits`, `iota-perms`, `pi-precision`, `revoke`, `score-tiers`, `temp-scale`, `weekday-iota`
+- **senior** (10)
+  `iota-offset`, `kb-shift`, `maxint-signbit`, `percent-order`, `revoke-xor`, `rgb-pack`, `status-zero`, `sum-shadow`, `tier-threshold`, `uint-underflow`
+- **staff** (10)
+  `abs-minint`, `fixed-cents`, `float32-precision`, `hex-byte`, `iota-reset`, `kib-scale`, `minint-shift`, `overflow-mul`, `signbit-mask`, `untyped-ratio`
+
+### 02-data-types
+- **junior** (20)
+  `almostequal`, `average`, `bytecat`, `c2f`, `checksum`, `clockmod`, `complexabs`, `escapes`, `evenodd`, `firstrune`, `hexdigit`, `majority`, `nancheck`, `narrowing`, `quote`, `rawpath`, `round2`, `runecount`, `truncate`, `vowelcount`
+- **middle** (20)
+  `atoi`, `baseconv`, `caesar`, `clamp01`, `csvfield`, `epsiloneq`, `gcd`, `hexencode`, `itoa`, `lerp`, `luhn`, `moneyparse`, `parsehex`, `popcount`, `reverserunes`, `rotate`, `semverparse`, `slugify`, `titlecase`, `utf8truncate`
+- **senior** (18)
+  `clampbyte`, `countwords`, `csvsplit`, `durationparse`, `fletcher16`, `hexdecode`, `ipv4parse`, `jsonescape`, `maskcard`, `normspaces`, `ordinal`, `padleft`, `parsebool`, `runeat`, `runewidth`, `splitlines`, `tolowerascii`, `wordwrap`
+- **staff** (12)
+  `bankround`, `base64val`, `checkedadd`, `endianswap`, `floatbits`, `fnv1a`, `graycode`, `parity`, `rune2decode`, `utf8count`, `utf8valid`, `varint`
+
+### 03-composite-types
+- **junior** (28)
+  `arrayval`, `checkoutgrid`, `concat`, `contains`, `copyslice`, `counter`, `dedupe`, `filterpos`, `flatten`, `getdefault`, `gradebook`, `invert`, `keys`, `lastn`, `lookup`, `mapmerge`, `minmax`, `point`, `rectarea`, `removeindex`, `reverse`, `rowsum`, `structsum`, `structupdate`, `subslice`, `sumints`, `uniquecount`, `wordfreq`
+- **middle** (28)
+  `anagramgroup`, `chunk`, `dedupesorted`, `groupby`, `groupstructs`, `histogram`, `insertat`, `joinmanual`, `matmul`, `mergesorted`, `mostcommon`, `movezeros`, `partition`, `reverseinplace`, `rotate`, `runlength`, `setdiff`, `setintersect`, `setunion`, `sortstructs`, `splitmanual`, `structfilter`, `takewhile`, `topk`, `transpose`, `twosum`, `window`, `zip`
+- **senior** (26)
+  `appendcapshared`, `appendnotcaptured`, `arrayvalue`, `commaokzero`, `copyemptydst`, `deduporder`, `embeddingshadow`, `emptystructset`, `filterreuse`, `grid2dalias`, `jsontag`, `mapstructupdate`, `mergedirection`, `nestedmapinit`, `nilmap`, `nilvsempty`, `preallocindex`, `rangecopymutate`, `removeorder`, `shallowclone`, `sliceequal`, `sortmutates`, `stackpop`, `subsliceclamp`, `twodshallow`, `valuereceiver`
+- **staff** (18)
+  `appendnilreturn`, `appendtwobranch`, `bufconcat`, `clipcap`, `copyshiftleft`, `gridcolsum`, `growthstale`, `insertshift`, `keyfromstruct`, `maparraykey`, `mapclonesharedslice`, `mapniljson`, `ringbuffer`, `rotate90`, `sliceleak`, `slicetoarray`, `stringimmutable`, `structpadding`
+
+### 04-functions
+- **junior** (30)
+  `absif`, `averagef`, `cascade`, `clampf`, `clamploop`, `countdown`, `countword`, `dayname`, `divmod`, `doublecopy`, `firstlast`, `fizzbuzz`, `gcdloop`, `grade`, `gradeif`, `gridsum`, `ifinit`, `joinv`, `leapyear`, `max3`, `minmax`, `nocopysliceval`, `reverseloop`, `signswitch`, `sumrange`, `sumv`, `swap2`, `tagless`, `tally`, `weekday`
+- **middle** (30)
+  `adder`, `appendall`, `bumpptr`, `compose`, `counter`, `curry`, `deferbump`, `deferloop`, `deferorder`, `defersnapshot`, `dropwhile`, `fallthru`, `filterints`, `firstpair`, `flatten`, `gotoretry`, `groupby`, `mapints`, `maxvar`, `memoize`, `namedret`, `oncefn`, `perindex`, `pipeline`, `reduceints`, `repeatfn`, `safecall`, `takewhile`, `tracker`, `zipwith`
+- **senior** (30)
+  `aliasbug`, `allpositive`, `appendclobber`, `appendignored`, `bsearchbug`, `classifybug`, `cleanupcount`, `copyshort`, `counternilmap`, `deferargbug`, `deferwipe`, `deletebug`, `factbug`, `handlerbug`, `insertbug`, `nestedmap`, `oddbug`, `pairbug`, `prefixbug`, `rangemutate`, `recoverdirect`, `reversebug`, `runecount`, `shadowerr`, `skipbug`, `spreadmissing`, `stalecap`, `thresholdbug`, `tierbug`, `windowmax`
+- **staff** (30)
+  `accreset`, `appendwhilerange`, `bareoverwrite`, `bytesum`, `capretain`, `commaok`, `compactcopy`, `deferbeforeacq`, `deferslicearg`, `elemptr`, `iifeinit`, `labeledcont`, `maskpanic`, `methodval`, `nilappend`, `nilcallback`, `prealloc`, `recoverlost`, `recovertype`, `repanic`, `reusedbuffer`, `rotate3`, `runeindex`, `sharedcell`, `shortcircuit`, `stackpush`, `switchinit`, `tracescope`, `twoappend`, `wraperr`
+
+### 05-pointers
+- **junior** (30)
+  `addvia`, `applyptr`, `bumpfield`, `clampptr`, `clearref`, `copyval`, `countnil`, `deposit`, `doubleidx`, `fillptr`, `incptr`, `isempty`, `listlen`, `mapbump`, `maxptr`, `negate`, `newint`, `orzero`, `pushslice`, `reseat`, `resetnode`, `samecart`, `sameptr`, `scaleall`, `setzero`, `sumptrs`, `swapcounts`, `swapptr`, `toggle`, `valueor`
+- **middle** (30)
+  `appendtail`, `boundmethod`, `bstcontains`, `bstinsert`, `bucketadd`, `concatlist`, `copylist`, `counterinc`, `countif`, `countleaves`, `deduplist`, `dellist`, `elemptrs`, `hascycle`, `listslice`, `makeuser`, `mergelists`, `midnode`, `mirrortree`, `nthfromend`, `ptrstack`, `pushfront`, `revlist`, `rotatelist`, `setfield`, `sumlist`, `sumtree`, `swappairs`, `treeheight`, `vscale`
+- **senior** (30)
+  `applyinplace`, `clonesharetail`, `cyclenoguard`, `dblappend`, `delhead`, `derefearly`, `elemstale`, `eqconfuse`, `hoistedaddr`, `insertnoreattach`, `insertoverwrite`, `lenoffbyone`, `mapptrupdate`, `mergelost`, `methodcopy`, `minseed`, `nestptr`, `nthoff`, `popnoguard`, `pushnoassign`, `removeatlist`, `reseatlocal`, `reverselose`, `revreturnhead`, `shallowclone`, `shallowcopy`, `sumtreebug`, `swapwrong`, `tailnoupdate`, `valuerecv`
+- **staff** (30)
+  `alignof`, `arraysharing`, `arrtoslice`, `clearptrs`, `deepptrfield`, `escapereturn`, `escapeslice`, `fieldoffset`, `floatbits`, `mapdelnil`, `mapstructptr`, `methodexpr`, `nilslicedata`, `nilunsafe`, `offsetpad`, `poolreset`, `ptrfieldsize`, `retainbacking`, `shrinkretain`, `sizeofarray`, `sizeofptr`, `sizeorder`, `slicedata`, `strbytes`, `stringbyte`, `structasarray`, `structconv`, `unsafeslice`, `unsafestride`, `widthmismatch`
 
 ## 02-methods-and-interfaces
-*19 dirs · 19 leaves*
+*240 puzzles · subtopic shape*
 
-- 01-methods-vs-functions  ·leaf
-- 02-pointer-receivers  ·leaf
-- 03-value-receivers  ·leaf
-- 04-interfaces-basics  ·leaf
-- 05-empty-interfaces  ·leaf
-- 06-embedding-interfaces  ·leaf
-- 07-type-assertions  ·leaf
-- 08-type-switch  ·leaf
-- 09-method-sets-deep  ·leaf
-- 10-interface-internals  ·leaf
-- 11-method-dispatch  ·leaf
-- 12-common-interfaces  ·leaf
-- 13-interface-best-practices  ·leaf
-- 14-interface-anti-patterns  ·leaf
-- 15-method-values-and-expressions  ·leaf
-- 16-methods-on-defined-types  ·leaf
-- 17-sealed-interfaces  ·leaf
-- 18-cross-package-methods  ·leaf
-- 19-struct-method-promotion  ·leaf
+### 01-methods
+- **junior** (30)
+  `absval`, `addcalc`, `area`, `average`, `celsius`, `deposit`, `describe`, `distance`, `doubled`, `fullname`, `greet`, `increment`, `isadult`, `isempty`, `iseven`, `listlen`, `maxval`, `minval`, `negate`, `peek`, `perimeter`, `popstk`, `pushstk`, `resetctr`, `scale`, `statssum`, `toggle`, `translate`, `upper`, `withdraw`
+- **middle** (30)
+  `applyfn`, `applyslice`, `buildstr`, `chainptr`, `closurectr`, `compareto`, `decoder`, `deepclone`, `embedcount`, `encoder`, `filterslice`, `fmtstringer`, `httpmethod`, `iterator`, `jsonmarshal`, `jsonunmarshal`, `makeadder`, `mapslice`, `mergeobj`, `methodexpr`, `methodval`, `multicheck`, `multiembed`, `override`, `pipebuild`, `promote`, `reduceslice`, `sortby`, `treewalk`, `withopt`
+- **senior** (30)
+  `adapterpatt`, `asyncfetch`, `backoff`, `builderpatt`, `chainresp`, `circuitbreak`, `commandpatt`, `compositepatt`, `decorator`, `eventbus`, `facadepatt`, `factorymeth`, `flyweightpatt`, `iterpatt`, `lazyinit`, `mementopatt`, `memorize`, `middleware`, `observer`, `onceinit`, `poolworker`, `proxyobj`, `pubsub`, `ratelimit`, `retrylogic`, `statepattern`, `strategypatt`, `templatemeth`, `timerreset`, `visitorpatt`
+- **staff** (30)
+  `actorpatt`, `actorrouter`, `arcpool`, `astrewriter`, `astvisitor`, `bloomfilter`, `concurmap`, `countmin`, `epollwrap`, `exprparser`, `fluxpattern`, `gcmark`, `gcswp`, `hazardptr`, `hyperlogl`, `io_uring`, `jitsim`, `lockfreestk`, `lrumemcache`, `mmapfile`, `promisefut`, `raftnode`, `reactivepatt`, `readcopyp`, `ringbuffer`, `rwlockopt`, `shardedmap`, `stmtransact`, `syncpool`, `vmopcode`
 
-## 03-generics
-*17 dirs · 17 leaves*
+### 02-interfaces
+- **junior** (30)
+  `animalsay`, `authcheck`, `cloner`, `closerifc`, `compareifc`, `counter`, `describer`, `eater`, `enumerifc`, `erriface`, `flyer`, `formatter`, `logger`, `marshaler`, `notifier`, `payment`, `readerifc`, `resetter`, `sayhello`, `shapearea`, `shapeperi`, `sortiface`, `speaker`, `storage`, `stringer`, `swimmer`, `toggler`, `unmarshaler`, `validator`, `writerifc`
+- **middle** (30)
+  `anyvalue`, `assertsafe`, `cachelayer`, `comparator`, `decorator`, `erroras`, `errorsis`, `fmtstring`, `funcadapt`, `groupby`, `ifacecomp`, `ifaceembed`, `ifacemap`, `ifaceslice`, `iowriter`, `marshalreg`, `mergesort`, `methodset`, `middleware`, `niliface`, `nullobject`, `pluginreg`, `retryifc`, `roundtrip`, `sortslice`, `statemach`, `streamfilt`, `typeassert`, `typeswitch`, `visitorifc`
+- **senior** (30)
+  `allocbound`, `batchwriter`, `bloomifc`, `boundedcache`, `chunkreader`, `circuitifc`, `copyonwrite`, `ctxsource`, `deadlineifc`, `dedupstream`, `escapeaudit`, `histogram`, `iterchain`, `lazyload`, `lrucache`, `mergemany`, `observerbus`, `pipelinestg`, `poolencoder`, `ratelimitifc`, `refcount`, `ringsink`, `semaphoreifc`, `shardstore`, `singleflight`, `sinkfanout`, `streamagg`, `topkstream`, `workerpool`, `zerocopy`
+- **staff** (30)
+  `atomicbitset`, `atomicswap`, `atomicvsmutex`, `boundedq`, `chanselect`, `ctxtree`, `cyclicbarrier`, `epochreclaim`, `errgrouplite`, `falsesharing`, `fanin`, `finalizerq`, `goroutineleak`, `ifaceheader`, `itabcost`, `lockfreestk`, `memmodelpub`, `methodvalue`, `mpmcring`, `onceresult`, `panicunwind`, `parallelmap`, `rwlockopt`, `seqlockifc`, `sliceleak`, `spinlock`, `structlayout`, `typeswitchtab`, `unsafeslice`, `workstealq`
 
-- 01-why-generics  ·leaf
-- 02-generic-functions  ·leaf
-- 03-generic-types-interfaces  ·leaf
-- 04-type-constraints  ·leaf
-- 05-type-inference  ·leaf
-- 06-generic-constraints-deep  ·leaf
-- 07-generic-performance  ·leaf
-- 08-generics-vs-interfaces  ·leaf
-- 09-generic-data-structures  ·leaf
-- 10-generic-limitations  ·leaf
-- 11-methods-on-generic-types  ·leaf
-- 12-stdlib-generic-packages  ·leaf
-- 13-comparable-and-ordered  ·leaf
-- 14-generic-type-aliases  ·leaf
-- 15-recursive-type-constraints  ·leaf
-- 16-generic-pitfalls  ·leaf
-- 17-generic-testing-helpers  ·leaf
+## 03-error-handling
+*120 puzzles · flat shape*
 
-## 04-error-handling
-*13 dirs · 13 leaves*
+- **junior** (30)
+  `allnil`, `cfgget`, `checktemp`, `chunksize`, `counterrs`, `divide`, `elemat`, `errmsg`, `firsterr`, `firstfail`, `haserror`, `inrange`, `lasterr`, `lookupkey`, `modulo`, `mustfind`, `ordefault`, `orzero`, `parsepair`, `percent`, `popstack`, `positive`, `requiretext`, `retrytwice`, `sqrtneg`, `sumpositive`, `validage`, `validateall`, `validemail`, `withdraw`
+- **middle** (30)
+  `asinjoin`, `causeerr`, `chainmsgs`, `classify`, `errorlist`, `fielderrs`, `findsentinel`, `httpcode`, `indexwrap`, `isany`, `isnotfound`, `joinerrs`, `joinmsgs`, `joinsplit`, `mapwrap`, `mustatoi`, `parseerr`, `retryattempts`, `rootcause`, `runall`, `safeclose`, `stripwrap`, `temperr`, `unwrapone`, `validationerr`, `wrapall`, `wrapdepth`, `wraperr`, `wrapfunc`, `wrapnonnil`
+- **senior** (30)
+  `assertpanic`, `budgetsteps`, `circuitstate`, `dedupeerrs`, `deferorder`, `errcache`, `errclass`, `errcollector`, `errreport`, `firstsuccess`, `grouprules`, `mustatoipanic`, `mustvalue`, `namedresult`, `nilinterface`, `opaqueerr`, `panicerror`, `panicindefer`, `recoverdiv`, `recoverloop`, `retrypolicy`, `runsafe`, `safecall`, `sanitize`, `stackframes`, `tolerantparse`, `tracederr`, `twophase`, `withstack`, `wrapbudget`
+- **staff** (30)
+  `asall`, `asinterface`, `boundedjoin`, `chainto`, `consterr`, `customas`, `customis`, `dedupejoin`, `depthlimit`, `firstleaf`, `formatnest`, `formatverb`, `isprecedence`, `joinflatten`, `joinorder`, `leafsummary`, `matchfunc`, `multiwrap`, `nilsafejoin`, `noallocerr`, `panicstack`, `repanic`, `safeis`, `sentineltable`, `treedepth`, `treestring`, `unwrapboth`, `unwrapcycle`, `walkchain`, `wraponce`
 
-- 01-error-handling-basics  ·leaf
-- 02-error-interface  ·leaf
-- 03-errors-new  ·leaf
-- 04-fmt-errorf  ·leaf
-- 05-wrapping-unwrapping-errors  ·leaf
-- 06-sentinel-errors  ·leaf
-- 07-panic-and-recover  ·leaf
-- 08-stack-traces-debugging  ·leaf
-- 09-errors-is-vs-as-deep  ·leaf
-- 10-custom-error-types  ·leaf
-- 11-errors-join  ·leaf
-- 12-error-design-best-practices  ·leaf
-- 13-handle-dont-just-check  ·leaf
+## 04-generics
+*200 puzzles · flat shape*
 
-## 05-code-organization
-*19 dirs · 17 leaves*
+- **junior** (50)
+  `absgen`, `aliasgen`, `assertequalhelper`, `avggen`, `boxgen`, `cachegen`, `chunkgen`, `clampgen`, `cmpcomparegen`, `comparegen`, `containsgen`, `filtergen`, `firstof`, `groupbygen`, `identityfn`, `indexofgen`, `inferenceexplicit`, `issortedgen`, `lastof`, `listgen`, `longesttext`, `mapfn`, `mapsclonegen`, `matrixgen`, `maxof`, `maxslice`, `minmaxbuiltin`, `minof`, `optionalgen`, `pairgen`, `queuegen`, `reducegen`, `reversegen`, `ringgen`, `setgen`, `slicesbinsearch`, `slicesclonegen`, `slicescompact`, `slicescontains`, `slicesmaxmin`, `slicessortfunc`, `sortedcopy`, `stackgen`, `sumifgen`, `sumnum`, `swapgen`, `tildeint`, `treegen`, `uniquegen`, `zipwithgen`
+- **middle** (50)
+  `bfsgen`, `comparableembed`, `composegen`, `currygen`, `divmodgen`, `eventbusgen`, `fieldaccessgen`, `flatmapgen`, `gcdgen`, `graphgen`, `heapgen`, `lessergen`, `lrugen`, `mapsdeletefunc`, `mediangen`, `memoizegen`, `mergesortedgen`, `methodtypeparamgen`, `minbygen`, `minstackgen`, `nansafegen`, `numberfull`, `orderedmapgen`, `percentilegen`, `powintgen`, `pqgen`, `preallocgen`, `queuetwostacks`, `rotategen`, `satadd`, `scangen`, `signedonly`, `slicesbsearchfunc`, `slicescompactfunc`, `slicesconcatstd`, `slicesdeletefunc`, `slicesgrowgen`, `slicesminmaxfunc`, `tabletestgen`, `takewhilegen`, `tempconv`, `topngen`, `transposegen`, `triegen`, `typeswitchgen`, `unionfindgen`, `uniquebygen`, `variancegen`, `windowgen`, `zipmapgen`
+- **senior** (50)
+  `aliasbug`, `bagzerobug`, `batcherbug`, `bfsmarkbug`, `binsearchbug`, `buildcapbug`, `chainmergebug`, `clipbug`, `compactbug`, `concatalias`, `deepclonebug`, `defaultmapzerobug`, `divbug`, `dropwhilebug`, `everynthzerobug`, `filterinplacebug`, `groupbybug`, `growbug`, `heapsiftbug`, `insertboundbug`, `interleaveremainderbug`, `lastindexbug`, `lazyzerobug`, `lrupromotebug`, `mapiterbug`, `memoizezerobug`, `mergetiebug`, `minstacksyncbug`, `nanbug`, `orderedmapdupbug`, `partitionorderbug`, `percentilebug`, `pqtiebug`, `queuetwostacksbug`, `ringstartbug`, `rotatebug`, `satbug`, `scanbug`, `seedbug`, `setopsmutatebug`, `stablebug`, `tiebug`, `topnstablebug`, `transposeraggedbug`, `triesetbug`, `unionfindbug`, `uniquekeybug`, `windowbug`, `windowmaxexpirebug`, `zipmapbug`
+- **staff** (50)
+  `anyboxhotloopbug`, `asserthelperpassbug`, `binheapchildbug`, `bucketsplitcopybug`, `clipheaderbug`, `clone2dsharebug`, `cmpoverflowbug`, `dequewrapmodbug`, `dsucompressbug`, `intervalboundbug`, `lesserselfbug`, `lowerboundbug`, `lruo1bug`, `memokeynormbug`, `multisetremovebug`, `mustswallowbug`, `nanminmaxbug`, `orderleakbug`, `ordmapunlinkbug`, `percentilerankbug`, `pipelinerebuildbug`, `prealloclenbug`, `prependquadbug`, `ptrmethodsetbug`, `radixlongestbug`, `rankvalueonlybug`, `retainbug`, `ringcapbug`, `satclampbug`, `scaleroundbug`, `shallowclonebug`, `sparsegridkeybug`, `stdbinsearchcmpbug`, `stdcompactadjbug`, `stdcomparelenbug`, `stddeletediscardbug`, `stdequalfuncfieldbug`, `stdinsertdriftbug`, `stdmapsclonealiasbug`, `stdmapsdeletewalkbug`, `stdrepeatsharedbug`, `stdsortstableweakbug`, `stringkeycollidebug`, `tablecaseptrbug`, `tallycopybug`, `tildeconvbug`, `typeswitchdefaultbug`, `unionprecisionbug`, `unsigneddeltabug`, `versionsnapaliasbug`
 
-- 01-modules-and-dependencies
-  - 01-go-mod-init  ·leaf
-  - 02-go-mod-tidy  ·leaf
-  - 03-go-mod-vendor  ·leaf
-  - 04-minimal-version-selection-mvs  ·leaf
-  - 05-module-proxy-and-checksum-db  ·leaf
-  - 06-module-graph-pruning  ·leaf
-  - 07-supply-chain-integrity  ·leaf
-- 02-packages
-  - 01-package-import-rules  ·leaf
-  - 02-using-3rd-party-packages  ·leaf
-  - 03-publishing-modules  ·leaf
-- 03-project-layout  ·leaf
-- 04-internal-packages  ·leaf
-- 05-workspaces  ·leaf
-- 06-dependency-injection  ·leaf
-- 07-architecture-patterns  ·leaf
-- 08-module-versioning  ·leaf
-- 09-private-modules  ·leaf
+## 05-concurrency
+*602 puzzles · subtopic shape*
 
-## 06-concurrency
-*157 dirs · 131 leaves*
+### 01-goroutines
+- **junior** (30)
+  `aspectratio`, `backupuploader`, `cachewarmer`, `certchecker`, `csvexporter`, `diskreporter`, `dnsresolver`, `emailnormalizer`, `healthchecker`, `invoicerenderer`, `keygenerator`, `logshipper`, `metricsdashboard`, `pricefetcher`, `progressbar`, `ratelimiter`, `retryplanner`, `searchindexer`, `shardrouter`, `sitemapcrawler`, `slugifier`, `spamfilter`, `startupsequence`, `storagereporter`, `telemetryflusher`, `testsharder`, `thumbnailer`, `translationqueue`, `videotranscoder`, `weatherimporter`
+- **middle** (30)
+  `artifactgc`, `auditrollup`, `bitrateprobe`, `boundedcrawl`, `certrenewal`, `cishardrunner`, `cronfanout`, `dnspropagation`, `docindexer`, `fraudscanner`, `healthfanout`, `inventorysweep`, `invoiceguard`, `lagcheck`, `licenseaudit`, `linkharvest`, `logworkerpool`, `metricsbatcher`, `paymentsettle`, `queuereaper`, `receiptmailer`, `regionreplicator`, `shardbackup`, `shipmenttracker`, `sitemapfrontier`, `snapshotquorum`, `spamscorer`, `telemetryretry`, `thumbnailfarm`, `warmupgate`
+- **senior** (30)
+  `alertdispatcher`, `auditexporter`, `backupuploader`, `blobchecksummer`, `cachewarmer`, `certrenewer`, `cisharddispatch`, `configreloader`, `crawlerfrontier`, `flagsyncer`, `healthprobe`, `indexcompactor`, `invoicemailer`, `ledgerposter`, `licenseauditor`, `logshipflush`, `metricsrollup`, `playlistprefetcher`, `queuedrainer`, `receiptarchiver`, `regionpinger`, `replicaseeder`, `resolverpool`, `sitemapfetcher`, `spamscorer`, `tenantmigrator`, `thumbnailer`, `tracespooler`, `videotranscoder`, `webhookfanout`
+- **staff** (30)
+  `auditbuilder`, `batchbuffer`, `cachestampede`, `compactionmerger`, `crawlpool`, `deployfence`, `fanoutleak`, `fleetrollup`, `heartbeatpool`, `impressioncounter`, `indexappend`, `jobfanin`, `latencybuckets`, `metricflush`, `orderpanic`, `poolreuse`, `prefetchpipeline`, `queueclose`, `replicaprobe`, `retryswarm`, `sequenceissuer`, `sessionregistry`, `shardaggregator`, `shutdownbarrier`, `snapshotpublish`, `statusbroadcast`, `streamstopper`, `tokenbucket`, `traceflush`, `uploadsemaphore`
 
-- 00-introduction
-  - 01-what-is-concurrency  ·leaf
-  - 02-csp-model  ·leaf
-  - 03-go-runtime-gmp  ·leaf
-  - 04-memory-model  ·leaf
-  - 05-when-to-use-concurrency  ·leaf
-- 01-goroutines
-  - 01-overview  ·leaf
-  - 02-vs-os-threads  ·leaf
-  - 03-stack-growth  ·leaf
-  - 04-runtime-management  ·leaf
-  - 05-best-practices  ·leaf
-  - 06-common-pitfalls  ·leaf
-- 02-channels
-  - 01-buffered-vs-unbuffered  ·leaf
-  - 02-select-statement  ·leaf
-  - 03-worker-pools  ·leaf
-  - 04-channel-direction  ·leaf
-  - 05-nil-channels  ·leaf
-  - 06-closing-channels  ·leaf
-  - 07-range-over-channels  ·leaf
-- 03-sync-package
-  - 01-mutexes  ·leaf
-  - 02-waitgroups  ·leaf
-  - 03-once  ·leaf
-  - 04-cond  ·leaf
-  - 05-pool  ·leaf
-  - 06-map  ·leaf
-  - 07-atomic  ·leaf
-- 04-context-package
-  - 01-deadlines-and-cancellations  ·leaf
-  - 02-common-usecases  ·leaf
-  - 03-context-values  ·leaf
-  - 04-context-tree  ·leaf
-  - 05-context-internals  ·leaf
-- 05-concurrency-patterns
-  - 01-fan-in  ·leaf
-  - 02-fan-out  ·leaf
-  - 03-pipeline  ·leaf
-  - 04-race-detection  ·leaf
-  - 05-future-promise  ·leaf
-  - 06-broadcast-pattern  ·leaf
-  - 07-n-barrier  ·leaf
-  - 08-push-pull  ·leaf
-- 06-errgroup-x-sync
-  - 01-errgroup  ·leaf
-  - 02-semaphore  ·leaf
-  - 03-singleflight  ·leaf
-- 07-goroutine-lifecycle-leaks
-  - 01-lifecycle  ·leaf
-  - 02-detecting-leaks  ·leaf
-  - 03-preventing-leaks  ·leaf
-  - 04-pprof-tools  ·leaf
-- 08-deadlock-livelock-starvation
-  - 01-deadlock  ·leaf
-  - 02-livelock  ·leaf
-  - 03-starvation  ·leaf
-- 09-channel-internals
-  - 01-hchan-struct  ·leaf
-  - 02-runtime-behavior  ·leaf
-  - 03-buffer-mechanics  ·leaf
-  - 04-send-receive-flow  ·leaf
-- 10-scheduler-deep-dive
-  - 01-gmp-model  ·leaf
-  - 02-preemption  ·leaf
-  - 03-gomaxprocs-tuning  ·leaf
-  - 04-work-stealing  ·leaf
-  - 05-syscall-handling  ·leaf
-- 11-advanced-channel-patterns
-  - 01-or-done-channel  ·leaf
-  - 02-tee-channel  ·leaf
-  - 03-bridge-channel  ·leaf
-  - 04-generator  ·leaf
-  - 05-ratelimiter  ·leaf
-  - 06-handshaking  ·leaf
-- 12-lock-free-programming
-  - 01-cas-algorithms  ·leaf
-  - 02-aba-problem  ·leaf
-  - 03-lock-free-data-structures  ·leaf
-  - 04-memory-fences  ·leaf
-  - 05-lock-free-vs-wait-free  ·leaf
-- 13-testing-concurrent-code
-  - 01-race-detector-deep  ·leaf
-  - 02-deterministic-testing  ·leaf
-  - 03-waitgroup-in-tests  ·leaf
-  - 04-mocking-time  ·leaf
-  - 05-concurrent-fuzzing  ·leaf
-- 14-performance-tuning
-  - 01-gomaxprocs  ·leaf
-  - 02-gogc  ·leaf
-  - 03-lockosthread  ·leaf
-  - 04-profiling-concurrent  ·leaf
-  - 05-scheduler-tracing  ·leaf
-- 15-concurrency-anti-patterns
-  - 01-unlimited-goroutines  ·leaf
-  - 02-mutex-copying  ·leaf
-  - 03-channel-close-violations  ·leaf
-  - 04-premature-optimization  ·leaf
-  - 05-wait-for-empty-channel  ·leaf
-  - 06-sleep-for-sync  ·leaf
-- 16-time-based-concurrency
-  - 01-ticker  ·leaf
-  - 02-afterfunc  ·leaf
-  - 03-timer-leaks  ·leaf
-  - 04-exponential-backoff  ·leaf
-  - 05-debounce-throttle  ·leaf
-- 17-goroutine-pools-3rd-party
-  - 01-ants  ·leaf
-  - 02-tunny  ·leaf
-  - 03-workerpool  ·leaf
-  - 04-when-to-use  ·leaf
-- 18-production-patterns
-  - 01-backpressure  ·leaf
-  - 02-dynamic-worker-scaling  ·leaf
-  - 03-batching  ·leaf
-  - 04-graceful-shutdown  ·leaf
-  - 05-drain-pattern  ·leaf
-  - 06-steady-state  ·leaf
-- 19-pipeline-production-patterns
-  - 01-error-propagation  ·leaf
-  - 02-cancellation-propagation  ·leaf
-  - 03-fan-out-within-pipeline  ·leaf
-  - 04-batching-stages  ·leaf
-  - 05-fan-in-fan-out-within  ·leaf
-- 20-cancellation-deep
-  - 01-cooperative-vs-force  ·leaf
-  - 02-partial-cancellation  ·leaf
-  - 03-cleanup-ordering  ·leaf
-- 21-concurrent-data-structures
-  - 01-ttl-caches  ·leaf
-  - 02-lru-concurrent  ·leaf
-  - 03-concurrent-skip-list  ·leaf
-  - 04-concurrent-trees  ·leaf
-  - 05-copy-on-write  ·leaf
-  - 06-concurrent-counters  ·leaf
-  - 07-concurrent-bloom-filter  ·leaf
-- 22-memory-ordering-barriers
-  - 01-hardware-barriers  ·leaf
-  - 02-acquire-release  ·leaf
-  - 03-sequential-consistency  ·leaf
-  - 04-cache-coherence  ·leaf
-  - 05-false-sharing  ·leaf
-- 23-concurrency-in-stdlib
-  - 01-net-http-server  ·leaf
-  - 02-database-sql-pool  ·leaf
-  - 03-sync-pool-internals  ·leaf
-  - 04-runtime-internals  ·leaf
-  - 05-time-package-concurrency  ·leaf
-- 24-primitives-decision-guide
-  - 01-channel-vs-mutex  ·leaf
-  - 02-mutex-vs-atomic  ·leaf
-  - 03-when-to-use-cond  ·leaf
-  - 04-decision-tree  ·leaf
-- 25-modern-features
-  - 01-sync-oncefunc  ·leaf
-  - 02-structured-concurrency  ·leaf
-  - 03-future-proposals  ·leaf
+### 02-channels
+- **junior** (30)
+  `batchtotal`, `buildlog`, `bytecount`, `cachewarm`, `csvline`, `feepipeline`, `framereader`, `healthprobe`, `invoicetotal`, `latencypeak`, `logbatch`, `metricdrop`, `orderfeeds`, `ordership`, `pagefeed`, `previewfeed`, `queuedrain`, `queuepeek`, `resizeworker`, `scrapequeue`, `seatfilter`, `sensorlast`, `sensorpair`, `shardids`, `shardsplit`, `shardwarmup`, `statuscount`, `tagnorm`, `tempavg`, `thumbnailer`
+- **middle** (30)
+  `auditdrain`, `billingretry`, `buildlogtail`, `bulkupload`, `cachewarmer`, `chatfanout`, `checkoutsplitter`, `csvimporter`, `deviceheartbeat`, `firehosetee`, `idlewatchdog`, `ingestlimiter`, `inventoryreserve`, `ledgerreconcile`, `metricsflush`, `orderdedupe`, `ordermerge`, `partitionrouter`, `paymentworkers`, `presencesweeper`, `pricecoalesce`, `replicafirst`, `scrapecollect`, `sensorfailover`, `shipmentpipeline`, `stockreplenish`, `telemetrysampler`, `tokengate`, `tradeledger`, `webhookenqueue`
+- **senior** (30)
+  `auditbroadcast`, `batchreceiver`, `buildfanout`, `cachestampede`, `compactionmerge`, `connpool`, `deadletterdrain`, `eventbroadcast`, `exportcursor`, `failoverswitch`, `gracefulflush`, `healthpoller`, `jobdispatch`, `logshipper`, `metricsrollup`, `prioritydrain`, `queuebackpressure`, `quotameter`, `rebalancewatch`, `replicasync`, `searchhedge`, `sessiontimeout`, `shardcollector`, `snapshotreader`, `streamcancel`, `syncbridge`, `telemetrybatch`, `tenantrouter`, `uploadresume`, `webhookspill`
+- **staff** (30)
+  `batchflush`, `batchspool`, `controlstarve`, `crawlercancel`, `creditflow`, `dbtokenpool`, `dedupewindow`, `dropoldest`, `fanoutcancel`, `flushtail`, `hedgeabort`, `hotselect`, `ingestpause`, `ledgerstream`, `logtee`, `mergedrain`, `meterspill`, `pageorder`, `presencefanout`, `quotacollector`, `regionmerge`, `replywindow`, `reportcollect`, `rpcreply`, `shardworkers`, `sourceorder`, `spanbuffer`, `stageclose`, `streamretry`, `tickcollapse`
 
-## 07-standard-library
-*21 dirs · 21 leaves*
+### 03-sync-and-atomics
+- **junior** (30)
+  `allowlist`, `auditlog`, `billingtotals`, `bufferpool`, `cachestats`, `circuitstate`, `configswap`, `connregistry`, `dbpoolinit`, `dedupefilter`, `drainwait`, `endpointhits`, `flagset`, `inflight`, `jobmetrics`, `jobqueue`, `latencypeak`, `leaderlease`, `licenseseats`, `metricsflush`, `ratecounter`, `releasegate`, `requestid`, `routetable`, `schemaloader`, `sessionstore`, `shutdownflag`, `tenantquota`, `walletledger`, `workerstats`
+- **middle** (32)
+  `apikeyrevoker`, `auditchain`, `backpressuregate`, `batchcommitter`, `breakerstate`, `bufferpool`, `certrotator`, `connpool`, `counterregistry`, `dedupefetch`, `deploybarrier`, `dlqspool`, `drainlatch`, `flagoverride`, `hedgedresult`, `idsequencer`, `indexbuilder`, `jobqueue`, `keyedmutex`, `leaderlease`, `metricflush`, `profilecache`, `replicalag`, `retrybudget`, `rolloutplan`, `routetable`, `sessiongc`, `shardedhits`, `subscriberfanout`, `tokenbucket`, `uploadwindow`, `warehouseslots`
+- **senior** (30)
+  `auditflusher`, `balancegate`, `bytesmeter`, `cartlock`, `catalogindex`, `configloader`, `drainsignal`, `featurematrix`, `handoffdesk`, `heartbeatclock`, `hitcounter`, `idallocator`, `ingestqueue`, `jobdedupe`, `leaderelect`, `leaseonce`, `ledgerposting`, `metricsnapshot`, `payloadscratch`, `pipelinegate`, `quotaledger`, `releasegate`, `renderbuffer`, `reqctxpool`, `rollingwindow`, `routecache`, `sessionregistry`, `sessionstats`, `slotpool`, `transferledger`
+- **staff** (30)
+  `admissionlimit`, `boxedcounter`, `bufferpool`, `bytesledger`, `casledger`, `condqueue`, `connlease`, `featuregate`, `gaugeshadow`, `mapinit`, `metricswindow`, `oncebootstrap`, `orderbookpair`, `peaktracker`, `poolreuse`, `poolzero`, `publishbarrier`, `queuecond`, `readerpressure`, `refrelease`, `rwbalance`, `schemaregistry`, `sessionmap`, `shardstats`, `snapshotpair`, `snapshotversion`, `spinflag`, `tokenmint`, `transferlocks`, `unlockpath`
 
-- 01-io-and-file-handling  ·leaf
-- 02-flag  ·leaf
-- 03-time  ·leaf
-- 04-encoding-json  ·leaf
-- 05-os  ·leaf
-- 06-bufio  ·leaf
-- 07-slog  ·leaf
-- 08-regexp  ·leaf
-- 09-go-embed  ·leaf
-- 10-net  ·leaf
-- 11-net-http-internals  ·leaf
-- 12-encoding  ·leaf
-- 13-crypto  ·leaf
-- 14-io-fs  ·leaf
-- 15-templates  ·leaf
-- 16-sort-slices-maps  ·leaf
-- 17-container  ·leaf
-- 18-fmt  ·leaf
-- 19-strings-bytes  ·leaf
-- 20-strconv  ·leaf
-- 21-path-filepath  ·leaf
+### 04-context-and-cancellation
+- **junior** (30)
+  `abortupload`, `batchcutoff`, `cancelpropagation`, `chargeguard`, `childisolation`, `disconnectbeatstimeout`, `drainnotifications`, `exportrows`, `fetchinvoice`, `firstrow`, `firststop`, `gracefulshutdown`, `handlerscope`, `legacyclient`, `nextjob`, `paymentretry`, `publishevent`, `querystate`, `querytimeout`, `requestbudget`, `requestid`, `requestmeta`, `requesttimeout`, `retryattempt`, `revenuereport`, `servercontext`, `shutdowntwice`, `statusmapping`, `traceid`, `workerpool`
+- **middle** (30)
+  `apifallback`, `attemptdeadline`, `cachewarm`, `carrierquotes`, `cleanuphook`, `consumerdrain`, `deadlineheadroom`, `detachedaudit`, `failurecause`, `inflightwait`, `ingestpipeline`, `jobsupervisor`, `leaseheartbeat`, `migrationsteps`, `multipartabort`, `quorumwrite`, `readyzprobe`, `replicafanout`, `reportexport`, `retrybackoff`, `sessionrevoke`, `shardquery`, `shutdownorder`, `stepbudget`, `streamrelay`, `subscriptionmerge`, `tenantscope`, `throttlegate`, `tracecarrier`, `webhookdispatch`
+- **senior** (30)
+  `apiproxy`, `authrefresh`, `backupwindow`, `cachestampede`, `cardhold`, `datasyncstep`, `dispatchcause`, `exportstream`, `gatewaystatus`, `invoicefetch`, `ledgerbatch`, `mailerdrain`, `metricflush`, `notifyworker`, `orderpipeline`, `pricingcache`, `queuedrain`, `quorumcommit`, `refundcause`, `replicalag`, `requestbudget`, `resolverpool`, `searchfanout`, `sessionwatch`, `shardsweep`, `shipmentpoll`, `shutdowndrain`, `statementexport`, `tracespan`, `uploadresume`
+- **staff** (30)
+  `backgroundleak`, `budgetsplit`, `cachetree`, `cancelmidloop`, `causechain`, `childcancel`, `deadlineextend`, `deadlinesplit`, `deadlinezero`, `detachwrite`, `donereturn`, `errclassify`, `leasekeeper`, `pricesnapshot`, `rederivebackground`, `resultpublish`, `retryexpiry`, `semacquire`, `shardrebalance`, `shutdownwait`, `siblingcancel`, `sleepcancel`, `storedctx`, `streamcancel`, `tickerctx`, `uploadgroup`, `valueassert`, `valuekey`, `watchdogreset`, `watchregistry`
 
-## 08-testing-and-benchmarking
-*17 dirs · 17 leaves*
+### 05-patterns-and-pitfalls
+- **junior** (30)
+  `alertdrain`, `apithrottle`, `auditsplit`, `backupupload`, `batchwriter`, `cachewarm`, `checksumpool`, `crawler`, `csvimport`, `deadletters`, `dnsresolve`, `emailqueue`, `errorfilter`, `filemanifest`, `healthcheck`, `healthpings`, `ingestpipeline`, `logcounts`, `logparse`, `metricsmerge`, `paymentcharge`, `pricefeed`, `replicawrite`, `reportjob`, `resizequeue`, `searchresults`, `shutdownonce`, `thumbnailfanout`, `tickfeed`, `uploadfeed`
+- **middle** (30)
+  `alertsampler`, `auditshipper`, `cachewarmer`, `carrierdispatch`, `catalogdrain`, `crawlbudget`, `csvimportstages`, `dbmigrationwaves`, `deadletterrouter`, `eventenrich`, `feedmergestream`, `invoicebatcher`, `logbroadcast`, `logindexstages`, `mailsemaphore`, `metricsrollup`, `mirrordownload`, `orderbridge`, `providerrace`, `pushnotifyfanout`, `receiptteesplit`, `replicaquorum`, `scattergather`, `searchreindex`, `sessioncleanup`, `shardbackupfanin`, `tenantbulkhead`, `thumbnailworkers`, `videoencodepool`, `webhookretry`
+- **senior** (30)
+  `auditbatchflush`, `batchbufferalias`, `bridgeignoresok`, `bulkheadshared`, `cacheloadlock`, `connpoolleak`, `dnsfirstwin`, `drainskipsinflight`, `ingestpipeline`, `initstampede`, `inventorytotals`, `ledgerlockorder`, `mergedropstail`, `metricfanin`, `orderedresequence`, `pushspawn`, `queuenoclose`, `ratelimiterburst`, `receiptpool`, `relaydropsvalues`, `reportwaitgroup`, `retrybudget`, `sessionmapwrite`, `settleerror`, `shardfaninclose`, `slotdoublerelease`, `suggesttake`, `teestarvessink`, `transformpanic`, `uploadsemaphore`
+- **staff** (30)
+  `apiratelimiter`, `backpressuredrop`, `batchpartial`, `boundedfanout`, `breakerhalfopen`, `cancelcascade`, `dedupettl`, `fairqueue`, `fanoutclose`, `graceperiod`, `hedgedreads`, `idempotentretry`, `inflightleak`, `ingeststages`, `leaderlease`, `ledgertransfer`, `mergeerrors`, `metricsbatcher`, `orderedmap`, `pendingacks`, `pipelinedrain`, `poolresults`, `prioritydrain`, `quotasemaphore`, `resultbuffer`, `shardaggregate`, `singleflightherd`, `stagetimeout`, `tokenrefill`, `workerpanic`
 
-- 01-testing-basics  ·leaf
-- 02-table-driven-tests  ·leaf
-- 03-mocks-and-stubs  ·leaf
-- 04-httptest  ·leaf
-- 05-benchmarks  ·leaf
-- 06-coverage  ·leaf
-- 07-subtests  ·leaf
-- 08-testmain  ·leaf
-- 09-parallel-tests  ·leaf
-- 10-test-helpers  ·leaf
-- 11-golden-files  ·leaf
-- 12-fuzzing  ·leaf
-- 13-integration-tests  ·leaf
-- 14-e2e-tests  ·leaf
-- 15-mocking-libraries  ·leaf
-- 16-property-based-testing  ·leaf
-- 17-benchmark-deep  ·leaf
+## 06-design-patterns-in-go
+*200 puzzles · flat shape*
 
-## 09-go-toolchain
-*34 dirs · 27 leaves*
+- **junior** (50)
+  `adapterfactorymix`, `adapterreader`, `adapterstringer`, `builderpath`, `builderquery`, `builderstrategymix`, `chainhandlers`, `chainlogging`, `commandinvoke`, `commandmacro`, `compositecount`, `compositesize`, `decorateadaptermix`, `decoratecount`, `decoratelogger`, `facadeinit`, `facadeorder`, `facadeproxymix`, `factorycodec`, `factoryobservermix`, `factoryshape`, `failfastrequired`, `failfastvalidate`, `futuredone`, `futurevalue`, `iterfacademix`, `itermap`, `iterslice`, `observernotify`, `observersingletonmix`, `observertyped`, `optbuildermix`, `optlogger`, `optserver`, `poolbuffer`, `poolworker`, `proxycount`, `proxyreadonly`, `pubsubcount`, `pubsubtopics`, `registrylist`, `registryregister`, `singletonclock`, `singletonconfig`, `singletonitermix`, `statemachine`, `statetraffic`, `strategydecoratemix`, `strategyprice`, `strategysort`
+- **middle** (50)
+  `adapterfuncsig`, `adapterwriterto`, `builderdefaults`, `buildererr`, `chainbuilder`, `chaincommandmix`, `chainfallthrough`, `commandredo`, `commandstatemix`, `commandundo`, `compositefailfastmix`, `compositefind`, `compositevisit`, `decoratechain`, `decorateretry`, `facadeerrwrap`, `facadeshutdown`, `factoryerr`, `factoryregistryfn`, `failfastdeps`, `failfastoptmix`, `failfasttimeout`, `futureall`, `futureerr`, `futureregistrymix`, `iterfilter`, `iterpairs`, `observeronce`, `observerunsub`, `optgroup`, `optvalidate`, `poolbounded`, `poolpubsubmix`, `poolreset`, `proxycache`, `proxychainmix`, `proxylazy`, `pubsubbuffer`, `pubsubclose`, `pubsubfuturemix`, `registrycompositemix`, `registrydup`, `registryunregister`, `singletonerrinit`, `singletonreset`, `stateevents`, `stateguard`, `statepoolmix`, `strategycompose`, `strategyregistry`
+- **senior** (50)
+  `adaptereofbug`, `adapterobserverbug`, `adaptershortreadbug`, `builderdecoratebug`, `builderptrreceiverbug`, `builderreusebug`, `chainnextnilbug`, `chainshortcircuitbug`, `commandcapturebug`, `commandundoorderbug`, `compositecyclebug`, `compositeleafbug`, `decoratedoublewrapbug`, `decoratefactorybug`, `decorateorderbug`, `facadechainbug`, `facadepartialbug`, `facadeswallowbug`, `factorynilifacebug`, `factorysharedinstancebug`, `factorysingletonbug`, `failfastlatebug`, `failfastretrybug`, `futuredoubleresolvebug`, `futurenilzerobug`, `iterproxybug`, `iterresumebug`, `iterstopbug`, `observeriterbug`, `observermutatebug`, `observerpanicbug`, `optaliasbug`, `optdefaultorderbug`, `optstrategybug`, `poolputnilbug`, `poolresetbug`, `proxynegativecachebug`, `proxystalebug`, `pubsubdropbug`, `pubsubunsubbug`, `registryinitorderbug`, `registrymutatebug`, `singletondoublebug`, `singletonfacadebug`, `singletoninitorderbug`, `statereentrybug`, `statestuckbug`, `strategyadapterbug`, `strategydefaultbug`, `strategystatebug`
+- **staff** (50)
+  `adapteralloccopybug`, `adapterbufferbug`, `builderclonebug`, `buildergrowbug`, `chaincontextbug`, `chainrebuildbug`, `chainstatebug`, `commandbatchbug`, `commandpoolbug`, `commandqueuebug`, `compositedepthbug`, `compositeoptbug`, `compositewalkallocbug`, `decoratecopybug`, `decoratepassthroughbug`, `facadeseqbug`, `facadetimeoutbug`, `factoryreflectbug`, `factorytablebug`, `failfastbreakerbug`, `failfastbuilderbug`, `failfasthalfopenbug`, `futurechainbug`, `futurecompositebug`, `futurectxbug`, `iterpullclosebug`, `itertreelazybug`, `observerlockbug`, `observerslowbug`, `optsharedslicebug`, `optzeroallocbug`, `poolescapebug`, `poolfuturebug`, `poolretaingrowbug`, `proxycommandbug`, `proxylockstormbug`, `proxysingleflightbug`, `pubsubbroadcastbug`, `pubsubfanoutbug`, `pubsubregistrybug`, `registryallocbug`, `registryfailfastbug`, `registryrwbug`, `singletonhotreadbug`, `singletononcecopybug`, `stateconcurrentbug`, `statepubsubbug`, `statetablebug`, `strategyhotpathbug`, `strategylookupbug`
 
-- 01-core-go-commands
-  - 01-go-run  ·leaf
-  - 02-go-build  ·leaf
-  - 03-go-install  ·leaf
-  - 04-go-fmt  ·leaf
-  - 05-go-mod  ·leaf
-  - 06-go-test  ·leaf
-  - 07-go-clean  ·leaf
-  - 08-go-doc  ·leaf
-  - 09-go-version  ·leaf
-- 02-code-generation-build-tags
-  - 01-go-generate  ·leaf
-  - 02-build-tags  ·leaf
-- 03-code-quality-and-analysis
-  - 01-go-vet  ·leaf
-  - 02-goimports  ·leaf
-  - 03-linters
-    - 01-revive  ·leaf
-    - 02-staticcheck  ·leaf
-    - 03-golangci-lint  ·leaf
-- 04-security
-  - 01-govulncheck  ·leaf
-- 05-performance-and-debugging
-  - 01-pprof  ·leaf
-  - 02-trace  ·leaf
-  - 03-race-detector  ·leaf
-- 06-deployment-and-tooling
-  - 01-cross-compilation  ·leaf
-  - 02-building-executables  ·leaf
-- 07-go-work  ·leaf
-- 08-debugging-with-delve  ·leaf
-- 09-go-tool-suite  ·leaf
-- 10-live-reload  ·leaf
-- 11-build-tools  ·leaf
+## 07-performance-engineering
+*200 puzzles · flat shape*
 
-## 10-advanced-topics
-*25 dirs · 24 leaves*
+- **junior** (50)
+  `allocsonce`, `allocsperop`, `amdahlbound`, `arrayvsslice`, `benchbytesop`, `benchcompare`, `benchfixedinput`, `benchloop`, `benchreportallocs`, `benchresettimer`, `benchsink`, `benchsubrun`, `bestofn`, `boxedintcount`, `buildervsconcat`, `byteappend`, `copyvsappend`, `cumsum`, `cyclebudget`, `escapebufarg`, `fieldpad`, `flatsum`, `funcselftime`, `growonce`, `hotpathshare`, `ifaceallocount`, `joinvsloop`, `latencyavg`, `mapclearreuse`, `nsperop`, `opsperiter`, `preallocmap`, `preallocslice`, `profilefilter`, `profilelabelsum`, `profilepercent`, `profilesort`, `regressionflag`, `samplecount`, `sliceheadercopy`, `sliceresetreuse`, `speedupratio`, `stringbytesconv`, `structsizeorder`, `throughputcalc`, `timerbudget`, `topnhot`, `valuevspointer`, `warmupdrop`, `zeroalloccheck`
+- **middle** (50)
+  `allocratecalc`, `arenaslice`, `atomiccounter`, `batchflush`, `blockprofagg`, `bucketcounts`, `bufreuse`, `callgraphedge`, `chunkedreader`, `contentionrank`, `fanoutbatch`, `foldcollapse`, `gcbudget`, `gcpausesum`, `goroutinestates`, `heapgrowthrate`, `histmerge`, `inlinemark`, `latencyhist`, `latencytrim`, `movingavg`, `mutexprofagg`, `mutexvsatomic`, `outlierdrop`, `p50p90p99`, `pipelinestage`, `poolreset`, `poolwrapper`, `profilediff`, `profilemerge`, `profilenormalize`, `profiletotalpct`, `quantileinterp`, `ratewindow`, `ringbufwriter`, `rwlockread`, `samplesymbolize`, `schedlatency`, `scratchbuf`, `selfvscum`, `semaphoregate`, `sharedcounter`, `smallmapcache`, `stackfold`, `stringinterner`, `striped`, `tdigestlite`, `tracespanmerge`, `tracespanoverlap`, `workerpoolsize`
+- **senior** (50)
+  `allocratewindowbug`, `atomicreadmodifybug`, `avgofavgbug`, `batchflushlostbug`, `benchsetupallocbug`, `blockratecountbug`, `bnassizebug`, `bnignoredbug`, `bufaliasbug`, `bytesopwrongbug`, `cachestalebug`, `chunkreaderboundbug`, `counterracebug`, `cumdoublecountbug`, `deferinloopbug`, `diffsignbug`, `filterinplacebug`, `foldjoinbug`, `gcpauseoverlapbug`, `histbucketedgebug`, `histmergewidthbug`, `internerkeybug`, `labelsumkeybug`, `latencyunitbug`, `lockheldcallbug`, `medianevenbug`, `mergelostsamplebug`, `movingavgwindowbug`, `outliertrimbug`, `percentileindexbug`, `poolgrowbug`, `poolnoresetbug`, `profilepctbasebug`, `quantileinterpbug`, `ratewindowdivbug`, `reportallocsscopebug`, `resetlenbug`, `resettimerskipbug`, `ringoverwritebug`, `scratchsharebug`, `selftimeleakbug`, `semaphorereleasebug`, `sinkmissingbug`, `spanendbeforestartbug`, `subbenchsharedstatebug`, `symbolizeoffbug`, `timerbeforesetupbug`, `topntiebug`, `warmupcountedbug`, `workerleakbug`
+- **staff** (50)
+  `allocceilingbug`, `arenareusebug`, `atomicpaddingbug`, `batchsizescalebug`, `blockprofscalebug`, `byteslicereusebug`, `callgraphcyclebug`, `chunkedcopybug`, `contentionrankstablebug`, `copyonwritealiasbug`, `cumcyclecountbug`, `diffbaselinealiasbug`, `falsesharingbug`, `fanoutcancelbug`, `flatmapresizebug`, `foldquadraticbug`, `gcbudgetscalebug`, `growthdoublingbug`, `histdynamicbucketbug`, `histoverflowbug`, `ifaceboxhotloopbug`, `labelcardinalitybug`, `latencyringcapbug`, `lockgranularitybug`, `mapkeyallocbug`, `mergesamplescalebug`, `mutexprofratebug`, `percentiletiebreakbug`, `pipelinebackpressurebug`, `poolcapleakbug`, `poolputaliasbug`, `preallocignoredbug`, `profileindexrebuildbug`, `quadraticappendbug`, `quantilebignbug`, `ratecounterwrapbug`, `rwlockstarvebug`, `scratchescapebug`, `semaphorefairbug`, `sketchprecisionbug`, `spinbackoffbug`, `streamingmedianbug`, `stringbuildergrowbug`, `stripedhashbug`, `symbolcachekeybug`, `tdigestmergebug`, `timewindowevictbug`, `topnheapbug`, `workerpoolresizebug`, `zerocopyslicebug`
 
-- 01-memory-management-in-depth  ·leaf
-- 02-escape-analysis  ·leaf
-- 03-reflection  ·leaf
-- 04-unsafe-package  ·leaf
-- 05-build-constraints  ·leaf
-- 06-cgo-basics  ·leaf
-- 07-compiler-linker-flags  ·leaf
-- 08-plugins-dynamic-loading  ·leaf
-- 09-assembly  ·leaf
-- 10-linkname-directive  ·leaf
-- 11-pgo  ·leaf
-- 12-runtime-hooks  ·leaf
-- 13-plugin-package  ·leaf
-- 14-controller-runtime  ·leaf
-- 15-serverless-go  ·leaf
-- 16-compilation-pipeline
-  - 01-lexer-scanner  ·leaf
-  - 02-parser-ast  ·leaf
-  - 03-type-checking  ·leaf
-  - 04-ir-and-middle-end  ·leaf
-  - 05-ssa-backend  ·leaf
-  - 06-code-generation  ·leaf
-  - 07-assembler-object-files  ·leaf
-  - 08-linker  ·leaf
-  - 09-build-orchestration-cache  ·leaf
+## 08-advanced-topics
+*240 puzzles · flat shape*
 
-## 11-performance-engineering
-*7 dirs · 7 leaves*
+- **junior** (60)
+  `alignments`, `appendcap`, `boolbox`, `builder`, `bytesandrunes`, `bytestostring`, `byvalue`, `capgrew`, `chunk`, `clearmap`, `cloneints`, `copyarray`, `countbyte`, `dedupesorted`, `derefsafe`, `fieldcount`, `fieldnames`, `fillshared`, `growslice`, `headtail`, `inplacefilter`, `kindof`, `lastindex`, `localarray`, `mapdelete`, `mapget`, `mapprealloc`, `nilout`, `offsetof`, `outparam`, `poolscratch`, `prealloc`, `repeatbytes`, `resetbuf`, `retptr`, `rowat`, `rows`, `runelen`, `samearray`, `samepointee`, `sentinelerr`, `setfield`, `shrink`, `sizeof`, `sliceandarray`, `sliceshape`, `stringdata`, `stringtobytes`, `structalign`, `structsize`, `sumlocal`, `swapends`, `swapptr`, `taglookup`, `trimprefix`, `truncate`, `typename`, `upperascii`, `zerocheck`, `zeroslice`
+- **middle** (60)
+  `alignment`, `appendcopy`, `appendints`, `appendto`, `appendzero`, `arrayptr`, `boxvalues`, `bufinloop`, `bytesasint32`, `bytescompare`, `bytescontains`, `bytesequal`, `bytesjoin`, `callfn`, `closurecapture`, `compactmap`, `concatloop`, `copyinto`, `cutbytes`, `cutlast`, `deleteat`, `deleteinrange`, `fieldbyname`, `fieldkinds`, `fieldptr`, `fieldsview`, `groupby`, `growexact`, `insertat`, `int32view`, `jsonname`, `mapappend`, `mapinvert`, `mapkeys`, `mergemaps`, `mergemaps2`, `nonzerofields`, `padwaste`, `rangecopy`, `reflectlen`, `reflectset`, `reflectsum`, `reorder`, `ringbuf`, `runetruncate`, `safeappend`, `samestring`, `setallints`, `sharedarray`, `shiftleft`, `stringview`, `structclone`, `tagdecode`, `trimbytes`, `typesizes`, `uint32at`, `unsafeslice`, `valuebytes`, `valuereceiver`, `zerofill`
+- **senior** (60)
+  `alignassert`, `alignedcopy`, `appendall`, `bigscratch`, `bufferreset`, `builderreuse`, `capassume`, `chunkeach`, `closureretain`, `concatexact`, `copybound`, `dedupsorted`, `deepequalcost`, `deferloop`, `dropwhenfull`, `embeddedfields`, `encodeexact`, `escapecallback`, `fieldindex`, `filterretain`, `flushwriter`, `freezebytes`, `growcheck`, `growonce`, `ifaceescape`, `interncache`, `kindcache`, `linebuf`, `mapfield`, `mapvalueretain`, `maxline`, `noescapesort`, `pointerwalk`, `poolbound`, `poolbytes`, `pooledreader`, `poolreset`, `popretain`, `ptrperitem`, `putuint32`, `readuint64`, `ringwrite`, `scannerbuffer`, `scratchreuse`, `setcheck`, `settableslice`, `skipunexported`, `slicelen`, `splitcount`, `streamcount`, `stringalias`, `structroundtrip`, `tagvalidate`, `takestr`, `typednil`, `uintptrhold`, `uniqorder`, `viewretain`, `walkfields`, `zerostrings`
+- **staff** (60)
+  `alignup`, `arena`, `arenaalign`, `arenastrings`, `atomicsnapshot`, `batchedcounter`, `batchflush`, `boundedcache`, `boundedqueue`, `boundedwork`, `chunkworkers`, `copyonwrite`, `cowconfig`, `deadlinepool`, `decodecache`, `deepcopy`, `encodecache`, `falseshare`, `fanin`, `fanoutsum`, `fastdispatch`, `fielddiff`, `genericcache`, `genericpool`, `hotaggregate`, `hotpathgeneric`, `interncap`, `lazyinit`, `lrucache`, `mapcompact`, `mapshrink`, `mergesorted`, `methodcache`, `oncevalue`, `paddedcounters`, `parseints`, `perworkerbuf`, `pipeline`, `poolalias`, `queuedrain`, `recordbytes`, `ringpool`, `semaphore`, `shardedcounter`, `shardedset`, `sharedscratch`, `sharedview`, `singleflight`, `splitviews`, `stripedbuffers`, `structbytes`, `structview`, `tokenbucket`, `typedclone`, `typeregistry`, `viewcompact`, `viewsafety`, `workerpartials`, `zerocopykeys`, `zerocopyparse`
 
-- 01-cpu-profiling  ·leaf
-- 02-memory-profiling  ·leaf
-- 03-mutex-block-profiling  ·leaf
-- 04-benchmarking-strategy  ·leaf
-- 05-optimization-workflow  ·leaf
-- 06-pprof-deep  ·leaf
-- 07-trace-tool  ·leaf
+---
 
-## 12-design-patterns-in-go
-*20 dirs · 20 leaves*
-
-- 01-functional-options  ·leaf
-- 02-builder-pattern  ·leaf
-- 03-strategy-pattern  ·leaf
-- 04-decorator-pattern  ·leaf
-- 05-adapter-pattern  ·leaf
-- 06-factory-pattern  ·leaf
-- 07-observer-pattern  ·leaf
-- 08-singleton-pattern  ·leaf
-- 09-iterator-pattern  ·leaf
-- 10-facade-pattern  ·leaf
-- 11-proxy-pattern  ·leaf
-- 12-chain-of-responsibility-pattern  ·leaf
-- 13-command-pattern  ·leaf
-- 14-state-pattern  ·leaf
-- 15-object-pool-pattern  ·leaf
-- 16-pubsub-pattern  ·leaf
-- 17-futures-promises-pattern  ·leaf
-- 18-registry-pattern  ·leaf
-- 19-composite-pattern  ·leaf
-- 20-fail-fast-pattern  ·leaf
-
-## 13-runtime-and-internals
-*6 dirs · 6 leaves*
-
-- 01-runtime-source-dive  ·leaf
-- 02-scheduler-source  ·leaf
-- 03-gc-source  ·leaf
-- 04-memory-allocator  ·leaf
-- 05-runtime-package-deep  ·leaf
-- 06-go-runtime-architecture  ·leaf
-
-## 14-go-source-reading
-*6 dirs · 6 leaves*
-
-- 01-net-http-source  ·leaf
-- 02-sync-source  ·leaf
-- 03-runtime-source  ·leaf
-- 04-context-source  ·leaf
-- 05-database-sql-source  ·leaf
-- 06-encoding-json-source  ·leaf
-
-## 15-webassembly-and-alternative-targets
-*5 dirs · 5 leaves*
-
-- 01-goos-js-wasm-browser  ·leaf
-- 02-wasi-and-wasip1  ·leaf
-- 03-tinygo-for-wasm-and-embedded  ·leaf
-- 04-wasm-interop-and-performance  ·leaf
-- 05-wasm-in-production  ·leaf
-
-## 16-observability-and-runtime-introspection
-*5 dirs · 5 leaves*
-
-- 01-runtime-metrics-package  ·leaf
-- 02-expvar  ·leaf
-- 03-runtime-trace-application-tracing  ·leaf
-- 04-opentelemetry-in-go  ·leaf
-- 05-godebug-and-runtime-debug  ·leaf
-
-## 17-modern-language-features
-*5 dirs · 5 leaves*
-
-- 01-iterators-and-range-over-func  ·leaf
-- 02-loopvar-semantics  ·leaf
-- 03-min-max-clear-builtins  ·leaf
-- 04-generic-type-aliases  ·leaf
-- 05-modern-stdlib-additions  ·leaf
+**Total puzzles:** 2252.

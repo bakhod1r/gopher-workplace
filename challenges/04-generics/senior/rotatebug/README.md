@@ -1,7 +1,7 @@
 # Rotation That Panics On Negatives
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

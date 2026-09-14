@@ -1,7 +1,7 @@
 # Do These Two Slices Share Storage
 
 **Level:** junior
-**Topic:** 10-advanced-topics / 04-unsafe-package
+**Topic:** 08-advanced-topics / 04-unsafe-package
 
 ## Context
 

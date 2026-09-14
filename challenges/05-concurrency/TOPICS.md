@@ -31,6 +31,6 @@ Concurrency is split into **5 sections**. Each section holds 4 levels
 ## Dropped from the roadmap tree
 
 `00-introduction` (not a coding puzzle), `14-performance-tuning` (belongs to
-`11-performance-engineering`), `23-concurrency-in-stdlib` and
+`07-performance-engineering`), `23-concurrency-in-stdlib` and
 `24-primitives-decision-guide` (reference material, folded into the sections
 above), `25-modern-features` (belongs to `17-modern-language-features`).

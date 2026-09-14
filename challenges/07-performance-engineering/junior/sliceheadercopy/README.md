@@ -1,7 +1,7 @@
 # The Header Is A Copy, The Array Is Not
 
 **Level:** junior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

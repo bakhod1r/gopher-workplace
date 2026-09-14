@@ -1,7 +1,7 @@
 # The Interner Became A Cache Of Every Request Id
 
 **Level:** staff  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

@@ -1,7 +1,7 @@
 # Which Strings Actually Share Their Bytes
 
 **Level:** junior  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

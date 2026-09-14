@@ -1,7 +1,7 @@
 # Retry Decorator
 
 **Level:** middle  
-**Topic:** 12-design-patterns-in-go — decorator
+**Topic:** 06-design-patterns-in-go — decorator
 
 ## Context
 

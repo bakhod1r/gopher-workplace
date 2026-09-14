@@ -1,7 +1,7 @@
 # The Minimum That Goes Stale
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

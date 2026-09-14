@@ -1,7 +1,7 @@
 # Detaching Mid-Notify
 
 **Level:** senior  
-**Topic:** 12-design-patterns-in-go — observer
+**Topic:** 06-design-patterns-in-go — observer
 
 ## Context
 

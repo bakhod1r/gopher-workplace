@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/middle/takewhilegen
+module github.com/gopher-workplace/challenges/04-generics/middle/takewhilegen
 
 go 1.26

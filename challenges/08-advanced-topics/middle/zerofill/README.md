@@ -1,7 +1,7 @@
 # Emptying A Container Without Replacing It
 
 **Level:** middle  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

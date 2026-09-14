@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/senior/lazyzerobug
+module github.com/gopher-workplace/challenges/04-generics/senior/lazyzerobug
 
 go 1.26

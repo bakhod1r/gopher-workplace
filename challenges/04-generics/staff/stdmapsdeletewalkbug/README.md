@@ -1,7 +1,7 @@
 # Pruning That Walks A Stale Key List
 
 **Level:** staff  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/staff/stringkeycollidebug
+module github.com/gopher-workplace/challenges/04-generics/staff/stringkeycollidebug
 
 go 1.26

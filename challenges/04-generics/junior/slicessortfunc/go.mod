@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/junior/slicessortfunc
+module github.com/gopher-workplace/challenges/04-generics/junior/slicessortfunc
 
 go 1.26

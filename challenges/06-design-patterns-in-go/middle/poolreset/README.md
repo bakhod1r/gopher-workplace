@@ -1,7 +1,7 @@
 # Resetting before reuse
 
 **Level:** middle  
-**Topic:** 12-design-patterns-in-go — object pool
+**Topic:** 06-design-patterns-in-go — object pool
 
 ## Context
 

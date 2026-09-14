@@ -1,7 +1,7 @@
 # The Walk That Outlived Its Caller
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — chain of responsibility
+**Topic:** 06-design-patterns-in-go — chain of responsibility
 
 ## Context
 

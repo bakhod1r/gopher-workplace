@@ -1,7 +1,7 @@
 # A Reset That Resets Nothing
 
 **Level:** senior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

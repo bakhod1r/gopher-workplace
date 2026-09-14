@@ -1,7 +1,7 @@
 # Groups That Keep Only The Last
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

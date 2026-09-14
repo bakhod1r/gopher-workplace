@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/06-concurrency/03-sync-and-atomics/junior/walletledger
+module github.com/gopher-workplace/challenges/05-concurrency/03-sync-and-atomics/junior/walletledger
 
 go 1.26

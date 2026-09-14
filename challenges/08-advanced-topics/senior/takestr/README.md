@@ -1,7 +1,7 @@
 # The String That Changed Underneath Its Owner
 
 **Level:** senior
-**Topic:** 10-advanced-topics / 04-unsafe-package
+**Topic:** 08-advanced-topics / 04-unsafe-package
 
 ## Context
 

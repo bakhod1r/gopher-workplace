@@ -1,11 +1,11 @@
-"""10-advanced-topics — rotation 8: 5 puzzles per level."""
+"""08-advanced-topics — rotation 8: 5 puzzles per level."""
 
 SPECS = []
 
 
 def P(level, **kw):
     kw["level"] = level
-    kw.setdefault("sub", "10-advanced-topics")
+    kw.setdefault("sub", "08-advanced-topics")
     kw.setdefault("mode", "stub")
     kw.setdefault("stub", 'panic("not implemented")')
     kw.setdefault("imports", [])

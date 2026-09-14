@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/middle/currygen
+module github.com/gopher-workplace/challenges/04-generics/middle/currygen
 
 go 1.26

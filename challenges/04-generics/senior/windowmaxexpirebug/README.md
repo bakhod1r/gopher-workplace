@@ -1,7 +1,7 @@
 # Sliding Maximum That Never Expires
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

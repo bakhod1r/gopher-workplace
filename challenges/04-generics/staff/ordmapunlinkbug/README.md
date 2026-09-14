@@ -1,7 +1,7 @@
 # The Delete That Half-Unlinks
 
 **Level:** staff  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

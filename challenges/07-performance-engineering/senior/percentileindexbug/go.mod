@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/11-performance-engineering/senior/percentileindexbug
+module github.com/gopher-workplace/challenges/07-performance-engineering/senior/percentileindexbug
 
 go 1.26

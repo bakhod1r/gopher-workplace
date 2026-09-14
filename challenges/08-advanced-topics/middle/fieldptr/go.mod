@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/10-advanced-topics/middle/fieldptr
+module github.com/gopher-workplace/challenges/08-advanced-topics/middle/fieldptr
 
 go 1.26

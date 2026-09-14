@@ -1,7 +1,7 @@
 # An Interrupted Drain Is Not a Finished One
 
 **Level:** senior
-**Topic:** 06-concurrency → 04-context-and-cancellation
+**Topic:** 05-concurrency → 04-context-and-cancellation
 **Mode:** debugging — one planted defect
 
 ## Context

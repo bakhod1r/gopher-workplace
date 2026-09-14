@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/10-advanced-topics/middle/deleteat
+module github.com/gopher-workplace/challenges/08-advanced-topics/middle/deleteat
 
 go 1.26

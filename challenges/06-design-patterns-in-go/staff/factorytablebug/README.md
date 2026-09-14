@@ -1,7 +1,7 @@
 # Writing to the Table Unguarded
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — factory
+**Topic:** 06-design-patterns-in-go — factory
 
 ## Context
 

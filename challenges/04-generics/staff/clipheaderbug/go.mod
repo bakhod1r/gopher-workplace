@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/staff/clipheaderbug
+module github.com/gopher-workplace/challenges/04-generics/staff/clipheaderbug
 
 go 1.26

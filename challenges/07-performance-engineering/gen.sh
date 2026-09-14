@@ -1,5 +1,5 @@
 #!/bin/bash
-# Scaffold 11-performance-engineering puzzles.
+# Scaffold 07-performance-engineering puzzles.
 # Usage: bash gen.sh <level> <name> [<name> ...]
 # Creates <level>/<name>/{go.mod,Makefile} and nothing else; the Go source,
 # tests, README.md and EDUCATION.md are authored per puzzle.
@@ -19,10 +19,10 @@ for name in "$@"; do
 	dir="$level/$name"
 	mkdir -p "$dir"
 	cat >"$dir/go.mod" <<EOF
-module github.com/gopher-workplace/challenges/11-performance-engineering/$level/$name
+module github.com/gopher-workplace/challenges/07-performance-engineering/$level/$name
 
 go 1.26
 EOF
-	cp ../03-generics/senior/clipbug/Makefile "$dir/Makefile"
+	cp ../04-generics/senior/clipbug/Makefile "$dir/Makefile"
 	echo "scaffolded $dir"
 done

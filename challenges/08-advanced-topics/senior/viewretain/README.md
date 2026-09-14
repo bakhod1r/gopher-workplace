@@ -1,7 +1,7 @@
 # A Six-Byte Header Is Holding A Megabyte
 
 **Level:** senior
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

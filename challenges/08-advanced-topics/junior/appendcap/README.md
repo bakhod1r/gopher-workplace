@@ -1,7 +1,7 @@
 # Capacity Grows In Jumps, Not One At A Time
 
 **Level:** junior  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

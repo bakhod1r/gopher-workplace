@@ -1,6 +1,6 @@
 # 12 Design Patterns in Go — Topics to Master
 
-Layout: `12-design-patterns-in-go/<level>/<puzzle>/`, **50 puzzles per level**
+Layout: `06-design-patterns-in-go/<level>/<puzzle>/`, **50 puzzles per level**
 (junior, middle, senior, staff) — 200 in total.
 
 Each level covers all 20 roadmap patterns with **2 puzzles per pattern**

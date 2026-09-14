@@ -12,29 +12,49 @@ before authoring. This file is the short orientation.
 ## Layout
 
 ```
-challenges/<level>/<NN-topic>/<MM-subtopic>/<puzzle>/
+challenges/<NN-topic>/[<MM-subtopic>/]<level>/<puzzle>/
     go.mod  Makefile  <pkg>.go  <pkg>_test.go  README.md
 ```
 
-- Levels (outermost, ordered): `junior < middle < senior < staff`.
-- Grid is **ragged** — a level only holds topics its subtopics need.
-- Topics + subtopics **renumber from 01 within each level** in learning-path order.
-- Empty slots hold a `.keep`; authoring a puzzle deletes it.
+- **Topic is outermost**, numbered `01`–`08`, contiguous, in learning-path order.
+- **Level is innermost**, directly above the puzzle: `junior middle senior staff`.
+  Every topic carries all four.
+- The subtopic level is **optional** — a topic either splits into `MM-subtopic`
+  dirs or holds the four level dirs directly. Both shapes are current:
+
+  | topic | shape | subtopics | puzzles |
+  |-------|-------|-----------|---------|
+  | 01-language-basics | subtopic | 5 | 450 |
+  | 02-methods-and-interfaces | subtopic | 2 | 240 |
+  | 03-error-handling | flat | — | 120 |
+  | 04-generics | flat | — | 200 |
+  | 05-concurrency | subtopic | 5 | 602 |
+  | 06-design-patterns-in-go | flat | — | 200 |
+  | 07-performance-engineering | flat | — | 200 |
+  | 08-advanced-topics | flat | — | 240 |
+  | **total** | | **12** | **2252** |
+
+- Empty slots hold a `.keep`; authoring a puzzle deletes it. Currently **0**
+  `.keep` remain — every slot in the eight topics above is authored.
 - `_template/` = the shape to copy.
-- 4 levels · 209 subtopic slots (35/62/75/37). Authored so far, all under
-  `junior/01-language-basics`: `01-variables-and-constants` (swap, byteunits,
-  temperature, retries, plan-limits), `02-data-types` (average, checksum,
-  truncate, runecount, narrowing, almostequal), `03-composite-types` (dedupe,
-  wordfreq, reverse). Most ship a from-scratch stub plus a `<name>.debug.txt`
-  planted-bug variant (see GENERATION.md §5e–5f).
+- Puzzles ship **red**: a `make verify` that fails is the expected state, not a
+  broken repo.
 
 ## The one law (scope, GENERATION.md §2)
 
-Learning path is a total order: `level → topic → subtopic`. A puzzle at position
+Learning path is a total order: `topic → subtopic → level`. A puzzle at position
 `P` may only rely on Go concepts introduced **at or before `P`**. The target
 subtopic is the concept taught (must be exercised); everything before is fair
-game; everything after is forbidden. Level fully precedes the next, so a middle
-puzzle may use every junior topic.
+game; everything after is forbidden.
+
+Topic order **is** the dependency order — that is what the `NN` encodes:
+basics → methods/interfaces → errors → generics → concurrency → patterns
+(needs interfaces + concurrency) → performance (needs something to measure) →
+advanced/internals (deepest, last). A `05-concurrency` puzzle may use anything
+from topics 01–04; it may not use `reflect`/`unsafe` from topic 08.
+
+Within one slot, level is the difficulty ladder, not a scope gate: junior and
+staff puzzles in the same subtopic teach the same concept at different pressure.
 
 Three independent axes rise with level:
 - **scope** §2 — which concepts allowed.
@@ -48,10 +68,10 @@ README **Topics to Master**.
 ## Authoring a puzzle
 
 1. Pick a `.keep` slot. Get its allowed history:
-   `scripts/coverage.sh <level>/<NN-topic>/<MM-subtopic>`
+   `scripts/coverage.sh <NN-topic>/[<MM-subtopic>/]<level>`
 2. Scaffold: `scripts/scaffold.sh <slot> <name> <Func>` — copies `_template/`,
    injects the covered set as a `COVERED:` block.
-3. Module path: `github.com/gopher-workplace/challenges/<level>/<topic>/<subtopic>/<name>`
+3. Module path: `github.com/gopher-workplace/challenges/<topic>/[<subtopic>/]<level>/<name>`
 4. Stage the red state by the puzzle's mode (GENERATION.md §5e): **implement-
    from-scratch** stub (`panic("not implemented")`, no `CHANGE CODE` markers) for
    junior/concept puzzles, or **one planted bug** between `// CHANGE CODE
@@ -66,10 +86,10 @@ roadmap-path references in READMEs.
 ## Run
 
 ```bash
-make -C challenges/<level>/<topic>/<subtopic>/<name> verify   # one puzzle
+make -C challenges/<topic>/[<subtopic>/]<level>/<name> verify   # one puzzle
 make verify        # every authored puzzle (verify = fmt-check + vet + test)
 make list          # list all challenge modules
-bash scripts/reconstruct.sh   # regenerate grid (idempotent, keeps puzzles)
+make hierarchy     # regenerate challenges/HIERARCHY.md from the tree
 ```
 
 ## Rules of engagement

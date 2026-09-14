@@ -1,7 +1,7 @@
 # Make A Slice That Looks Into An Existing Array
 
 **Level:** middle
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

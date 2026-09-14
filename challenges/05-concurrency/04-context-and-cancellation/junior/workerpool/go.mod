@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/06-concurrency/04-context-and-cancellation/junior/workerpool
+module github.com/gopher-workplace/challenges/05-concurrency/04-context-and-cancellation/junior/workerpool
 
 go 1.26

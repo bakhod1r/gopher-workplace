@@ -1,7 +1,7 @@
 # Log Shipper
 
 **Level:** junior
-**Topic:** 06-concurrency → 01-goroutines
+**Topic:** 05-concurrency → 01-goroutines
 
 ## Context
 

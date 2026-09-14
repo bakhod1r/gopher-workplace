@@ -1,7 +1,7 @@
 # The Lazy Value Recomputed Forever
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

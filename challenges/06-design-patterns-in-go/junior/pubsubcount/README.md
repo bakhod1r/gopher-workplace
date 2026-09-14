@@ -1,7 +1,7 @@
 # Counting Subscribers
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — pub/sub
+**Topic:** 06-design-patterns-in-go — pub/sub
 
 ## Context
 

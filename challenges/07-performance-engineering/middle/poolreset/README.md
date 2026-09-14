@@ -1,7 +1,7 @@
 # Pools That Do Not Grow Forever
 
 **Level:** middle  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

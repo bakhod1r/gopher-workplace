@@ -1,7 +1,7 @@
 # The Fixed-Size Ring That Grows
 
 **Level:** staff  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

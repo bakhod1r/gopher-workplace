@@ -1,7 +1,7 @@
 # A Fixed Set of Workers
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — object pool
+**Topic:** 06-design-patterns-in-go — object pool
 
 ## Context
 

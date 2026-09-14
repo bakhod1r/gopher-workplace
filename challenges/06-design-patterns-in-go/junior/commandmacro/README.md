@@ -1,7 +1,7 @@
 # One Button, Many Commands
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — command
+**Topic:** 06-design-patterns-in-go — command
 
 ## Context
 

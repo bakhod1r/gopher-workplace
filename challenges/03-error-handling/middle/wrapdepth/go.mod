@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/04-error-handling/middle/wrapdepth
+module github.com/gopher-workplace/challenges/03-error-handling/middle/wrapdepth
 
 go 1.26

@@ -9,7 +9,7 @@ WEB_PORT    ?= 8080
 
 .PHONY: help list verify test site-test \
         setup check-tools deps catalog update \
-        runner serve dev site-build reconstruct clean
+        runner serve dev site-build hierarchy clean
 
 help:
 	@echo "Gopher Workplace"
@@ -29,10 +29,10 @@ help:
 	@echo "  make verify                fmt-check + vet + test in every challenge"
 	@echo "  make test                  run tests in every challenge"
 	@echo "  make site-test             test the runner + catalog generator"
-	@echo "  make reconstruct           regenerate the challenge grid (idempotent)"
+	@echo "  make hierarchy             regenerate challenges/HIERARCHY.md from the tree"
 	@echo "  make clean                 drop test caches + built site server"
 	@echo ""
-	@echo "Single challenge:  make -C challenges/<level>/<topic>/<subtopic>/<name> verify"
+	@echo "Single challenge:  make -C challenges/<topic>/[<subtopic>/]<level>/<name> verify"
 
 ## list: show all challenge modules
 list:
@@ -109,9 +109,9 @@ serve:
 ## dev: runner + web UI in one process, one origin
 dev: runner
 
-## reconstruct: regenerate the challenge grid (keeps authored puzzles)
-reconstruct:
-	@bash scripts/reconstruct.sh
+## hierarchy: regenerate challenges/HIERARCHY.md from the real tree
+hierarchy:
+	@bash scripts/hierarchy-skeleton.sh
 
 ## clean: drop test caches + built site server binary
 clean:

@@ -1,7 +1,7 @@
 # Boxing Every Event
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — strategy
+**Topic:** 06-design-patterns-in-go — strategy
 
 ## Context
 

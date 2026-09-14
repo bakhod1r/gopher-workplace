@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/11-performance-engineering/staff/scratchescapebug
+module github.com/gopher-workplace/challenges/07-performance-engineering/staff/scratchescapebug
 
 go 1.26

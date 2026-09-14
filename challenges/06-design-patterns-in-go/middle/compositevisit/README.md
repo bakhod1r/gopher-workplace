@@ -1,7 +1,7 @@
 # Visiting a composite
 
 **Level:** middle  
-**Topic:** 12-design-patterns-in-go — composite
+**Topic:** 06-design-patterns-in-go — composite
 
 ## Context
 

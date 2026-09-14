@@ -1,7 +1,7 @@
 # Sort A Small Set Without Reaching For The Heap
 
 **Level:** senior
-**Topic:** 10-advanced-topics / 02-escape-analysis
+**Topic:** 08-advanced-topics / 02-escape-analysis
 
 ## Context
 

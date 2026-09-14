@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/11-performance-engineering/staff/preallocignoredbug
+module github.com/gopher-workplace/challenges/07-performance-engineering/staff/preallocignoredbug
 
 go 1.26

@@ -1,7 +1,7 @@
 # Setup That Moved Into The Loop
 
 **Level:** senior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

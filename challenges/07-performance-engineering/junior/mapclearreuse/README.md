@@ -1,7 +1,7 @@
 # Emptying A Map Without Rebuilding It
 
 **Level:** junior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

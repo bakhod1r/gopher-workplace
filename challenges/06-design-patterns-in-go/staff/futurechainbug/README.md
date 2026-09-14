@@ -1,7 +1,7 @@
 # A Goroutine Per Read
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — futures and promises
+**Topic:** 06-design-patterns-in-go — futures and promises
 
 ## Context
 

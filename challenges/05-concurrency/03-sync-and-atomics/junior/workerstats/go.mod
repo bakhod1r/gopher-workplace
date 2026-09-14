@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/06-concurrency/03-sync-and-atomics/junior/workerstats
+module github.com/gopher-workplace/challenges/05-concurrency/03-sync-and-atomics/junior/workerstats
 
 go 1.26

@@ -1,7 +1,7 @@
 # Latency Window
 
 **Level:** staff
-**Topic:** 06-concurrency → 03-sync-and-atomics
+**Topic:** 05-concurrency → 03-sync-and-atomics
 
 ## Context
 

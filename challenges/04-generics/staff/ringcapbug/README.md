@@ -1,7 +1,7 @@
 # The Ring That Lends Out Its Buffer
 
 **Level:** staff  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

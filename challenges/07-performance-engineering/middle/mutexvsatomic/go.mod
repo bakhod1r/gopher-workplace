@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/11-performance-engineering/middle/mutexvsatomic
+module github.com/gopher-workplace/challenges/07-performance-engineering/middle/mutexvsatomic
 
 go 1.26

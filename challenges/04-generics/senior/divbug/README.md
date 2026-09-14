@@ -1,7 +1,7 @@
 # Truncation In A Closed Form
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

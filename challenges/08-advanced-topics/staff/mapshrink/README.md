@@ -1,7 +1,7 @@
 # The Map Gave Back Its Entries But Not Its Memory
 
 **Level:** staff  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

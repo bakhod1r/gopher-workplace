@@ -1,7 +1,7 @@
 # Guarded Transitions
 
 **Level:** middle  
-**Topic:** 12-design-patterns-in-go — state
+**Topic:** 06-design-patterns-in-go — state
 
 ## Context
 

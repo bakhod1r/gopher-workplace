@@ -1,7 +1,7 @@
 # The Pool That Remembers Too Much
 
 **Level:** senior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

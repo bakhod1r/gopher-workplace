@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/senior/mapiterbug
+module github.com/gopher-workplace/challenges/04-generics/senior/mapiterbug
 
 go 1.26

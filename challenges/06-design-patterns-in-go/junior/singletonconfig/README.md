@@ -1,7 +1,7 @@
 # Configuration Singleton
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — singleton
+**Topic:** 06-design-patterns-in-go — singleton
 
 ## Context
 

@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/senior/ringstartbug
+module github.com/gopher-workplace/challenges/04-generics/senior/ringstartbug
 
 go 1.26

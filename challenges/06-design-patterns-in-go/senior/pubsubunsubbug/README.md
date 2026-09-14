@@ -1,7 +1,7 @@
 # The Subscriber That Wouldn't Leave
 
 **Level:** senior  
-**Topic:** 12-design-patterns-in-go — pub/sub
+**Topic:** 06-design-patterns-in-go — pub/sub
 
 ## Context
 

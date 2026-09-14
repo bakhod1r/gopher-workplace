@@ -1,7 +1,7 @@
 # Re-derive Background
 
 **Level:** staff
-**Topic:** 06-concurrency → 04-context-and-cancellation
+**Topic:** 05-concurrency → 04-context-and-cancellation
 **Mode:** debugging — one planted defect
 
 ## Context

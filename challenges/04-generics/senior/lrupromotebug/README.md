@@ -1,7 +1,7 @@
 # LRU That Is Really FIFO
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

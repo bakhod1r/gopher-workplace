@@ -1,7 +1,7 @@
 # The Buffer That Grew Sixty-Four Bytes At A Time
 
 **Level:** staff  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

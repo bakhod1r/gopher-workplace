@@ -1,7 +1,7 @@
 # Replicated Write Quorum
 
 **Level:** middle
-**Topic:** 06-concurrency → 05-patterns-and-pitfalls
+**Topic:** 05-concurrency → 05-patterns-and-pitfalls
 
 ## Context
 

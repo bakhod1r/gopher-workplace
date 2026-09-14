@@ -1,7 +1,7 @@
 # One Allocation For A Stream Of Unknown Length
 
 **Level:** senior
-**Topic:** 10-advanced-topics / 02-escape-analysis
+**Topic:** 08-advanced-topics / 02-escape-analysis
 
 ## Context
 

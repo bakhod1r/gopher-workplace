@@ -1,7 +1,7 @@
 # The Heap Goal That Wrapped Around
 
 **Level:** staff  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

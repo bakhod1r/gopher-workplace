@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/11-performance-engineering/staff/profileindexrebuildbug
+module github.com/gopher-workplace/challenges/07-performance-engineering/staff/profileindexrebuildbug
 
 go 1.26

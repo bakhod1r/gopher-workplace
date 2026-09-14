@@ -1,7 +1,7 @@
 # Booting In Dependency Order
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — facade
+**Topic:** 06-design-patterns-in-go — facade
 
 ## Context
 

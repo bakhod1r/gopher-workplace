@@ -1,7 +1,7 @@
 # Building A String Without The Garbage
 
 **Level:** junior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

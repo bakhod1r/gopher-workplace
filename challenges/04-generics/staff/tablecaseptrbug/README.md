@@ -1,7 +1,7 @@
 # Every Case Is The Last Case
 
 **Level:** staff  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

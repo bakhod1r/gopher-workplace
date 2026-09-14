@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/06-concurrency/04-context-and-cancellation/staff/retryexpiry
+module github.com/gopher-workplace/challenges/05-concurrency/04-context-and-cancellation/staff/retryexpiry
 
 go 1.26

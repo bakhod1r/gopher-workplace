@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/04-error-handling/senior/recoverloop
+module github.com/gopher-workplace/challenges/03-error-handling/senior/recoverloop
 
 go 1.26

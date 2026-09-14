@@ -1,7 +1,7 @@
 # Feature Flag Syncer
 
 **Level:** senior
-**Topic:** 06-concurrency → 01-goroutines
+**Topic:** 05-concurrency → 01-goroutines
 **Mode:** debugging — one planted defect
 
 ## Context

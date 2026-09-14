@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/junior/identityfn
+module github.com/gopher-workplace/challenges/04-generics/junior/identityfn
 
 go 1.26

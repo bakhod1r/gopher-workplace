@@ -1,7 +1,7 @@
 # Undo All, In The Wrong Direction
 
 **Level:** senior  
-**Topic:** 12-design-patterns-in-go — command
+**Topic:** 06-design-patterns-in-go — command
 
 ## Context
 

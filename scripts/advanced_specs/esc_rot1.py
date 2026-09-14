@@ -1,4 +1,4 @@
-"""10-advanced-topics / 02-escape-analysis — rotation 1: 5 puzzles per level."""
+"""08-advanced-topics / 02-escape-analysis — rotation 1: 5 puzzles per level."""
 
 SUB = "02-escape-analysis"
 

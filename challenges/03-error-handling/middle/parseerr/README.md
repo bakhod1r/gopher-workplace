@@ -1,7 +1,7 @@
 # Error With A Line Number
 
 **Level:** middle
-**Topic:** 04-error-handling
+**Topic:** 03-error-handling
 
 ## Context
 

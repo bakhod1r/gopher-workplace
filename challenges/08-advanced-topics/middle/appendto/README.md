@@ -1,7 +1,7 @@
 # Append Into The Caller's Slice
 
 **Level:** middle
-**Topic:** 10-advanced-topics / 02-escape-analysis
+**Topic:** 08-advanced-topics / 02-escape-analysis
 
 ## Context
 

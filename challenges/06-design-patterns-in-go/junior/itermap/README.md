@@ -1,7 +1,7 @@
 # A Map in Key Order
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — iterator
+**Topic:** 06-design-patterns-in-go — iterator
 
 ## Context
 

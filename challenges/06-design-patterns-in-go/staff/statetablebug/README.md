@@ -1,7 +1,7 @@
 # The Table Rebuilt On Every Packet
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — state
+**Topic:** 06-design-patterns-in-go — state
 
 ## Context
 

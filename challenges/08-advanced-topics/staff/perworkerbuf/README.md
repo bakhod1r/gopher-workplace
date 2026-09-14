@@ -1,7 +1,7 @@
 # Give Every Worker Its Own Frame
 
 **Level:** staff
-**Topic:** 10-advanced-topics / 02-escape-analysis
+**Topic:** 08-advanced-topics / 02-escape-analysis
 
 ## Context
 

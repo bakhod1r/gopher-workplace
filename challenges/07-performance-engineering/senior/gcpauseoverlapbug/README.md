@@ -1,7 +1,7 @@
 # Ninety Seconds Of Pause Per Minute
 
 **Level:** senior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

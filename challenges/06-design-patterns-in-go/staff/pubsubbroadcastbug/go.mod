@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/12-design-patterns-in-go/staff/pubsubbroadcastbug
+module github.com/gopher-workplace/challenges/06-design-patterns-in-go/staff/pubsubbroadcastbug
 
 go 1.26

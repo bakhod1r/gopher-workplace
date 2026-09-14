@@ -1,4 +1,4 @@
-"""10-advanced-topics / 01-memory-management-in-depth / junior — 20 puzzles."""
+"""08-advanced-topics / 01-memory-management-in-depth / junior — 20 puzzles."""
 
 SUB = "01-memory-management-in-depth"
 LEVEL = "junior"

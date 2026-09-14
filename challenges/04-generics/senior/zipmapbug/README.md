@@ -1,7 +1,7 @@
 # Zip That Panics On Short Input
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

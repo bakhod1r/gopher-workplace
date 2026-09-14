@@ -1,7 +1,7 @@
 # The Snapshot Taken Too Early
 
 **Level:** senior  
-**Topic:** 12-design-patterns-in-go — command
+**Topic:** 06-design-patterns-in-go — command
 
 ## Context
 

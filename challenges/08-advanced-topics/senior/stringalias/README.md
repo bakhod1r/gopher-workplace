@@ -1,7 +1,7 @@
 # The String Changes After The Buffer Is Reused
 
 **Level:** senior  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

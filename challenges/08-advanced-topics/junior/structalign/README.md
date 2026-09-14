@@ -1,7 +1,7 @@
 # A Struct Is Wider Than Its Fields
 
 **Level:** junior  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

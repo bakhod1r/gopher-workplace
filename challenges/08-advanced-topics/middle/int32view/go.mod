@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/10-advanced-topics/middle/int32view
+module github.com/gopher-workplace/challenges/08-advanced-topics/middle/int32view
 
 go 1.26

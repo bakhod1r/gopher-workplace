@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/06-concurrency/01-goroutines/senior/queuedrainer
+module github.com/gopher-workplace/challenges/05-concurrency/01-goroutines/senior/queuedrainer
 
 go 1.26

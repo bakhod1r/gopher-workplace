@@ -1,7 +1,7 @@
 # Name the Observers in Config
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — factory + observer
+**Topic:** 06-design-patterns-in-go — factory + observer
 
 ## Context
 

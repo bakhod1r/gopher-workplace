@@ -1,7 +1,7 @@
 # How Big Is This, Really
 
 **Level:** junior
-**Topic:** 10-advanced-topics / 04-unsafe-package
+**Topic:** 08-advanced-topics / 04-unsafe-package
 
 ## Context
 

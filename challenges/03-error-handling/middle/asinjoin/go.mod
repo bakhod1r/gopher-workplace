@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/04-error-handling/middle/asinjoin
+module github.com/gopher-workplace/challenges/03-error-handling/middle/asinjoin
 
 go 1.26

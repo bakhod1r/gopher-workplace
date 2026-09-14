@@ -1,7 +1,7 @@
 # Concat That Returns Its Input
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

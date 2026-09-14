@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/12-design-patterns-in-go/senior/iterproxybug
+module github.com/gopher-workplace/challenges/06-design-patterns-in-go/senior/iterproxybug
 
 go 1.26

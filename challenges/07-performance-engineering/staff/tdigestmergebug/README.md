@@ -1,7 +1,7 @@
 # The Merge That Forgets How Many
 
 **Level:** staff  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

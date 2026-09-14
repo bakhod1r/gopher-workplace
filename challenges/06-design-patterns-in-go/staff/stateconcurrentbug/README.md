@@ -1,7 +1,7 @@
 # The Machine Two Goroutines Drove at Once
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — state
+**Topic:** 06-design-patterns-in-go — state
 
 ## Context
 

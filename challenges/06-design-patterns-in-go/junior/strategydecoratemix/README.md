@@ -1,7 +1,7 @@
 # Rules, and Rules About Rules
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — strategy + decorator
+**Topic:** 06-design-patterns-in-go — strategy + decorator
 
 ## Context
 

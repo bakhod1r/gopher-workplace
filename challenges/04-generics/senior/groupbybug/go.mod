@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/senior/groupbybug
+module github.com/gopher-workplace/challenges/04-generics/senior/groupbybug
 
 go 1.26

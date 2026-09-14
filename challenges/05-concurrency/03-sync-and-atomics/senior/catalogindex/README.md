@@ -1,7 +1,7 @@
 # Catalog Index
 
 **Level:** senior
-**Topic:** 06-concurrency → 03-sync-and-atomics
+**Topic:** 05-concurrency → 03-sync-and-atomics
 **Mode:** debugging — one planted defect
 
 ## Context

@@ -1,7 +1,7 @@
 # Do These Two Slices Touch The Same Memory
 
 **Level:** middle  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

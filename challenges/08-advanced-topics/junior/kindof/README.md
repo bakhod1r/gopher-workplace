@@ -1,7 +1,7 @@
 # Ask A Value What It Is
 
 **Level:** junior
-**Topic:** 10-advanced-topics / 03-reflection
+**Topic:** 08-advanced-topics / 03-reflection
 
 ## Context
 

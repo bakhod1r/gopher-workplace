@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/junior/pairgen
+module github.com/gopher-workplace/challenges/04-generics/junior/pairgen
 
 go 1.26

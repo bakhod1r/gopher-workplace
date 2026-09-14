@@ -1,7 +1,7 @@
 # The Buffer Allocated Once Per Iteration
 
 **Level:** middle
-**Topic:** 10-advanced-topics / 02-escape-analysis
+**Topic:** 08-advanced-topics / 02-escape-analysis
 
 ## Context
 

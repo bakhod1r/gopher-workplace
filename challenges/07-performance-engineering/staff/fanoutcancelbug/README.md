@@ -1,7 +1,7 @@
 # The Fan-Out That Kept Working After The Answer
 
 **Level:** staff  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

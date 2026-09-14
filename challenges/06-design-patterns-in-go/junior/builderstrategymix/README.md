@@ -1,7 +1,7 @@
 # What to Build, and How to Write It
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — builder + strategy
+**Topic:** 06-design-patterns-in-go — builder + strategy
 
 ## Context
 

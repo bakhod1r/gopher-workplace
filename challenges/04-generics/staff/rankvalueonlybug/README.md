@@ -1,7 +1,7 @@
 # The Ranking That Changes Every Run
 
 **Level:** staff  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

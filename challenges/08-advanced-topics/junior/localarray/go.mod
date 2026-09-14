@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/10-advanced-topics/junior/localarray
+module github.com/gopher-workplace/challenges/08-advanced-topics/junior/localarray
 
 go 1.26

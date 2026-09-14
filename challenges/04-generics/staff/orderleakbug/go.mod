@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/staff/orderleakbug
+module github.com/gopher-workplace/challenges/04-generics/staff/orderleakbug
 
 go 1.26

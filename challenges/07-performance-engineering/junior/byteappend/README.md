@@ -1,7 +1,7 @@
 # The Append API Shape
 
 **Level:** junior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

@@ -1,7 +1,7 @@
 # The Arena Hands Back Regions On Odd Addresses
 
 **Level:** staff  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

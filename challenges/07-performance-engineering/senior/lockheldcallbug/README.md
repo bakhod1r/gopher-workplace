@@ -1,7 +1,7 @@
 # The Lock That Outlives The Snapshot
 
 **Level:** senior  
-**Topic:** 11-performance-engineering
+**Topic:** 07-performance-engineering
 
 ## Context
 

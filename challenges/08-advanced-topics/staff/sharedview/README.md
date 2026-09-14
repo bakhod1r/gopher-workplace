@@ -1,7 +1,7 @@
 # Many Readers Over One Reinterpreted Buffer
 
 **Level:** staff
-**Topic:** 10-advanced-topics / 04-unsafe-package
+**Topic:** 08-advanced-topics / 04-unsafe-package
 
 ## Context
 

@@ -1,4 +1,4 @@
-"""10-advanced-topics / 01-memory-management-in-depth — rotation 1.
+"""08-advanced-topics / 01-memory-management-in-depth — rotation 1.
 
 5 puzzles each for middle, senior and staff (junior was filled first).
 """

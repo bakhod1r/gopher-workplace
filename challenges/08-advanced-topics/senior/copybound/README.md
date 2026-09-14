@@ -1,7 +1,7 @@
 # Short Records Arrive Padded With Zeros
 
 **Level:** senior  
-**Topic:** 10-advanced-topics
+**Topic:** 08-advanced-topics
 
 ## Context
 

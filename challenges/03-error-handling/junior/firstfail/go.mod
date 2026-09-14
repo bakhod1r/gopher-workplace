@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/04-error-handling/junior/firstfail
+module github.com/gopher-workplace/challenges/03-error-handling/junior/firstfail
 
 go 1.26

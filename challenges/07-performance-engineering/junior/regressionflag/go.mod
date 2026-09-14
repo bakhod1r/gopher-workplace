@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/11-performance-engineering/junior/regressionflag
+module github.com/gopher-workplace/challenges/07-performance-engineering/junior/regressionflag
 
 go 1.26

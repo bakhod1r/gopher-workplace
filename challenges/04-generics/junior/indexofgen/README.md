@@ -1,7 +1,7 @@
 # Index Of
 
 **Level:** junior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

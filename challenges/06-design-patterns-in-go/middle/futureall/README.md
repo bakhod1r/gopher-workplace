@@ -1,7 +1,7 @@
 # Waiting for many futures
 
 **Level:** middle  
-**Topic:** 12-design-patterns-in-go — futures and promises
+**Topic:** 06-design-patterns-in-go — futures and promises
 
 ## Context
 

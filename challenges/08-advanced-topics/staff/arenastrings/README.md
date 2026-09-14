@@ -1,7 +1,7 @@
 # Keys That Were Overwritten By The Next Batch
 
 **Level:** staff
-**Topic:** 10-advanced-topics / 04-unsafe-package
+**Topic:** 08-advanced-topics / 04-unsafe-package
 
 ## Context
 

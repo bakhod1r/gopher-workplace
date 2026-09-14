@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/staff/binheapchildbug
+module github.com/gopher-workplace/challenges/04-generics/staff/binheapchildbug
 
 go 1.26

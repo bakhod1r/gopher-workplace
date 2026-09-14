@@ -1,7 +1,7 @@
 # The Walk That Never Ended
 
 **Level:** senior  
-**Topic:** 12-design-patterns-in-go — composite
+**Topic:** 06-design-patterns-in-go — composite
 
 ## Context
 

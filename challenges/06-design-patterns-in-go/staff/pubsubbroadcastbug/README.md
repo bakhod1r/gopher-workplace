@@ -1,7 +1,7 @@
 # Broadcast at the Speed of the Sum
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — pub/sub
+**Topic:** 06-design-patterns-in-go — pub/sub
 
 ## Context
 

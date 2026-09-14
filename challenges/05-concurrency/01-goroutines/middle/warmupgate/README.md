@@ -1,7 +1,7 @@
 # Cache Warm-Up Gate
 
 **Level:** middle
-**Topic:** 06-concurrency → 01-goroutines
+**Topic:** 05-concurrency → 01-goroutines
 
 ## Context
 

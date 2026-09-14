@@ -1,7 +1,7 @@
 # Drain the Queue Without Dropping the Message in Your Hand
 
 **Level:** middle
-**Topic:** 06-concurrency → 04-context-and-cancellation
+**Topic:** 05-concurrency → 04-context-and-cancellation
 
 ## Context
 

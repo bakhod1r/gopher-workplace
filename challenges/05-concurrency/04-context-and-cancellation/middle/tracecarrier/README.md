@@ -1,7 +1,7 @@
 # Trace ID Carrier
 
 **Level:** middle
-**Topic:** 06-concurrency → 04-context-and-cancellation
+**Topic:** 05-concurrency → 04-context-and-cancellation
 
 ## Context
 

@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/10-advanced-topics/junior/headtail
+module github.com/gopher-workplace/challenges/08-advanced-topics/junior/headtail
 
 go 1.26

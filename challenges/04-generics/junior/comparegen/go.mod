@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/junior/comparegen
+module github.com/gopher-workplace/challenges/04-generics/junior/comparegen
 
 go 1.26

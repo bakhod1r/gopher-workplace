@@ -214,9 +214,45 @@ func cleanTitle(title, slug string) string {
 }
 
 // groupKey is the stable sidebar group from the path: "<Level> · <Topic dir>".
+// groupKey labels the sidebar group a puzzle belongs to: its topic, plus its
+// subtopic when the topic has one. The level segment is never part of the label
+// — the level pill already carries it, and a flat topic would otherwise render
+// as "Error Handling · Junior".
 func groupKey(slug string) string {
 	parts := strings.Split(slug, "/")
-	return capitalize(parts[0]) + " · " + cleanDirName(parts[1])
+	topic, sub := groupParts(parts)
+	if sub == "" {
+		return cleanDirName(topic)
+	}
+	return cleanDirName(topic) + " · " + cleanDirName(sub)
+}
+
+// groupParts picks the topic and (optional) subtopic out of a puzzle slug,
+// tolerating both layouts: <topic>/[<subtopic>/]<level>/<name> (current) and
+// <level>/<topic>/<subtopic>/<name> (legacy). The level is the segment naming a
+// known level; everything before it after the topic is the subtopic.
+func groupParts(parts []string) (topic, sub string) {
+	for i, p := range parts {
+		if _, ok := levelOrder[strings.ToLower(p)]; !ok {
+			continue
+		}
+		switch {
+		case i == 0: // legacy level-first
+			if len(parts) > 2 {
+				return parts[1], parts[2]
+			}
+			return firstOr(parts[1:], ""), ""
+		case i == 1: // flat topic: <topic>/<level>/<name>
+			return parts[0], ""
+		default: // <topic>/<subtopic>/<level>/<name>
+			return parts[0], parts[i-1]
+		}
+	}
+	// No level segment at all — fall back to the leading dirs.
+	if len(parts) > 1 {
+		return parts[0], parts[1]
+	}
+	return firstOr(parts, ""), ""
 }
 
 func capitalize(s string) string {

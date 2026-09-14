@@ -1,4 +1,4 @@
-"""10-advanced-topics — rotation 2: 5 puzzles each for middle, senior, staff.
+"""08-advanced-topics — rotation 2: 5 puzzles each for middle, senior, staff.
 
 Themes stay the four this topic opened with: memory management, escape
 analysis, reflection and unsafe.
@@ -9,7 +9,7 @@ SPECS = []
 
 def P(level, **kw):
     kw["level"] = level
-    kw.setdefault("sub", "10-advanced-topics")
+    kw.setdefault("sub", "08-advanced-topics")
     kw.setdefault("mode", "stub")
     kw.setdefault("stub", 'panic("not implemented")')
     kw.setdefault("imports", [])

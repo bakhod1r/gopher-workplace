@@ -1,7 +1,7 @@
 # Call A Method By Name, Once Resolved
 
 **Level:** staff
-**Topic:** 10-advanced-topics / 03-reflection
+**Topic:** 08-advanced-topics / 03-reflection
 
 ## Context
 

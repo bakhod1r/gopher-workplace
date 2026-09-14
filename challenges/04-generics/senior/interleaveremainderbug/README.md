@@ -1,7 +1,7 @@
 # Interleave That Drops The Tail
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

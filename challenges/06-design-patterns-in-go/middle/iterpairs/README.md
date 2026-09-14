@@ -1,7 +1,7 @@
 # Stopping Early
 
 **Level:** middle  
-**Topic:** 12-design-patterns-in-go — iterator
+**Topic:** 06-design-patterns-in-go — iterator
 
 ## Context
 

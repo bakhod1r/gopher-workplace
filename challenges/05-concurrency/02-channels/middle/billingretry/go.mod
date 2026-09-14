@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/06-concurrency/02-channels/middle/billingretry
+module github.com/gopher-workplace/challenges/05-concurrency/02-channels/middle/billingretry
 
 go 1.26

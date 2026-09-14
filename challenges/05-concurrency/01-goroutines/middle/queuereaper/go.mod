@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/06-concurrency/01-goroutines/middle/queuereaper
+module github.com/gopher-workplace/challenges/05-concurrency/01-goroutines/middle/queuereaper
 
 go 1.26

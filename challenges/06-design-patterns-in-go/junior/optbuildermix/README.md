@@ -1,7 +1,7 @@
 # Builder and Options Together
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — functional options + builder
+**Topic:** 06-design-patterns-in-go — functional options + builder
 
 ## Context
 

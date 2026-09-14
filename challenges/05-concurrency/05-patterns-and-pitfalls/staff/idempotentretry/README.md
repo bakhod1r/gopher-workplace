@@ -1,7 +1,7 @@
 # Idempotent Retry
 
 **Level:** staff
-**Topic:** 06-concurrency → 05-patterns-and-pitfalls
+**Topic:** 05-concurrency → 05-patterns-and-pitfalls
 **Mode:** debugging — one planted defect
 
 ## Context

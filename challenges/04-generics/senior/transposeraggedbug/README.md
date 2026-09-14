@@ -1,7 +1,7 @@
 # Transpose That Assumes A Rectangle
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

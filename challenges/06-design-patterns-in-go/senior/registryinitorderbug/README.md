@@ -1,7 +1,7 @@
 # Whichever init Ran First
 
 **Level:** senior  
-**Topic:** 12-design-patterns-in-go — registry
+**Topic:** 06-design-patterns-in-go — registry
 
 ## Context
 

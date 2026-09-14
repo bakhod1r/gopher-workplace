@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/middle/topngen
+module github.com/gopher-workplace/challenges/04-generics/middle/topngen
 
 go 1.26

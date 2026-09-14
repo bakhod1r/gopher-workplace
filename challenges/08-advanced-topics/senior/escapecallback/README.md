@@ -1,7 +1,7 @@
 # The Accumulator That Escaped Through A Callback
 
 **Level:** senior
-**Topic:** 10-advanced-topics / 02-escape-analysis
+**Topic:** 08-advanced-topics / 02-escape-analysis
 
 ## Context
 

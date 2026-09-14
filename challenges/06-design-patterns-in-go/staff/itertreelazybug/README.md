@@ -1,7 +1,7 @@
 # The Iterator That Walks the Whole Tree First
 
 **Level:** staff  
-**Topic:** 12-design-patterns-in-go — iterator
+**Topic:** 06-design-patterns-in-go — iterator
 
 ## Context
 

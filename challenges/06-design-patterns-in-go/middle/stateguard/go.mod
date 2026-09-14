@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/12-design-patterns-in-go/middle/stateguard
+module github.com/gopher-workplace/challenges/06-design-patterns-in-go/middle/stateguard
 
 go 1.26

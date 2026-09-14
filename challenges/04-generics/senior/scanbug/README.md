@@ -1,7 +1,7 @@
 # Running Total Off By One Step
 
 **Level:** senior  
-**Topic:** 03-generics
+**Topic:** 04-generics
 
 ## Context
 

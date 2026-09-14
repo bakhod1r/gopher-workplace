@@ -44,12 +44,17 @@ junior  <  middle  <  senior  <  staff
 ## Layout
 
 ```
-challenges/<level>/<NN-topic>/<MM-subtopic>/<puzzle>/
+challenges/<NN-topic>/[<MM-subtopic>/]<level>/<puzzle>/
     go.mod  Makefile  <pkg>.go  <pkg>_test.go  README.md
 ```
 
-Grid is **ragged** — a level only holds topics its subtopics need. Empty slots
-hold a `.keep`; authoring a puzzle deletes it. `_template/` is the shape to copy.
+Topic is outermost and its `NN` is the learning-path order (01–08). Level is
+innermost — every topic carries all four. The subtopic segment is optional: a
+topic either splits into subtopics or drops straight to the level dirs.
+
+Level is the difficulty ladder *inside* one concept, not a scope gate: all four
+levels of a slot may use the same set of earlier concepts. Empty slots hold a
+`.keep`; authoring a puzzle deletes it. `_template/` is the shape to copy.
 
 Full spec: [challenges/PLAN.md](challenges/PLAN.md) (structure) and
 [challenges/GENERATION.md](challenges/GENERATION.md) (authoring law).
@@ -105,7 +110,7 @@ It's idempotent — safe to re-run any time.
 
 ```bash
 make list                          # should print the authored puzzle modules
-make -C challenges/junior/01-language-basics/01-variables-and-constants/swap verify
+make -C challenges/01-language-basics/01-variables-and-constants/junior/swap verify
 ```
 
 A fresh puzzle is **red** on purpose, so a failing test here is the expected
@@ -266,7 +271,7 @@ and re-run.
 | `make catalog` | regenerate `site/web/assets/js/problems.js` from `challenges/` |
 | `make list` / `make verify` / `make test` | across every challenge module |
 | `make site-test` | vet + test the local runner and catalog generator (100% covered) |
-| `make reconstruct` | regenerate the challenge grid (keeps authored puzzles) |
+| `make hierarchy` | regenerate `challenges/HIERARCHY.md` from the real tree |
 | `make clean` | drop test caches |
 
 ## How to work a puzzle
@@ -276,7 +281,7 @@ Each puzzle is one Go module — solve it red → green:
 1. **Pick one.** `make list` shows every module. `cd` into one.
 
    ```bash
-   cd challenges/junior/01-language-basics/01-variables-and-constants/plan-limits
+   cd challenges/01-language-basics/01-variables-and-constants/junior/plan-limits
    ```
 
 2. **Read the brief.** `README.md` in the folder = Context / Task / Examples /
@@ -309,10 +314,10 @@ Handy per-puzzle targets: `make test-v` (verbose), `make fmt` (format),
 ```bash
 make list          # list all challenge modules
 make verify        # verify every authored puzzle (fmt-check + vet + test)
-make reconstruct   # regenerate grid (idempotent, keeps puzzles)
+make hierarchy     # regenerate challenges/HIERARCHY.md from the tree
 
 # single puzzle from repo root
-make -C challenges/<level>/<topic>/<subtopic>/<name> verify
+make -C challenges/<topic>/[<subtopic>/]<level>/<name> verify
 ```
 
 ## Play in the browser
@@ -344,8 +349,8 @@ Editor shortcuts: **Ctrl/Cmd+Enter** run · **Ctrl/Cmd+S** or
 ## Authoring a puzzle
 
 1. Pick a `.keep` slot, get its allowed history:
-   `scripts/coverage.sh <level>/<NN-topic>/<MM-subtopic>`
-2. Scaffold: `scripts/scaffold.sh <slot> <name> <Func>`
+   `scripts/coverage.sh <NN-topic>[/<MM-subtopic>]`
+2. Scaffold: `scripts/scaffold.sh <NN-topic>[/<MM-subtopic>]/<level> <name> <Func>`
 3. Stage the red state (stub **or** one planted bug), don't touch the signature
    or the task's tests.
 4. Verify red → green. Delete the `.keep`.

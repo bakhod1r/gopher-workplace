@@ -1,7 +1,7 @@
 # A Chain You Can Watch
 
 **Level:** junior  
-**Topic:** 12-design-patterns-in-go — chain of responsibility
+**Topic:** 06-design-patterns-in-go — chain of responsibility
 
 ## Context
 

@@ -1,3 +1,3 @@
-module github.com/gopher-workplace/challenges/03-generics/senior/concatalias
+module github.com/gopher-workplace/challenges/04-generics/senior/concatalias
 
 go 1.26
