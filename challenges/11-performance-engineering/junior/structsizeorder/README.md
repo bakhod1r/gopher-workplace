@@ -9,19 +9,20 @@ The compiler never reorders struct fields — it inserts padding to satisfy alig
 
 ## Task
 
-Fill in `Record` and implement `NewRecord` in [structsizeorder.go](structsizeorder.go):
+Fill in `Record` and implement `NewRecord` and `Fields` in [structsizeorder.go](structsizeorder.go):
 
 1. Declare exactly `ID int64`, `Count int32`, `Kind int16`, `Enabled bool`.
 2. Order them so `unsafe.Sizeof(Record{})` is 16 bytes, not 24.
 3. `NewRecord` builds a `Record` from those four values.
+4. `Fields` returns them again as `(int64, int32, int16, bool)`.
 
 ## Examples
 
 **Example 1:**
 
 ```
-Input:  NewRecord(1, 2, 3, true)
-Output: Record{ID: 1, Count: 2, Kind: 3, Enabled: true}
+Input:  NewRecord(1, 2, 3, true).Fields()
+Output: 1, 2, 3, true
 ```
 
 **Example 2:**

@@ -1,0 +1,3 @@
+module github.com/gopher-workplace/challenges/12-design-patterns-in-go/junior/poolbuffer
+
+go 1.26

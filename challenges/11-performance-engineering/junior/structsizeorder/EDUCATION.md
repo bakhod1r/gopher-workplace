@@ -8,6 +8,7 @@ Each field must sit at an offset that is a multiple of its alignment. Ordering f
 
 1. Declare `int64`, then `int32`, then `int16`, then `bool`.
 2. Return a composite literal from `NewRecord`.
+3. Return the four fields from `Fields` in the order the spec lists them.
 
 ## Solution
 
@@ -22,7 +23,14 @@ type Record struct {
 func NewRecord(id int64, count int32, kind int16, enabled bool) Record {
 	return Record{ID: id, Count: count, Kind: kind, Enabled: enabled}
 }
+
+func (r Record) Fields() (int64, int32, int16, bool) {
+	return r.ID, r.Count, r.Kind, r.Enabled
+}
 ```
+
+The declaration order inside the struct is what the puzzle is about; `Fields`
+always reports the same four values whatever that order is.
 
 ## Walkthrough
 

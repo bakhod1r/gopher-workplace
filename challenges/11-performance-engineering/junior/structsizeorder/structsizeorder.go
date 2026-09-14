@@ -18,7 +18,18 @@ type Record struct {
 //
 // Examples:
 //
-//	NewRecord(1, 2, 3, true) => Record{ID: 1, Count: 2, Kind: 3, Enabled: true}
+//	NewRecord(1, 2, 3, true).Fields() => 1, 2, 3, true
 func NewRecord(id int64, count int32, kind int16, enabled bool) Record {
+	panic("not implemented")
+}
+
+// Fields returns the record's four values, in declaration order of the spec
+// above — not necessarily the order the fields are laid out in memory.
+//
+// Examples:
+//
+//	NewRecord(1, 2, 3, true).Fields() => 1, 2, 3, true
+//	Record{}.Fields()                 => 0, 0, 0, false
+func (r Record) Fields() (int64, int32, int16, bool) {
 	panic("not implemented")
 }
