@@ -102,5 +102,5 @@ workerpoolresizebug, zerocopyslicebug
 |-------|----------|--------|------|
 | junior | 50 | 50 | implement stub |
 | middle | 50 | 50 | implement stub |
-| senior | 10 | 50 | planted bug |
-| staff | 0 | 50 | planted bug + dial |
+| senior | 50 | 50 | planted bug |
+| staff | 50 | 50 | planted bug + dial |
