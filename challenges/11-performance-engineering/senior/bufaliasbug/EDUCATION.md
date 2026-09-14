@@ -1,28 +1,29 @@
-# The Result That Belongs To The Pool
+# Yesterday's Record Rewrites Itself
 
 ## Intuition
 
-`out := b` copies the slice header. Both names still point at the same array, and that array goes straight back into the pool on the next line — so the caller is handed memory the pool is about to reissue.
+`f.scratch` is one array reused forever. Returning it hands every caller a window onto the same memory, and the next `Format` truncates and rewrites it under their feet. The values are not lost at the moment of the call — they are lost at the moment of the *next* call, which is why immediate printing looks fine.
 
 ## Approach
 
-1. Copy the encoded bytes into a slice the caller owns before the buffer is recycled.
+1. Return a copy, keeping the scratch buffer for reuse.
 
 ## Solution
 
 ```go
-out := append([]byte(nil), b...)
+return bytes.Clone(f.scratch)
 ```
 
-(`bytes.Clone(b)` and `slices.Clone(b)` are the same fix, but they need an
-import added outside the markers.)
+`append([]byte(nil), f.scratch...)` is the same thing without the import.
 
 ## Walkthrough
 
-`Encode(p, 1, "a")` writes `1:a` and returns a slice over the pooled array. `Encode(p, 2, "b")` takes that very array back out, reslices it to zero, and writes `2:b` over the same three bytes — so the caller's first result now reads `2:b`. Cloning makes the returned bytes independent, and the pool keeps its buffer.
+`first := f.Format("a","1")` returns a slice of length 3 over the scratch array. `f.Format("b","2")` resets the length to 0 and writes `b=2` into the same three bytes, so `first` now reads `b=2`. The result-identity test makes it explicit: with the bug, `&a[0] == &b[0]`.
+
+The remaining cost is one allocation per record, not one buffer per record: the scratch array's capacity is still reused for the formatting work itself, which is where the growth-by-append cost lived.
 
 ## Pitfalls
 
-- Returning a `string(b)` conversion instead: correct, but a different API; here the signature is fixed.
-- Cloning and then also putting the *clone* into the pool, which grows the free list without bound.
-- Not putting the buffer back at all — the test checks the pool still receives it, because the fix must keep the optimisation.
+- Documenting "the returned slice is only valid until the next call" and expecting callers to honour it — some will store it.
+- `copy(dst, src)` into a `dst` that is too short, which silently truncates; `bytes.Clone` sizes itself.
+- The same aliasing through `unsafe.String` or `string(b)` in reverse — converting back and forth to dodge the copy reintroduces the shared memory.

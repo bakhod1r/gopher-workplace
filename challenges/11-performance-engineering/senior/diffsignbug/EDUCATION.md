@@ -1,25 +1,25 @@
-# The Diff That Celebrates Regressions
+# The Diff That Blames The Wrong Function
 
 ## Intuition
 
-A delta is where you ended up minus where you started. Reversing the operands reverses every conclusion drawn from it.
+A diff answers "what changed", and the sign carries the entire meaning. `before - after` and `after - before` have identical magnitudes, so every test that checks *how much* passes and every test that checks *which way* fails. Downstream, `Regressions` filters on `d > 0` and faithfully reports the improvements as regressions.
 
 ## Approach
 
-1. Subtract the base from the candidate.
+1. Subtract in the direction the field name promises: `after - before`.
 
 ## Solution
 
 ```go
-delta := c - b
+out[name] = after[name] - before[name]
 ```
 
 ## Walkthrough
 
-With the bug, a function dropping from 10 to 4 reports `+6` — the same row a regression would produce — so a dashboard that colours positive red flags the improvement and greenlights the regression.
+For `before{hot:100, cold:100}` and `after{hot:400, cold:25}`, the bug returns `hot:-300, cold:+75`, so the regression report names `cold` — the function that got four times cheaper — and stays silent about `hot`, which got four times more expensive.
 
 ## Pitfalls
 
-- Reversing the operands in any change calculation; the row still looks plausible.
-- Testing only with symmetric data, where the sign never matters.
-- Leaving the convention undocumented, so the next reader inverts it again.
+- Asserting on `abs(delta)`, which passes either way.
+- Flipping the sign in the *consumer* instead, so two wrongs agree until someone adds a third caller.
+- Naming the parameters `a` and `b`, which is how the order gets lost in the first place.

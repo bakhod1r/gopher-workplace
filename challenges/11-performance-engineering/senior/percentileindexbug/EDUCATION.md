@@ -1,25 +1,26 @@
-# A p50 That Is Really A p75
+# The p50 Is One Sample Too High
 
 ## Intuition
 
-Rank 2 of four samples is the second one, which lives at index 1. Using the rank directly reads one sample too far into the tail.
+Nearest rank is defined on 1-based ranks: the p-th percentile is the sample at rank `ceil(p/100 · n)`. Slices are 0-based, so the index is one less. Truncating with `int(...)` does the opposite of the required rounding and then forgets the offset.
 
 ## Approach
 
-1. Subtract one when converting the rank to an index.
+1. Compute the rank with `math.Ceil(p / 100 * float64(n))`.
+2. Subtract one to get the slice index; the existing clamps handle `p == 0`.
 
 ## Solution
 
 ```go
-idx := int(math.Ceil(p/100*float64(len(s)))) - 1
+idx := int(math.Ceil(p/100*float64(len(sorted)))) - 1
 ```
 
 ## Walkthrough
 
-For `[1 2 3 4]` at p50 the rank is 2 and the buggy index is 2, returning 3 — the p75 value. At p100 the rank is 4, the index would be 4, and the clamp pulls it back to the last element, which happens to be correct: the one place everybody checks.
+For ten samples at p90 the rank is `ceil(9) == 9`, index 8, which is the value 9. With the bug the index is `int(9.0) == 9`, giving 10 — the maximum. At p50 over four samples the rank is 2, index 1, value 2; the bug yields index 2 and value 3. The clamp at the top of the range is what keeps this from panicking at p100 and thus from ever being noticed.
 
 ## Pitfalls
 
-- Clamping after an off-by-one, which repairs the extremes and leaves the middle wrong.
-- Mixing rank-based and index-based percentile definitions in one codebase.
-- Comparing a shifted percentile against another system's and concluding your service is slower.
+- Mixing nearest-rank and linear-interpolation definitions between services; both are defensible, disagreeing about which is in use is not.
+- Forgetting that floating point makes `p/100*n` land just below an integer — compute the rank once and round deliberately.
+- Sorting the caller's slice in place, which corrupts the sample buffer for every later reader.

@@ -1,46 +1,52 @@
 // Package labelsumkeybug — Gopher Workplace challenge.
 package labelsumkeybug
 
-// Sample is one profile sample carrying pprof labels.
+import (
+	"cmp"
+	"slices"
+	"strings"
+)
+
+// Sample is one measurement carrying a set of labels.
 type Sample struct {
 	Labels map[string]string
 	Value  int64
 }
 
-// SumByLabel groups a profile by the value of one label key. Samples that
-// lack the key — including those with no labels at all — belong to the ""
-// group: unlabelled work is real work, and dropping it makes the shares add
-// up to less than the profile.
-//
-// Examples:
-//
-//	SumByLabel([{{"kind":"read"},3}], "kind") => {"read":3}
-func SumByLabel(samples []Sample, key string) map[string]int64 {
-	out := make(map[string]int64)
-	for _, s := range samples {
-		if s.Value <= 0 {
-			continue
-		}
-		// CHANGE CODE BELOW THIS LINE
-		v, ok := s.Labels[key]
-		if !ok {
-			continue
-		}
-		// CHANGE CODE ABOVE THIS LINE
-		out[v] += s.Value
-	}
-	return out
+// Group is one aggregated label combination.
+type Group struct {
+	Key   string
+	Total int64
 }
 
-// Total returns the sum of every group.
+// SumByLabels sums sample values per distinct combination of the given label
+// values. The key is those values in the order of keys, separated by "|"; a
+// label a sample does not carry contributes an empty value. Groups come back
+// heaviest first, ties by key A to Z.
 //
 // Examples:
 //
-//	Total({"read": 3, "": 5}) => 8
-func Total(groups map[string]int64) int64 {
-	var total int64
-	for _, v := range groups {
-		total += v
+//	SumByLabels([{{"a":"x"}, 2}], ["a"]) => [{x 2}]
+func SumByLabels(samples []Sample, keys []string) []Group {
+	totals := make(map[string]int64)
+	for _, s := range samples {
+		var sb strings.Builder
+		for _, k := range keys {
+			// CHANGE CODE BELOW THIS LINE
+			sb.WriteString(s.Labels[k])
+			// CHANGE CODE ABOVE THIS LINE
+		}
+		totals[sb.String()] += s.Value
 	}
-	return total
+	out := make([]Group, 0, len(totals))
+	for k, v := range totals {
+		out = append(out, Group{k, v})
+	}
+	slices.SortFunc(out, func(a, b Group) int {
+		if c := cmp.Compare(b.Total, a.Total); c != 0 {
+			return c
+		}
+		return cmp.Compare(a.Key, b.Key)
+	})
+	return out
 }

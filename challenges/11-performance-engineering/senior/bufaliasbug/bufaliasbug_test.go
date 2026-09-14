@@ -1,52 +1,59 @@
 package bufaliasbug
 
-import (
-	"bytes"
-	"testing"
-)
+import "testing"
 
-func TestEncodeSingle(t *testing.T) {
-	p := &BufferPool{}
-	if got := Encode(p, 1, "a"); !bytes.Equal(got, []byte("1:a")) {
-		t.Errorf("Encode = %q, want %q", got, "1:a")
+func TestFormatSingleCall(t *testing.T) {
+	var f Formatter
+	if got := string(f.Format("a", "1")); got != "a=1" {
+		t.Errorf("Format = %q, want \"a=1\"", got)
 	}
 }
 
-func TestEarlierResultSurvivesLaterEncode(t *testing.T) {
-	p := &BufferPool{}
-	first := Encode(p, 1, "a")
-	Encode(p, 2, "b")
-	if !bytes.Equal(first, []byte("1:a")) {
-		t.Errorf("first result = %q, want %q — a later Encode reused its backing array", first, "1:a")
+func TestFormatEarlierResultSurvives(t *testing.T) {
+	var f Formatter
+	first := f.Format("a", "1")
+	f.Format("b", "2")
+	if string(first) != "a=1" {
+		t.Errorf("first result became %q, want \"a=1\" — the caller's bytes must not be overwritten", first)
 	}
 }
 
-func TestEncodeAllResultsAreDistinct(t *testing.T) {
-	p := &BufferPool{}
-	got := EncodeAll(p, []int{1, 2, 3}, []string{"a", "b", "c"})
-	want := []string{"1:a", "2:b", "3:c"}
-	for i := range want {
-		if !bytes.Equal(got[i], []byte(want[i])) {
-			t.Errorf("EncodeAll[%d] = %q, want %q", i, got[i], want[i])
+func TestFormatCollectedResults(t *testing.T) {
+	var f Formatter
+	var got [][]byte
+	for _, kv := range [][2]string{{"a", "1"}, {"b", "2"}, {"c", "3"}} {
+		got = append(got, f.Format(kv[0], kv[1]))
+	}
+	want := []string{"a=1", "b=2", "c=3"}
+	for i, w := range want {
+		if string(got[i]) != w {
+			t.Errorf("result %d = %q, want %q", i, got[i], w)
 		}
 	}
 }
 
-func TestMutatingTheResultDoesNotCorruptThePool(t *testing.T) {
-	p := &BufferPool{}
-	out := Encode(p, 9, "z")
-	for i := range out {
-		out[i] = 'X'
-	}
-	if got := Encode(p, 1, "a"); !bytes.Equal(got, []byte("1:a")) {
-		t.Errorf("Encode = %q, want %q", got, "1:a")
+func TestFormatResultsDoNotShareMemory(t *testing.T) {
+	var f Formatter
+	a := f.Format("x", "1")
+	b := f.Format("y", "2")
+	if len(a) > 0 && len(b) > 0 && &a[0] == &b[0] {
+		t.Errorf("two results share a backing array")
 	}
 }
 
-func TestPoolIsStillUsed(t *testing.T) {
-	p := &BufferPool{}
-	Encode(p, 1, "a")
-	if len(p.free) != 1 {
-		t.Errorf("pool holds %d buffers, want 1 — the buffer must still be returned", len(p.free))
+func TestFormatEmptyValue(t *testing.T) {
+	var f Formatter
+	if got := string(f.Format("k", "")); got != "k=" {
+		t.Errorf("Format = %q, want \"k=\"", got)
+	}
+}
+
+func TestFormatReusesScratch(t *testing.T) {
+	var f Formatter
+	f.Format("aaaaaaaa", "bbbbbbbb")
+	c := cap(f.scratch)
+	f.Format("a", "1")
+	if cap(f.scratch) != c {
+		t.Errorf("scratch capacity changed from %d to %d; the buffer must be reused", c, cap(f.scratch))
 	}
 }

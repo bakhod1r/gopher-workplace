@@ -1,19 +1,19 @@
-# The Missing 90%
+# Two Label Combinations Share One Row
 
 **Level:** senior  
 **Topic:** 11-performance-engineering
 
 ## Context
 
-Slicing the profile by request kind shows reads at 10% and writes at 4%, and the two together account for a seventh of the CPU. The rest of the work did not vanish — it simply had no `kind` label, and the grouping threw it away.
+The per-label breakdown shows one combination carrying suspiciously much traffic, and one that the dashboard swears exists is missing entirely. The totals across the whole table are right. Only the split is wrong — some combinations are landing in the same bucket.
 
 ## Task
 
 Fix the single planted bug in [labelsumkeybug.go](labelsumkeybug.go):
 
-1. Find and fix the one bug so samples lacking the label are grouped under `""` rather than dropped.
-2. Samples with no labels at all belong in the same group.
-3. The group totals must add up to the profile total; non-positive values must still be skipped.
+1. Find and fix the one bug so the group key separates label values with `|`.
+2. Distinct combinations of label values must never share a bucket.
+3. A missing label still contributes an empty value, and the output ordering must not change.
 
 Change only the code between the `CHANGE CODE` markers.
 
@@ -22,35 +22,35 @@ Change only the code between the `CHANGE CODE` markers.
 **Example 1:**
 
 ```
-Input:  SumByLabel([{kind=read 3} {tenant=acme 4} {nil 1}], "kind")
-Output: {read:3 "":5}
+Input:  SumByLabels([{{region:eu} 2} {{region:eu} 3} {{region:us} 1}], [region])
+Output: [{eu 5} {us 1}]
 ```
 
 **Example 2:**
 
 ```
-Input:  10 labelled and 90 unlabelled
-Output: groups totalling 100
+Input:  SumByLabels([{{a:ab b:c} 1} {{a:a b:bc} 2}], [a b])
+Output: [{a|bc 2} {ab|c 1}]
 ```
 
 **Example 3:**
 
 ```
-Input:  SumByLabel([{kind=read 0}], "kind")
-Output: {} (non-nil)
+Input:  SumByLabels([{{region:eu tier:free} 1} {{region:eu tier:paid} 4}], [region tier])
+Output: [{eu|paid 4} {eu|free 1}]
 ```
 
 ## Topics to Master
 
 | # | Topic | What to understand |
 |---|-------|---------------------|
-| 1 | **Unlabelled is a bucket** | Dropping it makes every share a fraction of a smaller, invisible denominator. |
-| 2 | **Reading a nil map is safe** | `m[k]` yields the zero value; the comma-ok is not needed to avoid a panic. |
-| 3 | **Check conservation** | Group totals should equal the profile total, and a test can say so. |
+| 1 | **Composite keys need a separator** | Concatenating fields makes `ab`+`c` and `a`+`bc` the same key. |
+| 2 | **Aggregation hides collisions** | The grand total stays correct while the breakdown silently merges rows. |
+| 3 | **`strings.Builder`** | Building a key field by field is cheap; forgetting the delimiter is the cost. |
 
 ## Hint
 
-`s.Labels[key]` already returns `""` for a missing key and for a nil map.
+Look at what is written between two label values — nothing is.
 
 ## Validate
 

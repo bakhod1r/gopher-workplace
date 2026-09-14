@@ -6,23 +6,34 @@ import (
 	"slices"
 )
 
-// Percentile returns the p-th percentile by nearest rank: sort ascending and
-// take the sample at rank ceil(p/100 * n), counting from 1. p is clamped into
-// [0,100], no samples gives 0, and the input is not modified.
+// Percentile returns the p-th percentile latency of the samples using the
+// nearest-rank method: the smallest sample at or above p percent of the
+// ordered data. p is clamped to [0, 100]. An empty input returns 0. The input
+// slice must not be reordered.
 //
 // Examples:
 //
-//	Percentile([]float64{1, 2, 3, 4}, 50) => 2
-func Percentile(samples []float64, p float64) float64 {
+//	Percentile([1 2 3 4], 50) => 2
+func Percentile(samples []int64, p float64) int64 {
 	if len(samples) == 0 {
 		return 0
 	}
-	s := slices.Clone(samples)
-	slices.Sort(s)
-	p = min(max(p, 0), 100)
+	if p < 0 {
+		p = 0
+	}
+	if p > 100 {
+		p = 100
+	}
+	sorted := slices.Clone(samples)
+	slices.Sort(sorted)
 	// CHANGE CODE BELOW THIS LINE
-	idx := int(math.Ceil(p / 100 * float64(len(s))))
+	idx := int(math.Ceil(p / 100 * float64(len(sorted))))
 	// CHANGE CODE ABOVE THIS LINE
-	idx = min(max(idx, 0), len(s)-1)
-	return s[idx]
+	if idx < 0 {
+		idx = 0
+	}
+	if idx >= len(sorted) {
+		idx = len(sorted) - 1
+	}
+	return sorted[idx]
 }

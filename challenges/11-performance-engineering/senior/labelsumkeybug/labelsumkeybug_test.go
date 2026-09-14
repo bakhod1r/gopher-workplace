@@ -5,60 +5,54 @@ import (
 	"testing"
 )
 
-func TestSumByLabel(t *testing.T) {
-	got := SumByLabel([]Sample{
-		{map[string]string{"kind": "read"}, 3},
-		{map[string]string{"kind": "write"}, 4},
-		{map[string]string{"kind": "read"}, 2},
-	}, "kind")
-	want := map[string]int64{"read": 5, "write": 4}
+func TestSumByLabelsSingleLabel(t *testing.T) {
+	got := SumByLabels([]Sample{
+		{map[string]string{"region": "eu"}, 2},
+		{map[string]string{"region": "eu"}, 3},
+		{map[string]string{"region": "us"}, 1},
+	}, []string{"region"})
+	want := []Group{{"eu", 5}, {"us", 1}}
 	if !reflect.DeepEqual(got, want) {
-		t.Errorf("SumByLabel = %v, want %v", got, want)
+		t.Errorf("SumByLabels = %v, want %v", got, want)
 	}
 }
 
-func TestUnlabelledWorkIsItsOwnGroup(t *testing.T) {
-	got := SumByLabel([]Sample{
-		{map[string]string{"kind": "read"}, 3},
-		{map[string]string{"tenant": "acme"}, 4},
-		{nil, 1},
-	}, "kind")
-	want := map[string]int64{"read": 3, "": 5}
+func TestSumByLabelsSeparatesFields(t *testing.T) {
+	got := SumByLabels([]Sample{
+		{map[string]string{"a": "ab", "b": "c"}, 1},
+		{map[string]string{"a": "a", "b": "bc"}, 2},
+	}, []string{"a", "b"})
+	want := []Group{{"a|bc", 2}, {"ab|c", 1}}
 	if !reflect.DeepEqual(got, want) {
-		t.Errorf("SumByLabel = %v, want %v — samples without the key are not noise", got, want)
+		t.Errorf("SumByLabels = %v, want %v — distinct label values must not run together", got, want)
 	}
 }
 
-func TestGroupsAccountForTheWholeProfile(t *testing.T) {
-	samples := []Sample{
-		{map[string]string{"kind": "read"}, 10},
-		{nil, 90},
-	}
-	var profileTotal int64
-	for _, s := range samples {
-		profileTotal += s.Value
-	}
-	if got := Total(SumByLabel(samples, "kind")); got != profileTotal {
-		t.Errorf("groups total %d, profile total %d — grouping must not lose samples", got, profileTotal)
-	}
-}
-
-func TestOtherKeysAreIgnored(t *testing.T) {
-	got := SumByLabel([]Sample{
-		{map[string]string{"kind": "read", "tenant": "acme"}, 3},
-	}, "tenant")
-	want := map[string]int64{"acme": 3}
+func TestSumByLabelsCombination(t *testing.T) {
+	got := SumByLabels([]Sample{
+		{map[string]string{"region": "eu", "tier": "free"}, 1},
+		{map[string]string{"region": "eu", "tier": "paid"}, 4},
+	}, []string{"region", "tier"})
+	want := []Group{{"eu|paid", 4}, {"eu|free", 1}}
 	if !reflect.DeepEqual(got, want) {
-		t.Errorf("SumByLabel = %v, want %v", got, want)
+		t.Errorf("SumByLabels = %v, want %v", got, want)
 	}
 }
 
-func TestSkipsNonPositiveValues(t *testing.T) {
-	got := SumByLabel([]Sample{
-		{map[string]string{"kind": "read"}, 0},
-		{nil, -2},
-	}, "kind")
+func TestSumByLabelsMissingLabel(t *testing.T) {
+	got := SumByLabels([]Sample{
+		{map[string]string{"region": "eu"}, 1},
+		{nil, 2},
+	}, []string{"region"})
+	want := []Group{{"", 2}, {"eu", 1}}
+	if !reflect.DeepEqual(got, want) {
+		t.Errorf("SumByLabels = %v, want %v", got, want)
+	}
+}
+
+func TestSumByLabelsNoSamples(t *testing.T) {
+	got := SumByLabels(nil, []string{"region"})
 	if got == nil || len(got) != 0 {
-		t.Errorf("SumByLabel = %v, want empty non-nil map", got)
+		t.Errorf("SumByLabels = %v, want empty non-nil slice", got)
 	}
 }

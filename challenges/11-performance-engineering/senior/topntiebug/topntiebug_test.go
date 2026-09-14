@@ -6,42 +6,48 @@ import (
 )
 
 func TestTopNOrdersByValue(t *testing.T) {
-	got := TopN(map[string]int64{"a": 3, "b": 9, "c": 1}, 2)
-	want := []Entry{{"b", 9}, {"a", 3}}
+	got := TopN([]Row{{"a", 1}, {"b", 3}, {"c", 2}}, 2)
+	want := []Row{{"b", 3}, {"c", 2}}
 	if !reflect.DeepEqual(got, want) {
 		t.Errorf("TopN = %v, want %v", got, want)
 	}
 }
 
-func TestTopNTiesBreakByName(t *testing.T) {
-	got := TopN(map[string]int64{"z": 5, "a": 5, "m": 5}, 3)
-	want := []Entry{{"a", 5}, {"m", 5}, {"z", 5}}
+func TestTopNBreaksTiesAlphabetically(t *testing.T) {
+	got := TopN([]Row{{"zeta", 5}, {"alpha", 5}}, 2)
+	want := []Row{{"alpha", 5}, {"zeta", 5}}
+	if !reflect.DeepEqual(got, want) {
+		t.Errorf("TopN = %v, want %v — equal values order by name A to Z", got, want)
+	}
+}
+
+func TestTopNTieDecidesWhoIsCutOff(t *testing.T) {
+	got := TopN([]Row{{"zeta", 5}, {"alpha", 5}, {"mid", 5}}, 1)
+	want := []Row{{"alpha", 5}}
+	if !reflect.DeepEqual(got, want) {
+		t.Errorf("TopN = %v, want %v — the tie break decides which row survives the cut", got, want)
+	}
+}
+
+func TestTopNLargerThanInput(t *testing.T) {
+	got := TopN([]Row{{"a", 2}, {"b", 1}}, 10)
+	want := []Row{{"a", 2}, {"b", 1}}
 	if !reflect.DeepEqual(got, want) {
 		t.Errorf("TopN = %v, want %v", got, want)
 	}
 }
 
-func TestTopNIsDeterministic(t *testing.T) {
-	flat := map[string]int64{}
-	for i := 0; i < 20; i++ {
-		flat[string(rune('a'+i))] = 2
-	}
-	first := TopN(flat, 5)
-	for i := 0; i < 200; i++ {
-		if got := TopN(flat, 5); !reflect.DeepEqual(got, first) {
-			t.Fatalf("TopN changed between runs:\n%v\n%v\nmap iteration order must not reach the output", first, got)
-		}
+func TestTopNDoesNotReorderInput(t *testing.T) {
+	in := []Row{{"a", 1}, {"b", 3}}
+	TopN(in, 2)
+	if !reflect.DeepEqual(in, []Row{{"a", 1}, {"b", 3}}) {
+		t.Errorf("input mutated: %v", in)
 	}
 }
 
-func TestTopNTruncation(t *testing.T) {
-	got := TopN(map[string]int64{"a": 1}, 10)
-	if !reflect.DeepEqual(got, []Entry{{"a", 1}}) {
-		t.Errorf("TopN = %v, want [{a 1}]", got)
-	}
-	for _, n := range []int{0, -1} {
-		if got := TopN(map[string]int64{"a": 1}, n); got == nil || len(got) != 0 {
-			t.Errorf("TopN(_, %d) = %v, want empty non-nil slice", n, got)
-		}
+func TestTopNEmpty(t *testing.T) {
+	got := TopN([]Row{{"a", 1}}, 0)
+	if got == nil || len(got) != 0 {
+		t.Errorf("TopN = %v, want empty non-nil slice", got)
 	}
 }

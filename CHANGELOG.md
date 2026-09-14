@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here. Dates are ISO 8601.
 
-## [0.7.0] — 2026-09-07
+## [0.7.0] — 2026-09-09
 
 The catalog grows from 450 puzzles to **1,912**. Six new topics land, and
 `06-concurrency` — the largest of them — is complete at every level.

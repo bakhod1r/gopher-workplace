@@ -6,31 +6,35 @@ import (
 	"slices"
 )
 
-// Entry is one row of a top listing.
-type Entry struct {
-	Func  string
+// Row is one profile row: a symbol and the value attributed to it.
+type Row struct {
+	Name  string
 	Value int64
 }
 
-// TopN returns the n hottest functions, ordered by value descending and, for
-// equal values, by name ascending — because Go randomises map iteration order
-// and a report without a total order prints differently on every run.
+// TopN returns the n heaviest rows, hottest first. Rows carrying the same
+// value are ordered by name, A to Z, so two runs over the same profile print
+// the same table. n larger than the input returns every row; n <= 0 returns an
+// empty result.
 //
 // Examples:
 //
-//	TopN({"a":3,"b":9,"c":3}, 2) => [{b 9} {a 3}]
-func TopN(flat map[string]int64, n int) []Entry {
-	entries := make([]Entry, 0, len(flat))
-	for fn, v := range flat {
-		entries = append(entries, Entry{fn, v})
+//	TopN([{a 1} {b 2}], 1) => [{b 2}]
+func TopN(rows []Row, n int) []Row {
+	if n <= 0 || len(rows) == 0 {
+		return []Row{}
 	}
-	slices.SortFunc(entries, func(a, b Entry) int {
+	sorted := slices.Clone(rows)
+	slices.SortFunc(sorted, func(a, b Row) int {
+		if c := cmp.Compare(b.Value, a.Value); c != 0 {
+			return c
+		}
 		// CHANGE CODE BELOW THIS LINE
-		return cmp.Compare(b.Value, a.Value)
+		return cmp.Compare(b.Name, a.Name)
 		// CHANGE CODE ABOVE THIS LINE
 	})
-	if n < 0 {
-		n = 0
+	if n > len(sorted) {
+		n = len(sorted)
 	}
-	return entries[:min(n, len(entries))]
+	return sorted[:n]
 }
