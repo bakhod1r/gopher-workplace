@@ -1,8 +1,6 @@
 // Package fieldsview — Gopher Workplace challenge.
 package fieldsview
 
-import "strings"
-
 // Fields splits s on sep and returns the pieces.
 //
 // Substrings of a string share the original bytes, so the pieces cost

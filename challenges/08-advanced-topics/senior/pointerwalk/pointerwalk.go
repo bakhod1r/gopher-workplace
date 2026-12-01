@@ -1,8 +1,6 @@
 // Package pointerwalk — Gopher Workplace challenge.
 package pointerwalk
 
-import "unsafe"
-
 // SumInt32 totals n consecutive int32 values starting at p.
 //
 // This is the shape a C API hands you: a pointer and a count, with no

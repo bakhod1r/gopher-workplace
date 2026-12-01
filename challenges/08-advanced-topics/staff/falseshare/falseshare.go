@@ -1,8 +1,6 @@
 // Package falseshare — Gopher Workplace challenge.
 package falseshare
 
-import "sync"
-
 // cacheLine is the coherence granule the counters must not share.
 const cacheLine = 64
 

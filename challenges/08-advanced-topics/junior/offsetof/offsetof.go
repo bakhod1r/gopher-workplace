@@ -1,8 +1,6 @@
 // Package offsetof — Gopher Workplace challenge.
 package offsetof
 
-import "unsafe"
-
 // Rec is a record with mixed field widths.
 type Rec struct {
 	A byte

@@ -1,8 +1,6 @@
 // Package boundedwork — Gopher Workplace challenge.
 package boundedwork
 
-import "sync"
-
 // Run executes every task, with at most limit of them running
 // concurrently.
 //

@@ -1,8 +1,6 @@
 // Package alignment — Gopher Workplace challenge.
 package alignment
 
-import "unsafe"
-
 // Aligned reports whether b's first byte sits at an address that is a
 // multiple of n.
 //

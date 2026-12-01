@@ -2,7 +2,6 @@
 package paddedcounters
 
 import (
-	"sync"
 	"unsafe"
 )
 

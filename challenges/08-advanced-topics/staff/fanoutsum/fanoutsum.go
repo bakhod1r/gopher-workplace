@@ -1,8 +1,6 @@
 // Package fanoutsum — Gopher Workplace challenge.
 package fanoutsum
 
-import "sync"
-
 // Sum adds nums using the given number of goroutines.
 //
 // Each worker accumulates into storage only it touches and the totals are

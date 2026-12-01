@@ -1,11 +1,6 @@
 // Package sharedview — Gopher Workplace challenge.
 package sharedview
 
-import (
-	"sync"
-	"unsafe"
-)
-
 // SumParallel reinterprets b as int64 values and totals them using
 // workers goroutines over disjoint chunks.
 //

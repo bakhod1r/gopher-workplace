@@ -1,11 +1,6 @@
 // Package perworkerbuf — Gopher Workplace challenge.
 package perworkerbuf
 
-import (
-	"strconv"
-	"sync"
-)
-
 // RenderAll renders each row concurrently as comma-separated decimals
 // and returns the results in input order.
 //

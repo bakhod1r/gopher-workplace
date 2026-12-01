@@ -1,11 +1,6 @@
 // Package builderreuse — Gopher Workplace challenge.
 package builderreuse
 
-import (
-	"strconv"
-	"strings"
-)
-
 // RenderLines renders each row as its values joined by '-'.
 //
 // The builder is per-call state: reset it between rows instead of

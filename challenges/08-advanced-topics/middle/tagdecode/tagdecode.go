@@ -3,9 +3,6 @@ package tagdecode
 
 import (
 	"errors"
-	"fmt"
-	"reflect"
-	"strconv"
 )
 
 // ErrTarget is returned when dst is not a non-nil pointer to a struct.

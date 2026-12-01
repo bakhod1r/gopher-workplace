@@ -1,8 +1,6 @@
 // Package fieldkinds — Gopher Workplace challenge.
 package fieldkinds
 
-import "reflect"
-
 // FieldKinds returns "Name:kind" for each exported field of v, in
 // declaration order.
 //

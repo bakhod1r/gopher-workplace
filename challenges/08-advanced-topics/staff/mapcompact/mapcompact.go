@@ -1,8 +1,6 @@
 // Package mapcompact — Gopher Workplace challenge.
 package mapcompact
 
-import "maps"
-
 // threshold is the number of entries below which a map is small enough
 // that rebuilding it is always cheap.
 const threshold = 1024

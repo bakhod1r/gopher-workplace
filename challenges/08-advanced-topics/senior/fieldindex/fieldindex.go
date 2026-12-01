@@ -3,7 +3,6 @@ package fieldindex
 
 import (
 	"errors"
-	"reflect"
 )
 
 // ErrShape is returned when rows is not a slice of structs with an int

@@ -1,8 +1,6 @@
 // Package fieldcount — Gopher Workplace challenge.
 package fieldcount
 
-import "reflect"
-
 // FieldCount returns how many fields v's struct type has in total, and
 // how many of them are exported.
 //

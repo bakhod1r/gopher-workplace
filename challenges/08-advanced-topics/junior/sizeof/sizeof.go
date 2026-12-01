@@ -1,8 +1,6 @@
 // Package sizeof — Gopher Workplace challenge.
 package sizeof
 
-import "unsafe"
-
 // Header is the fixed part of a record.
 type Header struct {
 	Id   int64

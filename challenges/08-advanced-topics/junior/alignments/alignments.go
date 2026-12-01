@@ -1,8 +1,6 @@
 // Package alignments — Gopher Workplace challenge.
 package alignments
 
-import "unsafe"
-
 // Alignments returns the alignment requirement of a byte, an int32, an
 // int64 and a string.
 //

@@ -3,7 +3,6 @@ package jsonname
 
 import (
 	"reflect"
-	"strings"
 )
 
 // JSONName returns the name encoding/json would write for f, and whether

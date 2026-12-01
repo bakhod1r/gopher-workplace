@@ -1,8 +1,6 @@
 // Package concatloop — Gopher Workplace challenge.
 package concatloop
 
-import "strings"
-
 // Join concatenates parts end to end.
 //
 // Strings are immutable, so += allocates a new string and copies both sides

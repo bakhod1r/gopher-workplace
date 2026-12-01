@@ -1,8 +1,6 @@
 // Package reflectset — Gopher Workplace challenge.
 package reflectset
 
-import "reflect"
-
 // SetInt stores n in the named int field of the struct pointed at by v.
 //
 // It reports whether the assignment happened. It does not happen unless v is

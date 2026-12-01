@@ -1,8 +1,6 @@
 // Package concatexact — Gopher Workplace challenge.
 package concatexact
 
-import "unsafe"
-
 // Concat returns the parts joined end to end.
 //
 // The final length is the sum of the parts' lengths, so the result can be

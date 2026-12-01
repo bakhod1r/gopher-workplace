@@ -3,7 +3,6 @@ package setfield
 
 import (
 	"errors"
-	"reflect"
 )
 
 // ErrNotSettable is returned when the target cannot be written.

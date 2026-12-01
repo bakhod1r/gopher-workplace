@@ -1,8 +1,6 @@
 // Package viewsafety — Gopher Workplace challenge.
 package viewsafety
 
-import "unsafe"
-
 // Window returns the n bytes of b starting at off, as a view whose
 // capacity is exactly n.
 //

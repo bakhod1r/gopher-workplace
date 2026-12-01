@@ -1,8 +1,6 @@
 // Package pipeline — Gopher Workplace challenge.
 package pipeline
 
-import "sync"
-
 // Stage returns a channel carrying each input doubled, computed by
 // workers goroutines, and closed once the input drains or done is closed.
 //

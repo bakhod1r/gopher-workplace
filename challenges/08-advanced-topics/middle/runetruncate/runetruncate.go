@@ -1,8 +1,6 @@
 // Package runetruncate — Gopher Workplace challenge.
 package runetruncate
 
-import "unicode/utf8"
-
 // Truncate returns the longest prefix of s that is at most n bytes and
 // does not end in the middle of a UTF-8 character.
 //

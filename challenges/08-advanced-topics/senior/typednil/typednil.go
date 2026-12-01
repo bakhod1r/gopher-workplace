@@ -1,8 +1,6 @@
 // Package typednil — Gopher Workplace challenge.
 package typednil
 
-import "reflect"
-
 // IsNilValue reports whether v is nil or holds a nil pointer, map,
 // slice, channel, function or interface.
 //

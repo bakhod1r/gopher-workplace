@@ -1,8 +1,6 @@
 // Package padwaste — Gopher Workplace challenge.
 package padwaste
 
-import "reflect"
-
 // Waste returns how many bytes of v's struct type are padding: its total
 // size minus the sum of its fields' sizes.
 //

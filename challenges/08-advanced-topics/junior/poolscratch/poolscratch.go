@@ -2,7 +2,6 @@
 package poolscratch
 
 import (
-	"strconv"
 	"sync"
 )
 

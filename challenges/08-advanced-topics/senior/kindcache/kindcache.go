@@ -2,7 +2,6 @@
 package kindcache
 
 import (
-	"reflect"
 	"sync"
 )
 

@@ -1,8 +1,6 @@
 // Package bytesequal — Gopher Workplace challenge.
 package bytesequal
 
-import "unsafe"
-
 // EqualString reports whether b's bytes are exactly s.
 //
 // Neither side may be converted: a conversion in either direction copies

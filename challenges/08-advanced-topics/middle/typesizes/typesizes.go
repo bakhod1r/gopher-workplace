@@ -1,8 +1,6 @@
 // Package typesizes — Gopher Workplace challenge.
 package typesizes
 
-import "reflect"
-
 // Sizes returns the size and alignment of v's dynamic type.
 //
 // A nil interface has no type, so it reports false.

@@ -1,8 +1,6 @@
 // Package recordbytes — Gopher Workplace challenge.
 package recordbytes
 
-import "unsafe"
-
 // Header is a fixed-layout record with no pointer fields, so viewing it
 // as bytes does not hide anything from the garbage collector.
 type Header struct {

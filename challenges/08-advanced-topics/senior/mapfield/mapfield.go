@@ -3,7 +3,6 @@ package mapfield
 
 import (
 	"errors"
-	"reflect"
 )
 
 // ErrTarget is returned when ptr has no settable Tags map field.

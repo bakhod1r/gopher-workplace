@@ -1,8 +1,6 @@
 // Package stringtobytes — Gopher Workplace challenge.
 package stringtobytes
 
-import "unsafe"
-
 // Bytes returns a read-only byte view of s.
 //
 // The bytes belong to the string and may live in read-only memory, so the

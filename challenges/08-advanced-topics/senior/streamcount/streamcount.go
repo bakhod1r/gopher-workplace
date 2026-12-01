@@ -2,7 +2,6 @@
 package streamcount
 
 import (
-	"bytes"
 	"io"
 )
 

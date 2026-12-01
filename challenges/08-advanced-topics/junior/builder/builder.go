@@ -1,8 +1,6 @@
 // Package builder — Gopher Workplace challenge.
 package builder
 
-import "strings"
-
 // Join concatenates parts separated by sep.
 //
 // Strings are immutable, so `s += p` allocates a new string every round.

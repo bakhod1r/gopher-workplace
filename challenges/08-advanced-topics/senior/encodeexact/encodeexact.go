@@ -1,8 +1,6 @@
 // Package encodeexact — Gopher Workplace challenge.
 package encodeexact
 
-import "strconv"
-
 // Rec is one record to encode.
 type Rec struct {
 	ID   int

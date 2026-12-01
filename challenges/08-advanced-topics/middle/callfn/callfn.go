@@ -3,7 +3,6 @@ package callfn
 
 import (
 	"errors"
-	"reflect"
 )
 
 // ErrSignature is returned when fn does not match the expected shape.

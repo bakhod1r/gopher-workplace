@@ -1,8 +1,6 @@
 // Package reflectlen — Gopher Workplace challenge.
 package reflectlen
 
-import "reflect"
-
 // Length returns the length of v when it has one — a string, slice,
 // array, map or channel — and reports false otherwise.
 //

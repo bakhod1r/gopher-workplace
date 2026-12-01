@@ -1,8 +1,6 @@
 // Package fanin — Gopher Workplace challenge.
 package fanin
 
-import "sync"
-
 // Merge returns a channel carrying every value from ins, closed once all
 // inputs are drained or done is closed.
 //

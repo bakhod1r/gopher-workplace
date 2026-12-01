@@ -1,8 +1,6 @@
 // Package interncache — Gopher Workplace challenge.
 package interncache
 
-import "unsafe"
-
 // Pool holds one canonical string per distinct byte sequence.
 type Pool struct {
 	m map[string]string

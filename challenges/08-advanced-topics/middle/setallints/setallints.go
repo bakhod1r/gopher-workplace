@@ -3,7 +3,6 @@ package setallints
 
 import (
 	"errors"
-	"reflect"
 )
 
 // ErrTarget is returned when ptr is not a non-nil pointer to a struct.

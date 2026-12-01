@@ -1,8 +1,6 @@
 // Package zerocopykeys — Gopher Workplace challenge.
 package zerocopykeys
 
-import "unsafe"
-
 // Count increments m's counter for each key.
 //
 // The lookup may borrow the key's bytes, but a key that ends up stored in

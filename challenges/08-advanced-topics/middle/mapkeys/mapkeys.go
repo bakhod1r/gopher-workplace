@@ -1,11 +1,6 @@
 // Package mapkeys — Gopher Workplace challenge.
 package mapkeys
 
-import (
-	"reflect"
-	"sort"
-)
-
 // Keys returns the keys of m sorted in ascending order.
 //
 // m must be a map with string keys; anything else yields nil. The value

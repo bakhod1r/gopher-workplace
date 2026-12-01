@@ -1,8 +1,6 @@
 // Package workerpartials — Gopher Workplace challenge.
 package workerpartials
 
-import "sync"
-
 // Histogram counts data into buckets bins by value modulo buckets, using
 // workers goroutines over disjoint chunks.
 //

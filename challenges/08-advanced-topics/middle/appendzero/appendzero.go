@@ -3,7 +3,6 @@ package appendzero
 
 import (
 	"errors"
-	"reflect"
 )
 
 // ErrTarget is returned when slicePtr is not a non-nil pointer to a slice.

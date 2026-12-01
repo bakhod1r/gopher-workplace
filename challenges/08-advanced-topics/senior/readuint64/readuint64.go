@@ -1,8 +1,6 @@
 // Package readuint64 — Gopher Workplace challenge.
 package readuint64
 
-import "encoding/binary"
-
 // Uint64At reads the little-endian uint64 stored at byte offset off.
 //
 // It reports false rather than reading out of range. The read does not

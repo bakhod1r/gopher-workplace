@@ -1,8 +1,6 @@
 // Package chunkworkers — Gopher Workplace challenge.
 package chunkworkers
 
-import "sync"
-
 // SumParallel sums s using workers goroutines over disjoint chunks of
 // the input and returns the total.
 //

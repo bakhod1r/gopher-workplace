@@ -1,8 +1,6 @@
 // Package growcheck — Gopher Workplace challenge.
 package growcheck
 
-import "unsafe"
-
 // Grew reports whether after occupies different storage from before —
 // that is, whether the append that produced it had to reallocate.
 //

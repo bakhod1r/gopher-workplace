@@ -3,7 +3,6 @@ package structbytes
 
 import (
 	"reflect"
-	"unsafe"
 )
 
 // Frame is a fixed-layout wire frame of scalars only.

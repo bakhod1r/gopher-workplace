@@ -1,8 +1,6 @@
 // Package fieldptr — Gopher Workplace challenge.
 package fieldptr
 
-import "unsafe"
-
 // Rec is a record whose Seq field is reached by offset.
 type Rec struct {
 	Tag  byte

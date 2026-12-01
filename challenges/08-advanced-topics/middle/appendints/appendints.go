@@ -1,8 +1,6 @@
 // Package appendints — Gopher Workplace challenge.
 package appendints
 
-import "strconv"
-
 // AppendInts renders vals as decimal numbers separated by ' ' and
 // appends them to dst.
 //

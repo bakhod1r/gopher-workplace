@@ -1,8 +1,6 @@
 // Package uint32at — Gopher Workplace challenge.
 package uint32at
 
-import "unsafe"
-
 // Uint32At reads the native-endian uint32 at byte offset off in b.
 //
 // The read is bounds-checked and alignment-checked; anything out of range

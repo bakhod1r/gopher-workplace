@@ -1,8 +1,6 @@
 // Package bytestostring — Gopher Workplace challenge.
 package bytestostring
 
-import "unsafe"
-
 // Str returns a string that shares b's bytes instead of copying them.
 //
 // The result is only valid while b is not written to again: a string is

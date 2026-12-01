@@ -1,8 +1,6 @@
 // Package samearray — Gopher Workplace challenge.
 package samearray
 
-import "unsafe"
-
 // SameArray reports whether a and b start at the same element of the
 // same backing array.
 //

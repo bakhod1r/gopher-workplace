@@ -1,8 +1,6 @@
 // Package embeddedfields — Gopher Workplace challenge.
 package embeddedfields
 
-import "reflect"
-
 // Paths returns the dotted path of every exported leaf field of v,
 // descending through embedded structs.
 //

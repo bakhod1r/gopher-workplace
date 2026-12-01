@@ -1,8 +1,6 @@
 // Package structsize — Gopher Workplace challenge.
 package structsize
 
-import "unsafe"
-
 // Small holds two bytes.
 type Small struct {
 	A byte

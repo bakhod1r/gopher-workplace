@@ -1,8 +1,6 @@
 // Package valuebytes — Gopher Workplace challenge.
 package valuebytes
 
-import "unsafe"
-
 // Bytes returns an 8-byte view of the uint64 p points at, sharing its
 // storage.
 //

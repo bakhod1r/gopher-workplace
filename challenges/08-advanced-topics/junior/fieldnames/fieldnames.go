@@ -1,8 +1,6 @@
 // Package fieldnames — Gopher Workplace challenge.
 package fieldnames
 
-import "reflect"
-
 // FieldNames returns the names of v's exported fields, in declaration
 // order.
 //

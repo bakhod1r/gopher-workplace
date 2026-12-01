@@ -1,8 +1,6 @@
 // Package sliceandarray — Gopher Workplace challenge.
 package sliceandarray
 
-import "unsafe"
-
 // Sizes returns the size of a [8]int array and of an []int slice header.
 //
 // The array's size is its contents; the slice's is three words, whatever it

@@ -3,7 +3,6 @@ package deadlinepool
 
 import (
 	"context"
-	"sync"
 )
 
 // Process doubles every item using workers goroutines and returns the
